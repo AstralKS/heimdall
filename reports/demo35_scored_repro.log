@@ -1,0 +1,27 @@
+[repro] loading scorer from models/anomaly ...
+[repro] scorer loaded in 0.0s -> <function make_score_fn.<locals>.fn at 0x000002572331A090>
+[repro] starting run_demo (expect several minutes of CPU) ...
+[repro] run_demo returned in 61.2s
+
+======================================================================
+CATEGORIES: {"normal": 15, "suspicious": 5}
+LIVE: {"first_frame_with_student_id": 120, "first_frame_with_score": 360, "n_score_calls": 2, "n_events": 20}
+SCORED FLAG: True
+N_SEATS: 10
+FIRST_SCORE_S: 6.0
+N_EVENTS: 20
+LIVE_COLLISIONS: {"n_frames": 0, "frac_frames": 0.0, "unresolved_since_last_reseat": 0}
+SEAT_METRICS sid_collisions: 0 | collision_frame_frac: 0.0 | student_id_switches: 0 | n_tracks: 10 | track_id_breaks: 0
+OVERLAY: {"mp4": "reports\\demo35_scored_repro\\V4_DSC_0098_overlay.mp4", "frames_written": 254, "fps": 15.0, "jpgs": ["reports\\demo35_scored_repro\\V4_DSC_0098_f00000.jpg", "reports\\demo35_scored_repro\\V4_DSC_0098_f00084.jpg", "reports\\demo35_scored_repro\\V4_DSC_0098_f00168.jpg", "reports\\demo35_scored_repro\\V4_DSC_0098_f00252.jpg", "reports\\demo35_scored_repro\\V4_DSC_0098_f00336.jpg", "reports\\demo35_scored_repro\\V4_DSC_0098_f00420.jpg"], "bytes": 15900238}
+FEATURES: {"csv": "reports\\demo35_scored_repro\\V4_DSC_0098_features.csv", "n_rows": 400, "n_observed": 387, "observed_frac": 0.9675, "n_sids": 10, "n_windows": 20, "t_s_span": [2.01, 7.81], "bytes": 47591, "tensor_n_observed": 387, "tensor_observed_sum": 1541.4151}
+
+N_EVENT_RECORDS: 20
+EVENTS WITH NUMERIC fused: 20 / 20
+fused range: min=0.0576 max=0.8345 distinct=16
+first 3 events:
+   {"t_s": 6.01, "t0": 2.01, "sid": 0, "coverage": 1.0, "b1": -0.9934239983558655, "b2": 426.3849568838906, "b1_pct": 0.2878, "b2_pct": 0.8345, "fused": 0.2878, "category": "normal", "confidence": 0.4423, "n_at_or_above": 100, "novelty": 0.8345, "novelty_raw": 426.3849568838906, "novel": false}
+   {"t_s": 6.01, "t0": 2.01, "sid": 1, "coverage": 1.0, "b1": -0.7474073767662048, "b2": 558.289747345444, "b1_pct": 0.3525, "b2_pct": 0.8705, "fused": 0.3525, "category": "normal", "confidence": 0.4479, "n_at_or_above": 91, "novelty": 0.8705, "novelty_raw": 558.289747345444, "novel": false}
+   {"t_s": 6.01, "t0": 2.01, "sid": 2, "coverage": 1.0, "b1": -1.1242321729660034, "b2": 107.73916171513969, "b1_pct": 0.2662, "b2_pct": 0.7266, "fused": 0.2662, "category": "normal", "confidence": 0.4423, "n_at_or_above": 103, "novelty": 0.7266, "novelty_raw": 107.73916171513969, "novel": false}
+======================================================================
+[repro] wrote reports/demo35_scored_repro/_repro_return.json
+[repro] TOTAL WALL 61.3s

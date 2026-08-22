@@ -1,0 +1,25 @@
+[{"stream_name":"stdout","time":3.897074329,"data":"root = /kaggle/input/datasets/rimmajeed/examcheating-multiv-video-based-dataset\n"}
+,{"stream_name":"stdout","time":3.899609237,"data":"  V1: True  83 files\n"}
+,{"stream_name":"stdout","time":3.901185612,"data":"  V2: True  30 files\n"}
+,{"stream_name":"stdout","time":3.90426217,"data":"  V3: True  239 files\n"}
+,{"stream_name":"stdout","time":3.906162877,"data":"  V4: True  107 files\n"}
+,{"stream_name":"stdout","time":3.908324452,"data":"  V5: True  177 files\n"}
+,{"stream_name":"stdout","time":3.918292032,"data":"[A] 107 shared names, showing ['DSC_0032.MOV', 'DSC_0058.MOV', 'DSC_0085.MOV', 'DSC_0112.MOV', 'DSC_0139.MOV']\n"}
+,{"stream_name":"stdout","time":15.080540396,"data":"  wrote A_multiview_same_name.jpg  (3x5)\n"}
+,{"stream_name":"stdout","time":15.082533394,"data":"[B] behaviour-named V2 files: ['all_DSC_0037.MOV', 'copy.MOV', 'gesture_DSC_0034.MOV', 'mobile-2_DSC_0036.MOV', 'mobile_DSC_0035.MOV', 'notes_DSC_0033.MOV']\n"}
+,{"stream_name":"stdout","time":32.239664313,"data":"  wrote B_v2_labelled_realhall.jpg  (6x4)\n"}
+,{"stream_name":"stderr","time":41.984325407,"data":"[h264 @ 0x3e39c700] Invalid NAL unit size (524290 \u003e 106533).\n"}
+,{"stream_name":"stderr","time":41.984372716,"data":"[h264 @ 0x3e39c700] missing picture in access unit with size 106537\n"}
+,{"stream_name":"stderr","time":41.98459167,"data":"[h264 @ 0x3e4ce5c0] Invalid NAL unit size (524290 \u003e 106533).\n"}
+,{"stream_name":"stderr","time":41.984622353,"data":"[h264 @ 0x3e4ce5c0] Error splitting the input into NAL units.\n"}
+,{"stream_name":"stdout","time":42.082485217,"data":"  wrote C_phase_overview.jpg  (3x5)\n"}
+,{"stream_name":"stdout","time":44.583144388,"data":"  wrote D_720p_group.jpg  (2x4)\n"}
+,{"stream_name":"stdout","time":46.82624632,"data":"  wrote E_v1_and_crops.jpg  (2x5)\n"}
+,{"stream_name":"stdout","time":46.82628429,"data":"done\n"}
+,{"stream_name":"stderr","time":50.079645093,"data":"/usr/local/lib/python3.12/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":50.07968688,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":50.498230477,"data":"/usr/local/lib/python3.12/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":50.498265204,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":52.373880552,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":54.338992018,"data":"[NbConvertApp] Writing 306897 bytes to __results__.html\n"}
+]

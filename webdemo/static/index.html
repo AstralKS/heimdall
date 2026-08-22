@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<!-- viewport-fit=cover + safe-area padding in CSS keeps the sticky bar clear of
+     the iPhone notch and the home indicator. -->
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0A0E13">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<title>Dristi — proctoring review</title>
+<!-- No webfonts, no CDN, no external request of any kind: the demo WiFi may have
+     no route to the internet, and a blocked font request means invisible text. -->
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+
+<header class="statusbar">
+  <div class="wrap statusbar-in">
+    <span class="mark"><i class="mark-dot" aria-hidden="true"></i>DRISTI</span>
+    <span class="mark-sub">exam-hall review</span>
+    <span class="conn" id="conn"><i class="conn-dot" aria-hidden="true"></i><span id="conn-txt">linking</span></span>
+  </div>
+</header>
+
+<main class="wrap" id="app">
+
+  <section class="hero" id="hero" hidden>
+    <p class="eyebrow">Flagship capture</p>
+    <h1 class="hero-title" id="hero-title">—</h1>
+    <p class="hero-sub" id="hero-sub"></p>
+    <div class="stage" id="hero-stage"></div>
+    <p class="hero-blurb" id="hero-blurb"></p>
+    <div class="chips" id="hero-chips"></div>
+  </section>
+
+  <section class="sect" id="sect-clips" hidden>
+    <div class="sect-head">
+      <h2 class="sect-title">Recordings</h2>
+      <p class="sect-sub" id="clips-sub"></p>
+    </div>
+    <div id="clips"></div>
+  </section>
+
+  <section class="sect" id="sect-run" hidden>
+    <div class="sect-head">
+      <h2 class="sect-title">Run the pipeline</h2>
+      <p class="sect-sub">Re-analyses the probe clip on this machine, then rebuilds its
+        overlay above. Takes about 40 seconds on CPU.</p>
+    </div>
+    <div class="runner">
+      <button class="btn" id="run-btn" type="button">Analyse probe clip</button>
+      <div class="run-state" id="run-state" hidden>
+        <div class="run-row">
+          <span class="run-stage" id="run-stage">starting</span>
+          <span class="mono run-time" id="run-time">0.0s</span>
+        </div>
+        <div class="track"><i id="run-bar"></i></div>
+        <pre class="log mono" id="run-log" aria-live="polite"></pre>
+      </div>
+    </div>
+  </section>
+
+  <section class="sect" id="sect-gal" hidden>
+    <div class="sect-head">
+      <h2 class="sect-title">Frame evidence</h2>
+      <p class="sect-sub" id="gal-sub"></p>
+    </div>
+    <div id="galleries"></div>
+  </section>
+
+  <footer class="foot">
+    <p class="mono" id="foot-line">—</p>
+    <p class="foot-note">Overlays re-encoded to H.264 for phone playback. Source
+      renders in <span class="mono">reports/</span> are untouched.</p>
+  </footer>
+</main>
+
+<div class="boot" id="boot"><span class="mono">loading catalog…</span></div>
+
+<div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Enlarged frame">
+  <button class="lb-close" id="lb-close" type="button" aria-label="Close">✕</button>
+  <img id="lb-img" alt="">
+  <div class="lb-cap">
+    <span id="lb-label" class="lb-label"></span>
+    <span id="lb-path" class="mono lb-path"></span>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

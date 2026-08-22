@@ -1,0 +1,1476 @@
+{
+ "generated": "2026-08-22 12:18:05",
+ "clips": [
+  {
+   "id": "scored_0098",
+   "title": "Exam hall - scored",
+   "subtitle": "V4 / DSC_0098 / front-overhead",
+   "blurb": "Full live slice: YOLO11n person detection, seat-anchored Student_IDs, and the fitted anomaly scorer colouring each student by window risk.",
+   "src": "media/scored_0098.mp4",
+   "poster": "media/scored_0098.jpg",
+   "badges": [
+    "SCORED",
+    "10 students",
+    "2457 detections",
+    "20 windows"
+   ],
+   "stats": [
+    {
+     "k": "Source frames",
+     "v": "254"
+    },
+    {
+     "k": "Source fps",
+     "v": "30.0"
+    },
+    {
+     "k": "Person detections",
+     "v": "2457"
+    },
+    {
+     "k": "Students (seat IDs)",
+     "v": "10"
+    },
+    {
+     "k": "Feature rows",
+     "v": "400"
+    },
+    {
+     "k": "Observed",
+     "v": "96.8%"
+    },
+    {
+     "k": "Scored windows",
+     "v": "20"
+    },
+    {
+     "k": "Alert events",
+     "v": "20"
+    },
+    {
+     "k": "First Student_ID",
+     "v": "frame 120"
+    },
+    {
+     "k": "First score",
+     "v": "frame 360"
+    },
+    {
+     "k": "Detector",
+     "v": "yolo11n.pt"
+    },
+    {
+     "k": "Inference size",
+     "v": "1280"
+    },
+    {
+     "k": "Window / hop",
+     "v": "4.0s / 2.0s"
+    },
+    {
+     "k": "Device",
+     "v": "cpu"
+    }
+   ],
+   "categories": {
+    "normal": 15,
+    "suspicious": 5
+   },
+   "events": [
+    {
+     "t": 6.01,
+     "sid": 0,
+     "fused": 0.288,
+     "cat": "normal",
+     "conf": 0.442,
+     "novel": false
+    },
+    {
+     "t": 6.01,
+     "sid": 1,
+     "fused": 0.352,
+     "cat": "normal",
+     "conf": 0.448,
+     "novel": false
+    },
+    {
+     "t": 6.01,
+     "sid": 2,
+     "fused": 0.266,
+     "cat": "normal",
+     "conf": 0.442,
+     "novel": false
+    },
+    {
+     "t": 6.01,
+     "sid": 3,
+     "fused": 0.403,
+     "cat": "normal",
+     "conf": 0.465,
+     "novel": false
+    },
+    {
+     "t": 6.01,
+     "sid": 4,
+     "fused": 0.734,
+     "cat": "suspicious",
+     "conf": 0.548,
+     "novel": false
+    },
+    {
+     "t": 6.01,
+     "sid": 5,
+     "fused": 0.266,
+     "cat": "normal",
+     "conf": 0.442,
+     "novel": false
+    },
+    {
+     "t": 6.01,
+     "sid": 6,
+     "fused": 0.676,
+     "cat": "suspicious",
+     "conf": 0.522,
+     "novel": false
+    },
+    {
+     "t": 6.01,
+     "sid": 7,
+     "fused": 0.504,
+     "cat": "suspicious",
+     "conf": 0.507,
+     "novel": false
+    },
+    {
+     "t": 6.01,
+     "sid": 8,
+     "fused": 0.058,
+     "cat": "normal",
+     "conf": 0.356,
+     "novel": false
+    },
+    {
+     "t": 6.01,
+     "sid": 9,
+     "fused": 0.058,
+     "cat": "normal",
+     "conf": 0.356,
+     "novel": false
+    },
+    {
+     "t": 8.01,
+     "sid": 0,
+     "fused": 0.381,
+     "cat": "normal",
+     "conf": 0.46,
+     "novel": false
+    },
+    {
+     "t": 8.01,
+     "sid": 1,
+     "fused": 0.453,
+     "cat": "normal",
+     "conf": 0.487,
+     "novel": false
+    },
+    {
+     "t": 8.01,
+     "sid": 2,
+     "fused": 0.403,
+     "cat": "normal",
+     "conf": 0.465,
+     "novel": false
+    },
+    {
+     "t": 8.01,
+     "sid": 3,
+     "fused": 0.352,
+     "cat": "normal",
+     "conf": 0.448,
+     "novel": false
+    },
+    {
+     "t": 8.01,
+     "sid": 4,
+     "fused": 0.791,
+     "cat": "suspicious",
+     "conf": 0.548,
+     "novel": false
+    },
+    {
+     "t": 8.01,
+     "sid": 5,
+     "fused": 0.108,
+     "cat": "normal",
+     "conf": 0.376,
+     "novel": false
+    },
+    {
+     "t": 8.01,
+     "sid": 6,
+     "fused": 0.835,
+     "cat": "suspicious",
+     "conf": 0.6,
+     "novel": false
+    },
+    {
+     "t": 8.01,
+     "sid": 7,
+     "fused": 0.446,
+     "cat": "normal",
+     "conf": 0.487,
+     "novel": false
+    },
+    {
+     "t": 8.01,
+     "sid": 8,
+     "fused": 0.309,
+     "cat": "normal",
+     "conf": 0.443,
+     "novel": false
+    },
+    {
+     "t": 8.01,
+     "sid": 9,
+     "fused": 0.093,
+     "cat": "normal",
+     "conf": 0.37,
+     "novel": false
+    }
+   ],
+   "note": "REAL V4/DSC_0098.MOV front-overhead footage, real YOLO11n person dets at imgsz 1280, real seat-anchored Student_IDs, SCORED with the fitted scorer in models/anomaly (models/fit_all.py). WINDOW GEOMETRY IS FORCED BY ARITHMETIC, NOT PREFERENCE: the clip is 8.48 s and first_score_s = warmup_s + win_s, so the plan's 20 s warm-up + 10 s window would never score a single window - it would never even rea",
+   "source_path": "reports/demo35_scored_ORIG/V4_DSC_0098_overlay.mp4",
+   "regenerable": false,
+   "w": 960,
+   "h": 540,
+   "fps": 15.0,
+   "frames": 254,
+   "dur": 16.9,
+   "bytes": 7399985,
+   "src_bytes": 15900238
+  },
+  {
+   "id": "live_0098",
+   "title": "Exam hall - live features",
+   "subtitle": "V4 / DSC_0098 / measured glyphs",
+   "blurb": "Same footage without the trained scorer. Glyph bars under each label are measured features - height, speed, window coverage - never placeholders.",
+   "src": "media/live_0098.mp4",
+   "poster": "media/live_0098.jpg",
+   "badges": [
+    "UNSCORED",
+    "10 students",
+    "2457 detections",
+    "30 windows"
+   ],
+   "stats": [
+    {
+     "k": "Source frames",
+     "v": "254"
+    },
+    {
+     "k": "Source fps",
+     "v": "30.0"
+    },
+    {
+     "k": "Person detections",
+     "v": "2457"
+    },
+    {
+     "k": "Students (seat IDs)",
+     "v": "10"
+    },
+    {
+     "k": "Feature rows",
+     "v": "450"
+    },
+    {
+     "k": "Observed",
+     "v": "96.9%"
+    },
+    {
+     "k": "Scored windows",
+     "v": "30"
+    },
+    {
+     "k": "Alert events",
+     "v": "30"
+    },
+    {
+     "k": "First Student_ID",
+     "v": "frame 120"
+    },
+    {
+     "k": "First score",
+     "v": "frame 300"
+    },
+    {
+     "k": "Detector",
+     "v": "yolo11n.pt"
+    },
+    {
+     "k": "Inference size",
+     "v": "1280"
+    },
+    {
+     "k": "Window / hop",
+     "v": "3.0s / 1.5s"
+    },
+    {
+     "k": "Device",
+     "v": "cpu"
+    }
+   ],
+   "categories": {
+    "unscored": 30
+   },
+   "events": [
+    {
+     "t": 5.0,
+     "sid": 0,
+     "fused": 0.0,
+     "cat": "unscored",
+     "conf": 0.0,
+     "novel": false
+    },
+    {
+     "t": 5.0,
+     "sid": 1,
+     "fused": 0.0,
+     "cat": "unscored",
+     "conf": 0.0,
+     "novel": false
+    },
+    {
+     "t": 5.0,
+     "sid": 2,
+     "fused": 0.0,
+     "cat": "unscored",
+     "conf": 0.0,
+     "novel": false
+    },
+    {
+     "t": 5.0,
+     "sid": 3,
+     "fused": 0.0,
+     "cat": "unscored",
+     "conf": 0.0,
+     "novel": false
+    },
+    {
+     "t": 5.0,
+     "sid": 4,
+     "fused": 0.0,
+     "cat": "unscored",
+     "conf": 0.0,
+     "novel": false
+    },
+    {
+     "t": 5.0,
+     "sid": 5,
+     "fused": 0.0,
+     "cat": "unscored",
+     "conf": 0.0,
+     "novel": false
+    },
+    {
+     "t": 5.0,
+     "sid": 6,
+     "fused": 0.0,
+     "cat": "unscored",
+     "conf": 0.0,
+     "novel": false
+    },
+    {
+     "t": 5.0,
+     "sid": 7,
+     "fused": 0.0,
+     "cat": "unscored",
+     "conf": 0.0,
+     "novel": false
+    },
+    {
+     "t": 5.0,
+     "sid": 8,
+     "fused": 0.0,
+     "cat": "unscored",
+     "conf": 0.0,
+     "novel": false
+    },
+    {
+     "t": 5.0,
+     "sid": 9,
+     "fused": 0.0,
+     "cat": "unscored",
+     "conf": 0.0,
+     "novel": false
+    },
+    {
+     "t": 6.51,
+     "sid": 0,
+     "fused": 0.0,
+     "cat": "unscored",
+     "conf": 0.0,
+     "novel": false
+    },
+    {
+     "t": 6.51,
+     "sid": 1,
+     "fused": 0.0,
+     "cat": "unscored",
+     "conf": 0.0,
+     "novel": false
+    },
+    {
+     "t": 6.51,
+     "sid": 2,
+     "fused": 0.0,
+     "cat": "unscored",
+     "conf": 0.0,
+     "novel": false
+    },
+    {
+     "t": 6.51,
+     "sid": 3,
+     "fused": 0.0,
+     "cat": "unscored",
+     "conf": 0.0,
+     "novel": false
+    },
+    {
+     "t": 6.51,
+     "sid": 4,
+     "fused": 0.0,
+     "cat": "unscored",
+     "conf": 0.0,
+     "novel": false
+    },
+    {
+     "t": 6.51,
+     "sid": 5,
+     "fused": 0.0,
+     "cat": "unscored",
+     "conf": 0.0,
+     "novel": false
+    },
+    {
+     "t": 6.51,
+     "sid": 6,
+     "fused": 0.0,
+     "cat": "unscored",
+     "conf": 0.0,
+     "novel": false
+    },
+    {
+     "t": 6.51,
+     "sid": 7,
+     "fused": 0.0,
+     "cat": "unscored",
+     "conf": 0.0,
+     "novel": false
+    },
+    {
+     "t": 6.51,
+     "sid": 8,
+     "fused": 0.0,
+     "cat": "unscored",
+     "conf": 0.0,
+     "novel": false
+    },
+    {
+     "t": 6.51,
+     "sid": 9,
+     "fused": 0.0,
+     "cat": "unscored",
+     "conf": 0.0,
+     "novel": false
+    },
+    {
+     "t": 8.01,
+     "sid": 0,
+     "fused": 0.0,
+     "cat": "unscored",
+     "conf": 0.0,
+     "novel": false
+    },
+    {
+     "t": 8.01,
+     "sid": 1,
+     "fused": 0.0,
+     "cat": "unscored",
+     "conf": 0.0,
+     "novel": false
+    },
+    {
+     "t": 8.01,
+     "sid": 2,
+     "fused": 0.0,
+     "cat": "unscored",
+     "conf": 0.0,
+     "novel": false
+    },
+    {
+     "t": 8.01,
+     "sid": 3,
+     "fused": 0.0,
+     "cat": "unscored",
+     "conf": 0.0,
+     "novel": false
+    },
+    {
+     "t": 8.01,
+     "sid": 4,
+     "fused": 0.0,
+     "cat": "unscored",
+     "conf": 0.0,
+     "novel": false
+    },
+    {
+     "t": 8.01,
+     "sid": 5,
+     "fused": 0.0,
+     "cat": "unscored",
+     "conf": 0.0,
+     "novel": false
+    },
+    {
+     "t": 8.01,
+     "sid": 6,
+     "fused": 0.0,
+     "cat": "unscored",
+     "conf": 0.0,
+     "novel": false
+    },
+    {
+     "t": 8.01,
+     "sid": 7,
+     "fused": 0.0,
+     "cat": "unscored",
+     "conf": 0.0,
+     "novel": false
+    },
+    {
+     "t": 8.01,
+     "sid": 8,
+     "fused": 0.0,
+     "cat": "unscored",
+     "conf": 0.0,
+     "novel": false
+    },
+    {
+     "t": 8.01,
+     "sid": 9,
+     "fused": 0.0,
+     "cat": "unscored",
+     "conf": 0.0,
+     "novel": false
+    }
+   ],
+   "note": "REAL V4/DSC_0098.MOV front-overhead footage, real YOLO11n person dets, real seat-anchored Student_IDs. Window geometry scaled to 2/3/1.5 s because the clip is 8.48 s: the plan geometry (warmup 20 + win 10) needs a 30 s clip and 519/521 corpus videos are shorter. Scorer UNTRAINED -> every category is unscored and no numbers are drawn.",
+   "source_path": "reports/demo35_ORIG/V4_DSC_0098_overlay.mp4",
+   "regenerable": false,
+   "w": 960,
+   "h": 540,
+   "fps": 15.0,
+   "frames": 254,
+   "dur": 16.9,
+   "bytes": 7437779,
+   "src_bytes": 16110269
+  },
+  {
+   "id": "synth_crowd",
+   "title": "Synthetic crowded hall",
+   "subtitle": "20 s / dense seating",
+   "blurb": "Stress case with heavy occlusion, used to prove seat assignment survives crowding and identity does not swap between neighbours.",
+   "src": "media/synth_crowd.mp4",
+   "poster": "media/synth_crowd.jpg",
+   "badges": [
+    "UNSCORED",
+    "6 students",
+    "1755 detections",
+    "12 windows"
+   ],
+   "stats": [
+    {
+     "k": "Source frames",
+     "v": "300"
+    },
+    {
+     "k": "Source fps",
+     "v": "30.0"
+    },
+    {
+     "k": "Person detections",
+     "v": "1755"
+    },
+    {
+     "k": "Students (seat IDs)",
+     "v": "6"
+    },
+    {
+     "k": "Feature rows",
+     "v": "600"
+    },
+    {
+     "k": "Observed",
+     "v": "95.0%"
+    },
+    {
+     "k": "Scored windows",
+     "v": "12"
+    },
+    {
+     "k": "Alert events",
+     "v": "12"
+    },
+    {
+     "k": "First Student_ID",
+     "v": "frame 120"
+    },
+    {
+     "k": "First score",
+     "v": "frame 420"
+    },
+    {
+     "k": "Detector",
+     "v": "yolo11n.pt"
+    },
+    {
+     "k": "Inference size",
+     "v": "1280"
+    },
+    {
+     "k": "Window / hop",
+     "v": "10.0s / 5.0s"
+    },
+    {
+     "k": "Device",
+     "v": "cpu"
+    }
+   ],
+   "categories": {
+    "unscored": 12
+   },
+   "events": [
+    {
+     "t": 14.0,
+     "sid": 0,
+     "fused": 0.0,
+     "cat": "unscored",
+     "conf": 0.0,
+     "novel": false
+    },
+    {
+     "t": 14.0,
+     "sid": 1,
+     "fused": 0.0,
+     "cat": "unscored",
+     "conf": 0.0,
+     "novel": false
+    },
+    {
+     "t": 14.0,
+     "sid": 2,
+     "fused": 0.0,
+     "cat": "unscored",
+     "conf": 0.0,
+     "novel": false
+    },
+    {
+     "t": 14.0,
+     "sid": 3,
+     "fused": 0.0,
+     "cat": "unscored",
+     "conf": 0.0,
+     "novel": false
+    },
+    {
+     "t": 14.0,
+     "sid": 4,
+     "fused": 0.0,
+     "cat": "unscored",
+     "conf": 0.0,
+     "novel": false
+    },
+    {
+     "t": 14.0,
+     "sid": 5,
+     "fused": 0.0,
+     "cat": "unscored",
+     "conf": 0.0,
+     "novel": false
+    },
+    {
+     "t": 19.0,
+     "sid": 0,
+     "fused": 0.0,
+     "cat": "unscored",
+     "conf": 0.0,
+     "novel": false
+    },
+    {
+     "t": 19.0,
+     "sid": 1,
+     "fused": 0.0,
+     "cat": "unscored",
+     "conf": 0.0,
+     "novel": false
+    },
+    {
+     "t": 19.0,
+     "sid": 2,
+     "fused": 0.0,
+     "cat": "unscored",
+     "conf": 0.0,
+     "novel": false
+    },
+    {
+     "t": 19.0,
+     "sid": 3,
+     "fused": 0.0,
+     "cat": "unscored",
+     "conf": 0.0,
+     "novel": false
+    },
+    {
+     "t": 19.0,
+     "sid": 4,
+     "fused": 0.0,
+     "cat": "unscored",
+     "conf": 0.0,
+     "novel": false
+    },
+    {
+     "t": 19.0,
+     "sid": 5,
+     "fused": 0.0,
+     "cat": "unscored",
+     "conf": 0.0,
+     "novel": false
+    }
+   ],
+   "note": "synthetic clip + injected detector; SELF-TEST only",
+   "source_path": "reports/demo35_ORIG/TEST_demo35_synth_overlay.mp4",
+   "regenerable": false,
+   "w": 960,
+   "h": 540,
+   "fps": 15.0,
+   "frames": 300,
+   "dur": 20.0,
+   "bytes": 9727012,
+   "src_bytes": 36502082
+  },
+  {
+   "id": "track_0071",
+   "title": "Multi-object tracking",
+   "subtitle": "V3 / DSC_0071",
+   "blurb": "Tracker-only overlay: persistent track IDs across 10 s before any seat anchoring or scoring is applied.",
+   "src": "media/track_0071.mp4",
+   "poster": "media/track_0071.jpg",
+   "badges": [],
+   "stats": [],
+   "categories": {},
+   "events": [],
+   "note": "",
+   "source_path": "reports/k_track/ovl_V3_DSC_0071.mp4",
+   "regenerable": false,
+   "w": 960,
+   "h": 540,
+   "fps": 29.97,
+   "frames": 300,
+   "dur": 10.0,
+   "bytes": 9534955,
+   "src_bytes": 15063588
+  },
+  {
+   "id": "live_0151",
+   "title": "Probe clip - live render",
+   "subtitle": "V4 / DSC_0151 / regenerated on demand",
+   "blurb": "Short probe clip. This is the artifact the Run pipeline button rebuilds, so it is the one that changes while you watch.",
+   "src": "media/live_0151.mp4",
+   "poster": "media/live_0151.jpg",
+   "badges": [
+    "UNSCORED",
+    "258 detections"
+   ],
+   "stats": [
+    {
+     "k": "Source frames",
+     "v": "30"
+    },
+    {
+     "k": "Source fps",
+     "v": "30.0"
+    },
+    {
+     "k": "Person detections",
+     "v": "258"
+    },
+    {
+     "k": "Students (seat IDs)",
+     "v": "0"
+    },
+    {
+     "k": "Feature rows",
+     "v": "0"
+    },
+    {
+     "k": "Observed",
+     "v": "0.0%"
+    },
+    {
+     "k": "Scored windows",
+     "v": "0"
+    },
+    {
+     "k": "Alert events",
+     "v": "0"
+    },
+    {
+     "k": "First Student_ID",
+     "v": "frame 18"
+    },
+    {
+     "k": "Detector",
+     "v": "yolo11n.pt"
+    },
+    {
+     "k": "Inference size",
+     "v": "1280"
+    },
+    {
+     "k": "Window / hop",
+     "v": "10.0s / 5.0s"
+    },
+    {
+     "k": "Device",
+     "v": "cpu"
+    }
+   ],
+   "categories": {},
+   "events": [],
+   "note": "real footage, untrained scorer",
+   "source_path": "reports/demo35/V4_DSC_0151_overlay.mp4",
+   "regenerable": true,
+   "w": 960,
+   "h": 540,
+   "fps": 15.0,
+   "frames": 30,
+   "dur": 2.0,
+   "bytes": 942618,
+   "src_bytes": 1434169
+  },
+  {
+   "id": "track_0151",
+   "title": "Tracker probe",
+   "subtitle": "V3 / DSC_0151",
+   "blurb": "One-second tracker sanity clip.",
+   "src": "media/track_0151.mp4",
+   "poster": "media/track_0151.jpg",
+   "badges": [],
+   "stats": [],
+   "categories": {},
+   "events": [],
+   "note": "",
+   "source_path": "reports/k_track/ovl_V3_DSC_0151.mp4",
+   "regenerable": false,
+   "w": 960,
+   "h": 540,
+   "fps": 29.97,
+   "frames": 30,
+   "dur": 1.0,
+   "bytes": 928561,
+   "src_bytes": 1380691
+  },
+  {
+   "id": "orch_selftest",
+   "title": "Orchestrator self-test",
+   "subtitle": "synthetic / 20 s",
+   "blurb": "Deterministic synthetic scene the orchestrator renders to check the detect-track-identify-score wiring end to end.",
+   "src": "media/orch_selftest.mp4",
+   "poster": "media/orch_selftest.jpg",
+   "badges": [],
+   "stats": [],
+   "categories": {},
+   "events": [],
+   "note": "",
+   "source_path": "reports/orch_selftest.mp4",
+   "regenerable": false,
+   "w": 960,
+   "h": 540,
+   "fps": 30.0,
+   "frames": 600,
+   "dur": 20.0,
+   "bytes": 13168,
+   "src_bytes": 428836
+  }
+ ],
+ "galleries": [
+  {
+   "id": "showcase",
+   "title": "Showcase overlays",
+   "subtitle": "Full-resolution annotated frames",
+   "items": [
+    {
+     "thumb": "media/thumbs/showcase__01_real_normal.jpg",
+     "full": "media/full/showcase__01_real_normal.jpg",
+     "w": 1920,
+     "h": 1080,
+     "bytes": 174418,
+     "label": "01_real_normal",
+     "source_path": "reports/overlay/01_real_normal.png"
+    },
+    {
+     "thumb": "media/thumbs/showcase__02_real_high_anomaly.jpg",
+     "full": "media/full/showcase__02_real_high_anomaly.jpg",
+     "w": 1920,
+     "h": 1080,
+     "bytes": 173794,
+     "label": "02_real_high_anomaly",
+     "source_path": "reports/overlay/02_real_high_anomaly.png"
+    },
+    {
+     "thumb": "media/thumbs/showcase__03_real_unobserved.jpg",
+     "full": "media/full/showcase__03_real_unobserved.jpg",
+     "w": 1920,
+     "h": 1080,
+     "bytes": 170308,
+     "label": "03_real_unobserved",
+     "source_path": "reports/overlay/03_real_unobserved.png"
+    },
+    {
+     "thumb": "media/thumbs/showcase__04_synthetic_crowded_19.jpg",
+     "full": "media/full/showcase__04_synthetic_crowded_19.jpg",
+     "w": 1920,
+     "h": 1080,
+     "bytes": 84326,
+     "label": "04_synthetic_crowded_19",
+     "source_path": "reports/overlay/04_synthetic_crowded_19.png"
+    }
+   ]
+  },
+  {
+   "id": "scored",
+   "title": "Scored keyframes",
+   "subtitle": "Per-student risk colouring and alert outlines",
+   "items": [
+    {
+     "thumb": "media/thumbs/scored__V4_DSC_0098_f00000.jpg",
+     "full": "media/full/scored__V4_DSC_0098_f00000.jpg",
+     "w": 1920,
+     "h": 1080,
+     "bytes": 143978,
+     "label": "V4_DSC_0098_f00000",
+     "source_path": "reports/demo35_scored_ORIG/V4_DSC_0098_f00000.jpg"
+    },
+    {
+     "thumb": "media/thumbs/scored__V4_DSC_0098_f00084.jpg",
+     "full": "media/full/scored__V4_DSC_0098_f00084.jpg",
+     "w": 1920,
+     "h": 1080,
+     "bytes": 144316,
+     "label": "V4_DSC_0098_f00084",
+     "source_path": "reports/demo35_scored_ORIG/V4_DSC_0098_f00084.jpg"
+    },
+    {
+     "thumb": "media/thumbs/scored__V4_DSC_0098_f00168.jpg",
+     "full": "media/full/scored__V4_DSC_0098_f00168.jpg",
+     "w": 1920,
+     "h": 1080,
+     "bytes": 141669,
+     "label": "V4_DSC_0098_f00168",
+     "source_path": "reports/demo35_scored_ORIG/V4_DSC_0098_f00168.jpg"
+    },
+    {
+     "thumb": "media/thumbs/scored__V4_DSC_0098_f00252.jpg",
+     "full": "media/full/scored__V4_DSC_0098_f00252.jpg",
+     "w": 1920,
+     "h": 1080,
+     "bytes": 141641,
+     "label": "V4_DSC_0098_f00252",
+     "source_path": "reports/demo35_scored_ORIG/V4_DSC_0098_f00252.jpg"
+    },
+    {
+     "thumb": "media/thumbs/scored__V4_DSC_0098_f00336.jpg",
+     "full": "media/full/scored__V4_DSC_0098_f00336.jpg",
+     "w": 1920,
+     "h": 1080,
+     "bytes": 140544,
+     "label": "V4_DSC_0098_f00336",
+     "source_path": "reports/demo35_scored_ORIG/V4_DSC_0098_f00336.jpg"
+    },
+    {
+     "thumb": "media/thumbs/scored__V4_DSC_0098_f00420.jpg",
+     "full": "media/full/scored__V4_DSC_0098_f00420.jpg",
+     "w": 1920,
+     "h": 1080,
+     "bytes": 148389,
+     "label": "V4_DSC_0098_f00420",
+     "source_path": "reports/demo35_scored_ORIG/V4_DSC_0098_f00420.jpg"
+    }
+   ]
+  },
+  {
+   "id": "keyframes",
+   "title": "Live-slice keyframes",
+   "subtitle": "Seat anchoring and measured feature glyphs",
+   "items": [
+    {
+     "thumb": "media/thumbs/keyframes__V4_DSC_0098_f00000.jpg",
+     "full": "media/full/keyframes__V4_DSC_0098_f00000.jpg",
+     "w": 1920,
+     "h": 1080,
+     "bytes": 143978,
+     "label": "V4_DSC_0098_f00000",
+     "source_path": "reports/demo35_ORIG/V4_DSC_0098_f00000.jpg"
+    },
+    {
+     "thumb": "media/thumbs/keyframes__V4_DSC_0098_f00100.jpg",
+     "full": "media/full/keyframes__V4_DSC_0098_f00100.jpg",
+     "w": 1920,
+     "h": 1080,
+     "bytes": 145832,
+     "label": "V4_DSC_0098_f00100",
+     "source_path": "reports/demo35_ORIG/V4_DSC_0098_f00100.jpg"
+    },
+    {
+     "thumb": "media/thumbs/keyframes__V4_DSC_0098_f00200.jpg",
+     "full": "media/full/keyframes__V4_DSC_0098_f00200.jpg",
+     "w": 1920,
+     "h": 1080,
+     "bytes": 143234,
+     "label": "V4_DSC_0098_f00200",
+     "source_path": "reports/demo35_ORIG/V4_DSC_0098_f00200.jpg"
+    },
+    {
+     "thumb": "media/thumbs/keyframes__V4_DSC_0098_f00300.jpg",
+     "full": "media/full/keyframes__V4_DSC_0098_f00300.jpg",
+     "w": 1920,
+     "h": 1080,
+     "bytes": 153714,
+     "label": "V4_DSC_0098_f00300",
+     "source_path": "reports/demo35_ORIG/V4_DSC_0098_f00300.jpg"
+    },
+    {
+     "thumb": "media/thumbs/keyframes__V4_DSC_0098_f00400.jpg",
+     "full": "media/full/keyframes__V4_DSC_0098_f00400.jpg",
+     "w": 1920,
+     "h": 1080,
+     "bytes": 148244,
+     "label": "V4_DSC_0098_f00400",
+     "source_path": "reports/demo35_ORIG/V4_DSC_0098_f00400.jpg"
+    },
+    {
+     "thumb": "media/thumbs/keyframes__V4_DSC_0098_f00500.jpg",
+     "full": "media/full/keyframes__V4_DSC_0098_f00500.jpg",
+     "w": 1920,
+     "h": 1080,
+     "bytes": 155258,
+     "label": "V4_DSC_0098_f00500",
+     "source_path": "reports/demo35_ORIG/V4_DSC_0098_f00500.jpg"
+    },
+    {
+     "thumb": "media/thumbs/keyframes__TEST_demo35_synth_f00000.jpg",
+     "full": "media/full/keyframes__TEST_demo35_synth_f00000.jpg",
+     "w": 960,
+     "h": 540,
+     "bytes": 129324,
+     "label": "TEST_demo35_synth_f00000",
+     "source_path": "reports/demo35_ORIG/TEST_demo35_synth_f00000.jpg"
+    },
+    {
+     "thumb": "media/thumbs/keyframes__TEST_demo35_synth_f00120.jpg",
+     "full": "media/full/keyframes__TEST_demo35_synth_f00120.jpg",
+     "w": 960,
+     "h": 540,
+     "bytes": 115614,
+     "label": "TEST_demo35_synth_f00120",
+     "source_path": "reports/demo35_ORIG/TEST_demo35_synth_f00120.jpg"
+    },
+    {
+     "thumb": "media/thumbs/keyframes__TEST_demo35_synth_f00240.jpg",
+     "full": "media/full/keyframes__TEST_demo35_synth_f00240.jpg",
+     "w": 960,
+     "h": 540,
+     "bytes": 115380,
+     "label": "TEST_demo35_synth_f00240",
+     "source_path": "reports/demo35_ORIG/TEST_demo35_synth_f00240.jpg"
+    },
+    {
+     "thumb": "media/thumbs/keyframes__TEST_demo35_synth_f00360.jpg",
+     "full": "media/full/keyframes__TEST_demo35_synth_f00360.jpg",
+     "w": 960,
+     "h": 540,
+     "bytes": 125758,
+     "label": "TEST_demo35_synth_f00360",
+     "source_path": "reports/demo35_ORIG/TEST_demo35_synth_f00360.jpg"
+    },
+    {
+     "thumb": "media/thumbs/keyframes__TEST_demo35_synth_f00450.jpg",
+     "full": "media/full/keyframes__TEST_demo35_synth_f00450.jpg",
+     "w": 960,
+     "h": 540,
+     "bytes": 124562,
+     "label": "TEST_demo35_synth_f00450",
+     "source_path": "reports/demo35_ORIG/TEST_demo35_synth_f00450.jpg"
+    },
+    {
+     "thumb": "media/thumbs/keyframes__V4_DSC_0151_f00000.jpg",
+     "full": "media/full/keyframes__V4_DSC_0151_f00000.jpg",
+     "w": 1920,
+     "h": 1080,
+     "bytes": 110886,
+     "label": "V4_DSC_0151_f00000",
+     "source_path": "reports/demo35/V4_DSC_0151_f00000.jpg"
+    },
+    {
+     "thumb": "media/thumbs/keyframes__V4_DSC_0151_f00020.jpg",
+     "full": "media/full/keyframes__V4_DSC_0151_f00020.jpg",
+     "w": 1920,
+     "h": 1080,
+     "bytes": 112304,
+     "label": "V4_DSC_0151_f00020",
+     "source_path": "reports/demo35/V4_DSC_0151_f00020.jpg"
+    },
+    {
+     "thumb": "media/thumbs/keyframes__V4_DSC_0151_f00040.jpg",
+     "full": "media/full/keyframes__V4_DSC_0151_f00040.jpg",
+     "w": 1920,
+     "h": 1080,
+     "bytes": 109798,
+     "label": "V4_DSC_0151_f00040",
+     "source_path": "reports/demo35/V4_DSC_0151_f00040.jpg"
+    }
+   ]
+  },
+  {
+   "id": "phone",
+   "title": "Phone detection",
+   "subtitle": "Handheld-device evidence crops",
+   "items": [
+    {
+     "thumb": "media/thumbs/phone__frame_V4_DSC_0032_5.jpg",
+     "full": "media/full/phone__frame_V4_DSC_0032_5.jpg",
+     "w": 1920,
+     "h": 1080,
+     "bytes": 106857,
+     "label": "frame_V4_DSC_0032_5",
+     "source_path": "reports/k_phone/frame_V4_DSC_0032_5.jpg"
+    },
+    {
+     "thumb": "media/thumbs/phone__frame_V4_DSC_0047_5.jpg",
+     "full": "media/full/phone__frame_V4_DSC_0047_5.jpg",
+     "w": 1920,
+     "h": 1080,
+     "bytes": 127466,
+     "label": "frame_V4_DSC_0047_5",
+     "source_path": "reports/k_phone/frame_V4_DSC_0047_5.jpg"
+    },
+    {
+     "thumb": "media/thumbs/phone__frame_V4_DSC_0062_5.jpg",
+     "full": "media/full/phone__frame_V4_DSC_0062_5.jpg",
+     "w": 1920,
+     "h": 1080,
+     "bytes": 140865,
+     "label": "frame_V4_DSC_0062_5",
+     "source_path": "reports/k_phone/frame_V4_DSC_0062_5.jpg"
+    },
+    {
+     "thumb": "media/thumbs/phone__frame_V4_DSC_0077_5.jpg",
+     "full": "media/full/phone__frame_V4_DSC_0077_5.jpg",
+     "w": 1920,
+     "h": 1080,
+     "bytes": 126703,
+     "label": "frame_V4_DSC_0077_5",
+     "source_path": "reports/k_phone/frame_V4_DSC_0077_5.jpg"
+    },
+    {
+     "thumb": "media/thumbs/phone__frame_V4_DSC_0085_7.jpg",
+     "full": "media/full/phone__frame_V4_DSC_0085_7.jpg",
+     "w": 1920,
+     "h": 1080,
+     "bytes": 122475,
+     "label": "frame_V4_DSC_0085_7",
+     "source_path": "reports/k_phone/frame_V4_DSC_0085_7.jpg"
+    },
+    {
+     "thumb": "media/thumbs/phone__frame_V4_DSC_0093_5.jpg",
+     "full": "media/full/phone__frame_V4_DSC_0093_5.jpg",
+     "w": 1920,
+     "h": 1080,
+     "bytes": 123684,
+     "label": "frame_V4_DSC_0093_5",
+     "source_path": "reports/k_phone/frame_V4_DSC_0093_5.jpg"
+    },
+    {
+     "thumb": "media/thumbs/phone__frame_V5_DSC_0030_5.jpg",
+     "full": "media/full/phone__frame_V5_DSC_0030_5.jpg",
+     "w": 1920,
+     "h": 1080,
+     "bytes": 134318,
+     "label": "frame_V5_DSC_0030_5",
+     "source_path": "reports/k_phone/frame_V5_DSC_0030_5.jpg"
+    },
+    {
+     "thumb": "media/thumbs/phone__frame_V5_DSC_0088_5.jpg",
+     "full": "media/full/phone__frame_V5_DSC_0088_5.jpg",
+     "w": 1920,
+     "h": 1080,
+     "bytes": 151272,
+     "label": "frame_V5_DSC_0088_5",
+     "source_path": "reports/k_phone/frame_V5_DSC_0088_5.jpg"
+    },
+    {
+     "thumb": "media/thumbs/phone__frame_V5_DSC_0147_5.jpg",
+     "full": "media/full/phone__frame_V5_DSC_0147_5.jpg",
+     "w": 1920,
+     "h": 1080,
+     "bytes": 138888,
+     "label": "frame_V5_DSC_0147_5",
+     "source_path": "reports/k_phone/frame_V5_DSC_0147_5.jpg"
+    },
+    {
+     "thumb": "media/thumbs/phone__frame_V5_DSC_0206_5.jpg",
+     "full": "media/full/phone__frame_V5_DSC_0206_5.jpg",
+     "w": 1920,
+     "h": 1080,
+     "bytes": 137244,
+     "label": "frame_V5_DSC_0206_5",
+     "source_path": "reports/k_phone/frame_V5_DSC_0206_5.jpg"
+    }
+   ]
+  },
+  {
+   "id": "pose",
+   "title": "Pose estimation",
+   "subtitle": "YOLO11n-pose skeletons",
+   "items": [
+    {
+     "thumb": "media/thumbs/pose__pose_V3_DSC_0032_050.jpg",
+     "full": "media/full/pose__pose_V3_DSC_0032_050.jpg",
+     "w": 1920,
+     "h": 2160,
+     "bytes": 284155,
+     "label": "pose_V3_DSC_0032_050",
+     "source_path": "reports/k_pose/pose_V3_DSC_0032_050.jpg"
+    },
+    {
+     "thumb": "media/thumbs/pose__pose_V3_DSC_0071_050.jpg",
+     "full": "media/full/pose__pose_V3_DSC_0071_050.jpg",
+     "w": 1920,
+     "h": 2160,
+     "bytes": 260636,
+     "label": "pose_V3_DSC_0071_050",
+     "source_path": "reports/k_pose/pose_V3_DSC_0071_050.jpg"
+    },
+    {
+     "thumb": "media/thumbs/pose__pose_V3_DSC_0110_050.jpg",
+     "full": "media/full/pose__pose_V3_DSC_0110_050.jpg",
+     "w": 1920,
+     "h": 2160,
+     "bytes": 326814,
+     "label": "pose_V3_DSC_0110_050",
+     "source_path": "reports/k_pose/pose_V3_DSC_0110_050.jpg"
+    },
+    {
+     "thumb": "media/thumbs/pose__pose_V4_DSC_0032_050.jpg",
+     "full": "media/full/pose__pose_V4_DSC_0032_050.jpg",
+     "w": 1920,
+     "h": 2160,
+     "bytes": 274112,
+     "label": "pose_V4_DSC_0032_050",
+     "source_path": "reports/k_pose/pose_V4_DSC_0032_050.jpg"
+    },
+    {
+     "thumb": "media/thumbs/pose__pose_V4_DSC_0049_050.jpg",
+     "full": "media/full/pose__pose_V4_DSC_0049_050.jpg",
+     "w": 1920,
+     "h": 2160,
+     "bytes": 299644,
+     "label": "pose_V4_DSC_0049_050",
+     "source_path": "reports/k_pose/pose_V4_DSC_0049_050.jpg"
+    },
+    {
+     "thumb": "media/thumbs/pose__pose_V4_DSC_0066_050.jpg",
+     "full": "media/full/pose__pose_V4_DSC_0066_050.jpg",
+     "w": 1920,
+     "h": 2160,
+     "bytes": 328438,
+     "label": "pose_V4_DSC_0066_050",
+     "source_path": "reports/k_pose/pose_V4_DSC_0066_050.jpg"
+    },
+    {
+     "thumb": "media/thumbs/pose__pose_V5_DSC_0030_050.jpg",
+     "full": "media/full/pose__pose_V5_DSC_0030_050.jpg",
+     "w": 1920,
+     "h": 2160,
+     "bytes": 320010,
+     "label": "pose_V5_DSC_0030_050",
+     "source_path": "reports/k_pose/pose_V5_DSC_0030_050.jpg"
+    },
+    {
+     "thumb": "media/thumbs/pose__pose_V5_DSC_0059_050.jpg",
+     "full": "media/full/pose__pose_V5_DSC_0059_050.jpg",
+     "w": 1920,
+     "h": 2160,
+     "bytes": 350321,
+     "label": "pose_V5_DSC_0059_050",
+     "source_path": "reports/k_pose/pose_V5_DSC_0059_050.jpg"
+    },
+    {
+     "thumb": "media/thumbs/pose__pose_V5_DSC_0088_050.jpg",
+     "full": "media/full/pose__pose_V5_DSC_0088_050.jpg",
+     "w": 1920,
+     "h": 2160,
+     "bytes": 369444,
+     "label": "pose_V5_DSC_0088_050",
+     "source_path": "reports/k_pose/pose_V5_DSC_0088_050.jpg"
+    }
+   ]
+  },
+  {
+   "id": "headpose",
+   "title": "Head pose / gaze",
+   "subtitle": "Yaw-pitch estimates used for look-away features",
+   "items": [
+    {
+     "thumb": "media/thumbs/headpose__hp_V3_DSC_0032.jpg",
+     "full": "media/full/headpose__hp_V3_DSC_0032.jpg",
+     "w": 1920,
+     "h": 1080,
+     "bytes": 126334,
+     "label": "hp_V3_DSC_0032",
+     "source_path": "reports/k_headpose/hp_V3_DSC_0032.jpg"
+    },
+    {
+     "thumb": "media/thumbs/headpose__hp_V4_DSC_0032.jpg",
+     "full": "media/full/headpose__hp_V4_DSC_0032.jpg",
+     "w": 1920,
+     "h": 1080,
+     "bytes": 125594,
+     "label": "hp_V4_DSC_0032",
+     "source_path": "reports/k_headpose/hp_V4_DSC_0032.jpg"
+    },
+    {
+     "thumb": "media/thumbs/headpose__hp_V5_DSC_0030.jpg",
+     "full": "media/full/headpose__hp_V5_DSC_0030.jpg",
+     "w": 1920,
+     "h": 1080,
+     "bytes": 151320,
+     "label": "hp_V5_DSC_0030",
+     "source_path": "reports/k_headpose/hp_V5_DSC_0030.jpg"
+    },
+    {
+     "thumb": "media/thumbs/headpose__heads_V3_DSC_0032.jpg",
+     "full": "media/full/headpose__heads_V3_DSC_0032.jpg",
+     "w": 1200,
+     "h": 178,
+     "bytes": 36140,
+     "label": "heads_V3_DSC_0032",
+     "source_path": "reports/k_headpose/heads_V3_DSC_0032.jpg"
+    },
+    {
+     "thumb": "media/thumbs/headpose__heads_V4_DSC_0032.jpg",
+     "full": "media/full/headpose__heads_V4_DSC_0032.jpg",
+     "w": 1650,
+     "h": 178,
+     "bytes": 33440,
+     "label": "heads_V4_DSC_0032",
+     "source_path": "reports/k_headpose/heads_V4_DSC_0032.jpg"
+    },
+    {
+     "thumb": "media/thumbs/headpose__heads_V5_DSC_0030.jpg",
+     "full": "media/full/headpose__heads_V5_DSC_0030.jpg",
+     "w": 1800,
+     "h": 178,
+     "bytes": 34071,
+     "label": "heads_V5_DSC_0030",
+     "source_path": "reports/k_headpose/heads_V5_DSC_0030.jpg"
+    }
+   ]
+  },
+  {
+   "id": "track_frames",
+   "title": "Tracking keyframes",
+   "subtitle": "Track-ID persistence samples",
+   "items": [
+    {
+     "thumb": "media/thumbs/track_frames__ovl_V3_DSC_0071_00000.jpg",
+     "full": "media/full/track_frames__ovl_V3_DSC_0071_00000.jpg",
+     "w": 1920,
+     "h": 1080,
+     "bytes": 122451,
+     "label": "ovl_V3_DSC_0071_00000",
+     "source_path": "reports/k_track/ovl_V3_DSC_0071_00000.jpg"
+    },
+    {
+     "thumb": "media/thumbs/track_frames__ovl_V3_DSC_0071_00198.jpg",
+     "full": "media/full/track_frames__ovl_V3_DSC_0071_00198.jpg",
+     "w": 1920,
+     "h": 1080,
+     "bytes": 124259,
+     "label": "ovl_V3_DSC_0071_00198",
+     "source_path": "reports/k_track/ovl_V3_DSC_0071_00198.jpg"
+    },
+    {
+     "thumb": "media/thumbs/track_frames__ovl_V3_DSC_0071_00398.jpg",
+     "full": "media/full/track_frames__ovl_V3_DSC_0071_00398.jpg",
+     "w": 1920,
+     "h": 1080,
+     "bytes": 121303,
+     "label": "ovl_V3_DSC_0071_00398",
+     "source_path": "reports/k_track/ovl_V3_DSC_0071_00398.jpg"
+    },
+    {
+     "thumb": "media/thumbs/track_frames__ovl_V3_DSC_0071_00598.jpg",
+     "full": "media/full/track_frames__ovl_V3_DSC_0071_00598.jpg",
+     "w": 1920,
+     "h": 1080,
+     "bytes": 121224,
+     "label": "ovl_V3_DSC_0071_00598",
+     "source_path": "reports/k_track/ovl_V3_DSC_0071_00598.jpg"
+    },
+    {
+     "thumb": "media/thumbs/track_frames__ovl_V3_DSC_0151_00000.jpg",
+     "full": "media/full/track_frames__ovl_V3_DSC_0151_00000.jpg",
+     "w": 1920,
+     "h": 1080,
+     "bytes": 107648,
+     "label": "ovl_V3_DSC_0151_00000",
+     "source_path": "reports/k_track/ovl_V3_DSC_0151_00000.jpg"
+    },
+    {
+     "thumb": "media/thumbs/track_frames__ovl_V3_DSC_0151_00018.jpg",
+     "full": "media/full/track_frames__ovl_V3_DSC_0151_00018.jpg",
+     "w": 1920,
+     "h": 1080,
+     "bytes": 109071,
+     "label": "ovl_V3_DSC_0151_00018",
+     "source_path": "reports/k_track/ovl_V3_DSC_0151_00018.jpg"
+    },
+    {
+     "thumb": "media/thumbs/track_frames__ovl_V3_DSC_0151_00038.jpg",
+     "full": "media/full/track_frames__ovl_V3_DSC_0151_00038.jpg",
+     "w": 1920,
+     "h": 1080,
+     "bytes": 112461,
+     "label": "ovl_V3_DSC_0151_00038",
+     "source_path": "reports/k_track/ovl_V3_DSC_0151_00038.jpg"
+    },
+    {
+     "thumb": "media/thumbs/track_frames__ovl_V3_DSC_0151_00058.jpg",
+     "full": "media/full/track_frames__ovl_V3_DSC_0151_00058.jpg",
+     "w": 1920,
+     "h": 1080,
+     "bytes": 109558,
+     "label": "ovl_V3_DSC_0151_00058",
+     "source_path": "reports/k_track/ovl_V3_DSC_0151_00058.jpg"
+    }
+   ]
+  }
+ ],
+ "totals": {
+  "clips": 7,
+  "images": 57,
+  "media_bytes": 46481549
+ }
+}

@@ -1,0 +1,149 @@
+{
+ "video": "samples/examcheat_probe/DSC_0151.MOV",
+ "phase": "V4",
+ "stem": "V4_DSC_0151",
+ "params": {
+  "stride": 2,
+  "imgsz": 1280,
+  "conf": 0.25,
+  "weights": "yolo11n.pt",
+  "device": "cpu",
+  "win_s": 10.0,
+  "hop_s": 5.0,
+  "feat_hz": 5.0,
+  "warmup_s": 0.3,
+  "merge_frac": 2.0,
+  "alert_thr": 0.5,
+  "max_frames": 60
+ },
+ "scored": false,
+ "note": "real footage, untrained scorer",
+ "run": {
+  "file": "DSC_0151.MOV",
+  "n_frames": 30,
+  "fps": 30.0,
+  "n_dets": 258,
+  "n_events": 0,
+  "warmup_s_actual": 0.3,
+  "first_score_s": 10.3,
+  "dets_before_id": 80,
+  "reseats": [],
+  "live_collisions": {
+   "n_frames": 0,
+   "frac_frames": 0.0,
+   "unresolved_since_last_reseat": 0
+  },
+  "window_starts_per_tick": [],
+  "n_seats": 9,
+  "seat_metrics": {
+   "n_seats": 9,
+   "n_tracks": 9,
+   "track_id_breaks": 0,
+   "student_id_switches": 0,
+   "switch_rate": 0.0,
+   "sid_collisions": 0,
+   "collision_frame_frac": 0.0,
+   "peak_concurrent": 9,
+   "seats_over_peak": 0,
+   "seats_per_peak": 1.0,
+   "occupancy_frac_median": 1.0,
+   "occupancy_frac_min": 0.6,
+   "max_gap_frames": 4,
+   "n_frames_with_dets": 30,
+   "n_frames": 30
+  },
+  "frame_latency_s": {
+   "n": 30,
+   "p50": 0.24795,
+   "p95": 0.32261,
+   "p99": 14.09466,
+   "max": 19.70756
+  },
+  "stage_latency_s": {
+   "ingest": {
+    "n": 30,
+    "p50": 0.0,
+    "p95": 0.0,
+    "p99": 0.0,
+    "max": 0.0
+   },
+   "stabilize": {
+    "n": 30,
+    "p50": 0.00561,
+    "p95": 0.01607,
+    "p99": 0.04133,
+    "max": 0.04876
+   },
+   "detect": {
+    "n": 30,
+    "p50": 0.2265,
+    "p95": 0.28905,
+    "p99": 13.96335,
+    "max": 19.53398
+   },
+   "assign": {
+    "n": 30,
+    "p50": 2e-05,
+    "p95": 3e-05,
+    "p99": 0.01925,
+    "max": 0.0271
+   },
+   "draw": {
+    "n": 30,
+    "p50": 0.01528,
+    "p95": 0.03256,
+    "p99": 0.09892,
+    "max": 0.12393
+   }
+  },
+  "decision_latency_s": {
+   "structural_min": 0.0,
+   "structural_max": 5.0,
+   "structural_mean": 2.5,
+   "plus_score_compute_p95": null
+  },
+  "budget": {
+   "alert_delay_worst_s": 5.323,
+   "meets_target_3s": false,
+   "meets_ceiling_10s": true,
+   "dominant_term": "structural window delay (hop_s)",
+   "hop_s_for_3s_target": 2.68,
+   "realtime_factor": null
+  },
+  "video_s": 0.97
+ },
+ "features": {
+  "csv": "reports\\demo35\\V4_DSC_0151_features.csv",
+  "n_rows": 0,
+  "n_observed": 0,
+  "observed_frac": 0.0,
+  "n_sids": 0,
+  "n_windows": 0,
+  "t_s_span": [
+   null,
+   null
+  ],
+  "bytes": 109,
+  "tensor_n_observed": 0,
+  "tensor_observed_sum": 0.0
+ },
+ "overlay": {
+  "mp4": "reports\\demo35\\V4_DSC_0151_overlay.mp4",
+  "frames_written": 30,
+  "fps": 15.0,
+  "jpgs": [
+   "reports\\demo35\\V4_DSC_0151_f00000.jpg",
+   "reports\\demo35\\V4_DSC_0151_f00020.jpg",
+   "reports\\demo35\\V4_DSC_0151_f00040.jpg"
+  ],
+  "bytes": 1434169
+ },
+ "live": {
+  "first_frame_with_student_id": 18,
+  "first_frame_with_score": null,
+  "n_score_calls": 0,
+  "n_events": 0
+ },
+ "events": [],
+ "categories": {}
+}

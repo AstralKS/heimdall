@@ -1,0 +1,631 @@
+{
+ "gpu": "T4",
+ "stride": 2,
+ "feat_hz": 5.0,
+ "jobs": [
+  {
+   "phase": "V4",
+   "file": "DSC_0040.MOV",
+   "dur_s": 19.69,
+   "merge_frac": 0.4,
+   "warmup_s": 5.0,
+   "win_s": 6.0,
+   "hop_s": 3.0
+  },
+  {
+   "phase": "V5",
+   "file": "DSC_0136.MOV",
+   "dur_s": 21.42,
+   "merge_frac": 3.0,
+   "warmup_s": 5.0,
+   "win_s": 8.0,
+   "hop_s": 4.0
+  },
+  {
+   "phase": "V5",
+   "file": "DSC_0031.MOV",
+   "dur_s": 30.03,
+   "merge_frac": 4.0,
+   "warmup_s": 10.0,
+   "win_s": 10.0,
+   "hop_s": 5.0
+  }
+ ],
+ "results": [
+  {
+   "video": "/data/examcheat/V4/V4/DSC_0040.MOV",
+   "phase": "V4",
+   "stem": "V4_DSC_0040",
+   "params": {
+    "stride": 2,
+    "imgsz": 1280,
+    "conf": 0.25,
+    "weights": "/root/yolo11n.pt",
+    "device": "cuda:0",
+    "win_s": 6.0,
+    "hop_s": 3.0,
+    "feat_hz": 5.0,
+    "warmup_s": 5.0,
+    "merge_frac": 0.4,
+    "alert_thr": 0.5,
+    "max_frames": 900
+   },
+   "scored": false,
+   "note": "REAL V4/DSC_0040.MOV (19.69s) on Modal T4; merge_frac 0.4 is the value the corpus sweep selected for this video. Window geometry 6.0/3.0 with a 5.0s warm-up: the plan's 20s warm-up + 10s window needs a 30s clip and 519/521 corpus videos are shorter. SCORER UNTRAINED -- every category is 'unscored' and no anomaly numbers are drawn.",
+   "run": {
+    "file": "DSC_0040.MOV",
+    "n_frames": 590,
+    "fps": 30.0,
+    "n_dets": 6978,
+    "n_events": 37,
+    "warmup_s_actual": 5.0,
+    "first_score_s": 11.0,
+    "dets_before_id": 1772,
+    "reseats": [
+     {
+      "t_s": 15.52,
+      "trigger": "collisions",
+      "n_seats_before": 12,
+      "n_seats_after": 14,
+      "collisions_since_last": 3,
+      "n_sid_changed": 3421,
+      "n_sid_backfilled": 1772,
+      "n_dets_reassigned": 5509
+     }
+    ],
+    "live_collisions": {
+     "n_frames": 3,
+     "frac_frames": 0.0051,
+     "unresolved_since_last_reseat": 0
+    },
+    "window_starts_per_tick": [
+     1
+    ],
+    "n_seats": 14,
+    "seat_metrics": {
+     "n_seats": 14,
+     "n_tracks": 14,
+     "track_id_breaks": 0,
+     "student_id_switches": 70,
+     "switch_rate": 0.01003152765835483,
+     "sid_collisions": 0,
+     "collision_frame_frac": 0.0,
+     "peak_concurrent": 13,
+     "seats_over_peak": 1,
+     "seats_per_peak": 1.077,
+     "occupancy_frac_median": 1.0,
+     "occupancy_frac_min": 0.16440677966101694,
+     "max_gap_frames": 24,
+     "n_frames_with_dets": 590,
+     "n_frames": 590
+    },
+    "frame_latency_s": {
+     "n": 590,
+     "p50": 0.04899,
+     "p95": 0.05272,
+     "p99": 0.07436,
+     "max": 4.34719
+    },
+    "stage_latency_s": {
+     "ingest": {
+      "n": 590,
+      "p50": 0.0,
+      "p95": 0.0,
+      "p99": 0.0,
+      "max": 0.0
+     },
+     "stabilize": {
+      "n": 590,
+      "p50": 0.00545,
+      "p95": 0.00648,
+      "p99": 0.00679,
+      "max": 0.01129
+     },
+     "detect": {
+      "n": 590,
+      "p50": 0.02466,
+      "p95": 0.02617,
+      "p99": 0.02709,
+      "max": 4.24895
+     },
+     "assign": {
+      "n": 590,
+      "p50": 2e-05,
+      "p95": 7e-05,
+      "p99": 8e-05,
+      "max": 0.01333
+     },
+     "reseat": {
+      "n": 1,
+      "p50": 0.03808,
+      "p95": 0.03808,
+      "p99": 0.03808,
+      "max": 0.03808
+     },
+     "score": {
+      "n": 3,
+      "p50": 0.0233,
+      "p95": 0.02399,
+      "p99": 0.02405,
+      "max": 0.02406
+     },
+     "draw": {
+      "n": 590,
+      "p50": 0.01841,
+      "p95": 0.02072,
+      "p99": 0.02643,
+      "max": 0.08672
+     }
+    },
+    "decision_latency_s": {
+     "structural_min": 0.0,
+     "structural_max": 3.0,
+     "structural_mean": 1.5,
+     "plus_score_compute_p95": 0.02399
+    },
+    "budget": {
+     "alert_delay_worst_s": 3.077,
+     "meets_target_3s": false,
+     "meets_ceiling_10s": true,
+     "dominant_term": "structural window delay (hop_s)",
+     "hop_s_for_3s_target": 2.92,
+     "realtime_factor": null
+    },
+    "video_s": 19.65
+   },
+   "features": {
+    "csv": "/out/demo35/V4_DSC_0040_features.csv",
+    "n_rows": 1110,
+    "n_observed": 1079,
+    "observed_frac": 0.9721,
+    "n_sids": 13,
+    "n_windows": 37,
+    "t_s_span": [
+     5.01,
+     16.82
+    ],
+    "bytes": 133610,
+    "tensor_n_observed": 1079,
+    "tensor_observed_sum": 4607.6684
+   },
+   "overlay": {
+    "mp4": "/out/demo35/V4_DSC_0040_overlay.mp4",
+    "frames_written": 590,
+    "fps": 15.0,
+    "jpgs": [
+     "/out/demo35/V4_DSC_0040_f00000.jpg",
+     "/out/demo35/V4_DSC_0040_f00224.jpg",
+     "/out/demo35/V4_DSC_0040_f00448.jpg",
+     "/out/demo35/V4_DSC_0040_f00672.jpg",
+     "/out/demo35/V4_DSC_0040_f00896.jpg",
+     "/out/demo35/V4_DSC_0040_f01120.jpg"
+    ],
+    "bytes": 38085858
+   },
+   "live": {
+    "first_frame_with_student_id": 300,
+    "first_frame_with_score": 660,
+    "n_score_calls": 3,
+    "n_events": 37
+   },
+   "categories": {
+    "unscored": 37
+   },
+   "json": "/out/demo35/V4_DSC_0040_demo.json"
+  },
+  {
+   "video": "/data/examcheat/V5/V5/DSC_0136.MOV",
+   "phase": "V5",
+   "stem": "V5_DSC_0136",
+   "params": {
+    "stride": 2,
+    "imgsz": 1280,
+    "conf": 0.25,
+    "weights": "/root/yolo11n.pt",
+    "device": "cuda:0",
+    "win_s": 8.0,
+    "hop_s": 4.0,
+    "feat_hz": 5.0,
+    "warmup_s": 5.0,
+    "merge_frac": 3.0,
+    "alert_thr": 0.5,
+    "max_frames": 900
+   },
+   "scored": false,
+   "note": "REAL V5/DSC_0136.MOV (21.42s) on Modal T4; merge_frac 3.0 is the value the corpus sweep selected for this video. Window geometry 8.0/4.0 with a 5.0s warm-up: the plan's 20s warm-up + 10s window needs a 30s clip and 519/521 corpus videos are shorter. SCORER UNTRAINED -- every category is 'unscored' and no anomaly numbers are drawn.",
+   "run": {
+    "file": "DSC_0136.MOV",
+    "n_frames": 642,
+    "fps": 30.0,
+    "n_dets": 8113,
+    "n_events": 46,
+    "warmup_s_actual": 5.0,
+    "first_score_s": 13.0,
+    "dets_before_id": 1864,
+    "reseats": [
+     {
+      "t_s": 8.31,
+      "trigger": "collisions",
+      "n_seats_before": 19,
+      "n_seats_after": 19,
+      "collisions_since_last": 3,
+      "n_sid_changed": 161,
+      "n_sid_backfilled": 1864,
+      "n_dets_reassigned": 3081
+     },
+     {
+      "t_s": 13.31,
+      "trigger": "collisions",
+      "n_seats_before": 19,
+      "n_seats_after": 19,
+      "collisions_since_last": 4,
+      "n_sid_changed": 211,
+      "n_sid_backfilled": 0,
+      "n_dets_reassigned": 4964
+     },
+     {
+      "t_s": 18.32,
+      "trigger": "collisions",
+      "n_seats_before": 19,
+      "n_seats_after": 19,
+      "collisions_since_last": 10,
+      "n_sid_changed": 1304,
+      "n_sid_backfilled": 0,
+      "n_dets_reassigned": 6850
+     }
+    ],
+    "live_collisions": {
+     "n_frames": 19,
+     "frac_frames": 0.0296,
+     "unresolved_since_last_reseat": 2
+    },
+    "window_starts_per_tick": [
+     1
+    ],
+    "n_seats": 19,
+    "seat_metrics": {
+     "n_seats": 19,
+     "n_tracks": 38,
+     "track_id_breaks": 19,
+     "student_id_switches": 370,
+     "switch_rate": 0.045605817823246644,
+     "sid_collisions": 2,
+     "collision_frame_frac": 0.003115264797507788,
+     "peak_concurrent": 16,
+     "seats_over_peak": 3,
+     "seats_per_peak": 1.188,
+     "occupancy_frac_median": 0.9376947040498442,
+     "occupancy_frac_min": 0.012461059190031152,
+     "max_gap_frames": 353,
+     "n_frames_with_dets": 642,
+     "n_frames": 642
+    },
+    "frame_latency_s": {
+     "n": 642,
+     "p50": 0.04954,
+     "p95": 0.05331,
+     "p99": 0.07958,
+     "max": 4.16908
+    },
+    "stage_latency_s": {
+     "ingest": {
+      "n": 642,
+      "p50": 0.0,
+      "p95": 0.0,
+      "p99": 0.0,
+      "max": 0.0
+     },
+     "stabilize": {
+      "n": 642,
+      "p50": 0.00554,
+      "p95": 0.0065,
+      "p99": 0.00684,
+      "max": 0.01153
+     },
+     "detect": {
+      "n": 642,
+      "p50": 0.02488,
+      "p95": 0.02598,
+      "p99": 0.02735,
+      "max": 4.0675
+     },
+     "assign": {
+      "n": 642,
+      "p50": 3e-05,
+      "p95": 9e-05,
+      "p99": 0.0001,
+      "max": 0.01394
+     },
+     "reseat": {
+      "n": 3,
+      "p50": 0.03279,
+      "p95": 0.19717,
+      "p99": 0.21178,
+      "max": 0.21543
+     },
+     "score": {
+      "n": 3,
+      "p50": 0.03496,
+      "p95": 0.03988,
+      "p99": 0.04032,
+      "max": 0.04043
+     },
+     "draw": {
+      "n": 642,
+      "p50": 0.01889,
+      "p95": 0.02122,
+      "p99": 0.02705,
+      "max": 0.08976
+     }
+    },
+    "decision_latency_s": {
+     "structural_min": 0.0,
+     "structural_max": 4.0,
+     "structural_mean": 2.0,
+     "plus_score_compute_p95": 0.03988
+    },
+    "budget": {
+     "alert_delay_worst_s": 4.093,
+     "meets_target_3s": false,
+     "meets_ceiling_10s": true,
+     "dominant_term": "structural window delay (hop_s)",
+     "hop_s_for_3s_target": 2.91,
+     "realtime_factor": null
+    },
+    "video_s": 21.39
+   },
+   "features": {
+    "csv": "/out/demo35/V5_DSC_0136_features.csv",
+    "n_rows": 1840,
+    "n_observed": 1559,
+    "observed_frac": 0.8473,
+    "n_sids": 17,
+    "n_windows": 46,
+    "t_s_span": [
+     5.01,
+     20.82
+    ],
+    "bytes": 214935,
+    "tensor_n_observed": 1559,
+    "tensor_observed_sum": 6134.2895
+   },
+   "overlay": {
+    "mp4": "/out/demo35/V5_DSC_0136_overlay.mp4",
+    "frames_written": 642,
+    "fps": 15.0,
+    "jpgs": [
+     "/out/demo35/V5_DSC_0136_f00000.jpg",
+     "/out/demo35/V5_DSC_0136_f00224.jpg",
+     "/out/demo35/V5_DSC_0136_f00448.jpg",
+     "/out/demo35/V5_DSC_0136_f00672.jpg",
+     "/out/demo35/V5_DSC_0136_f00896.jpg",
+     "/out/demo35/V5_DSC_0136_f01120.jpg"
+    ],
+    "bytes": 44666112
+   },
+   "live": {
+    "first_frame_with_student_id": 300,
+    "first_frame_with_score": 780,
+    "n_score_calls": 3,
+    "n_events": 46
+   },
+   "categories": {
+    "unscored": 46
+   },
+   "json": "/out/demo35/V5_DSC_0136_demo.json"
+  },
+  {
+   "video": "/data/examcheat/V5/V5/DSC_0031.MOV",
+   "phase": "V5",
+   "stem": "V5_DSC_0031",
+   "params": {
+    "stride": 2,
+    "imgsz": 1280,
+    "conf": 0.25,
+    "weights": "/root/yolo11n.pt",
+    "device": "cuda:0",
+    "win_s": 10.0,
+    "hop_s": 5.0,
+    "feat_hz": 5.0,
+    "warmup_s": 10.0,
+    "merge_frac": 4.0,
+    "alert_thr": 0.5,
+    "max_frames": 900
+   },
+   "scored": false,
+   "note": "REAL V5/DSC_0031.MOV (30.03s) on Modal T4; merge_frac 4.0 is the value the corpus sweep selected for this video. Window geometry 10.0/5.0 with a 10.0s warm-up: the plan's 20s warm-up + 10s window needs a 30s clip and 519/521 corpus videos are shorter. SCORER UNTRAINED -- every category is 'unscored' and no anomaly numbers are drawn.",
+   "run": {
+    "file": "DSC_0031.MOV",
+    "n_frames": 900,
+    "fps": 30.0,
+    "n_dets": 12799,
+    "n_events": 44,
+    "warmup_s_actual": 10.01,
+    "first_score_s": 20.01,
+    "dets_before_id": 4180,
+    "reseats": [
+     {
+      "t_s": 10.94,
+      "trigger": "collisions",
+      "n_seats_before": 22,
+      "n_seats_after": 22,
+      "collisions_since_last": 3,
+      "n_sid_changed": 5,
+      "n_sid_backfilled": 4180,
+      "n_dets_reassigned": 4593
+     },
+     {
+      "t_s": 15.95,
+      "trigger": "collisions",
+      "n_seats_before": 22,
+      "n_seats_after": 26,
+      "collisions_since_last": 50,
+      "n_sid_changed": 6252,
+      "n_sid_backfilled": 0,
+      "n_dets_reassigned": 6725
+     },
+     {
+      "t_s": 20.95,
+      "trigger": "collisions",
+      "n_seats_before": 26,
+      "n_seats_after": 26,
+      "collisions_since_last": 135,
+      "n_sid_changed": 7432,
+      "n_sid_backfilled": 0,
+      "n_dets_reassigned": 8880
+     },
+     {
+      "t_s": 25.96,
+      "trigger": "collisions",
+      "n_seats_before": 26,
+      "n_seats_after": 26,
+      "collisions_since_last": 66,
+      "n_sid_changed": 3354,
+      "n_sid_backfilled": 0,
+      "n_dets_reassigned": 11120
+     }
+    ],
+    "live_collisions": {
+     "n_frames": 291,
+     "frac_frames": 0.3233,
+     "unresolved_since_last_reseat": 37
+    },
+    "window_starts_per_tick": [
+     1
+    ],
+    "n_seats": 26,
+    "seat_metrics": {
+     "n_seats": 26,
+     "n_tracks": 105,
+     "track_id_breaks": 79,
+     "student_id_switches": 4645,
+     "switch_rate": 0.36291897804515977,
+     "sid_collisions": 37,
+     "collision_frame_frac": 0.04111111111111111,
+     "peak_concurrent": 19,
+     "seats_over_peak": 7,
+     "seats_per_peak": 1.368,
+     "occupancy_frac_median": 0.5472222222222223,
+     "occupancy_frac_min": 0.0033333333333333335,
+     "max_gap_frames": 260,
+     "n_frames_with_dets": 900,
+     "n_frames": 900
+    },
+    "frame_latency_s": {
+     "n": 900,
+     "p50": 0.05737,
+     "p95": 0.06198,
+     "p99": 0.09491,
+     "max": 4.18216
+    },
+    "stage_latency_s": {
+     "ingest": {
+      "n": 900,
+      "p50": 0.0,
+      "p95": 0.0,
+      "p99": 0.0,
+      "max": 0.0
+     },
+     "stabilize": {
+      "n": 900,
+      "p50": 0.00655,
+      "p95": 0.00767,
+      "p99": 0.00969,
+      "max": 0.01635
+     },
+     "detect": {
+      "n": 900,
+      "p50": 0.02628,
+      "p95": 0.02778,
+      "p99": 0.03189,
+      "max": 4.07816
+     },
+     "assign": {
+      "n": 900,
+      "p50": 7e-05,
+      "p95": 0.00015,
+      "p99": 0.00017,
+      "max": 0.03478
+     },
+     "reseat": {
+      "n": 4,
+      "p50": 0.06134,
+      "p95": 0.08025,
+      "p99": 0.08174,
+      "max": 0.08211
+     },
+     "score": {
+      "n": 2,
+      "p50": 0.05846,
+      "p95": 0.05856,
+      "p99": 0.05857,
+      "max": 0.05857
+     },
+     "draw": {
+      "n": 900,
+      "p50": 0.02426,
+      "p95": 0.02733,
+      "p99": 0.03216,
+      "max": 0.09257
+     }
+    },
+    "decision_latency_s": {
+     "structural_min": 0.0,
+     "structural_max": 5.0,
+     "structural_mean": 2.5,
+     "plus_score_compute_p95": 0.05856
+    },
+    "budget": {
+     "alert_delay_worst_s": 5.121,
+     "meets_target_3s": false,
+     "meets_ceiling_10s": true,
+     "dominant_term": "structural window delay (hop_s)",
+     "hop_s_for_3s_target": 2.88,
+     "realtime_factor": null
+    },
+    "video_s": 30.0
+   },
+   "features": {
+    "csv": "/out/demo35/V5_DSC_0031_features.csv",
+    "n_rows": 2200,
+    "n_observed": 1469,
+    "observed_frac": 0.6677,
+    "n_sids": 26,
+    "n_windows": 44,
+    "t_s_span": [
+     10.02,
+     24.83
+    ],
+    "bytes": 244748,
+    "tensor_n_observed": 1469,
+    "tensor_observed_sum": 6131.4409
+   },
+   "overlay": {
+    "mp4": "/out/demo35/V5_DSC_0031_overlay.mp4",
+    "frames_written": 900,
+    "fps": 15.0,
+    "jpgs": [
+     "/out/demo35/V5_DSC_0031_f00000.jpg",
+     "/out/demo35/V5_DSC_0031_f00224.jpg",
+     "/out/demo35/V5_DSC_0031_f00448.jpg",
+     "/out/demo35/V5_DSC_0031_f00672.jpg",
+     "/out/demo35/V5_DSC_0031_f00896.jpg",
+     "/out/demo35/V5_DSC_0031_f01120.jpg",
+     "/out/demo35/V5_DSC_0031_f01344.jpg",
+     "/out/demo35/V5_DSC_0031_f01568.jpg"
+    ],
+    "bytes": 137645875
+   },
+   "live": {
+    "first_frame_with_student_id": 600,
+    "first_frame_with_score": 1200,
+    "n_score_calls": 2,
+    "n_events": 44
+   },
+   "categories": {
+    "unscored": 44
+   },
+   "json": "/out/demo35/V5_DSC_0031_demo.json"
+  }
+ ]
+}

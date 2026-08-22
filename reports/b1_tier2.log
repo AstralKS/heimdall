@@ -1,0 +1,31 @@
+windows (139, 50, 7) mask (139, 50) | bags 83 (28 cheat / 55 normal)
+groups@0.95 76 largest 4 singletons 72 | windows/bag {1: 42, 2: 30, 3: 8, 4: 2, 5: 1} | single-instance bags 42
+fold sizes [{'f': 0, 'bags': 17, 'pos': 6}, {'f': 1, 'bags': 17, 'pos': 6}, {'f': 2, 'bags': 17, 'pos': 6}, {'f': 3, 'bags': 16, 'pos': 5}, {'f': 4, 'bags': 16, 'pos': 5}]
+coverage: dominant mean 0.680 n=83 | non-dominant mean 0.110 n=56
+subset overlap: dominant&cov>=0.3 82 | dominant&cov<0.3 1 | non-dominant&cov>=0.3 5
+
+[1] PRIMARY: all windows, ch=24
+  true labels ch=24          bags  83 win 139 | OOF AP 0.473 [0.308,0.652] AUC 0.655 | train AP 0.648 gap +0.174 | chance 0.337 perm p 0.0515
+    fold 0 n_te 17 pos  6 train AP 0.605 test AP 0.650 chance 0.353 (71.9s)
+    fold 1 n_te 17 pos  6 train AP 0.705 test AP 0.574 chance 0.353 (46.5s)
+    fold 2 n_te 17 pos  6 train AP 0.638 test AP 0.418 chance 0.353 (43.8s)
+    fold 3 n_te 16 pos  5 train AP 0.668 test AP 0.379 chance 0.312 (48.4s)
+    fold 4 n_te 16 pos  5 train AP 0.621 test AP 0.698 chance 0.312 (50.4s)
+  F1-max 0.591 at thr -1.447: tp 26 fp 34 fn 2 tn 21 (P 0.433 R 0.929)
+
+[2] NEGATIVE CONTROL: shuffled TRAIN labels, scored on TRUE test labels
+  shuffle seed 7             bags  83 win 139 | OOF AP 0.349 [0.237,0.500] AUC 0.528 | train AP 0.716 gap +0.366 | chance 0.337 perm p 0.5989
+  shuffle seed 8             bags  83 win 139 | OOF AP 0.333 [0.219,0.489] AUC 0.477 | train AP 0.787 gap +0.455 | chance 0.337 perm p 0.7291
+  shuffle seed 9             bags  83 win 139 | OOF AP 0.331 [0.207,0.462] AUC 0.442 | train AP 0.694 gap +0.363 | chance 0.337 perm p 0.7308
+  shuffled mean 0.338 spread 0.018  (true 0.473, chance 0.337)
+
+[3] ABLATION coverage (ch=24)
+  all                        bags  83 win 139 | OOF AP 0.473 [0.308,0.652] AUC 0.655 | train AP 0.648 gap +0.174 | chance 0.337 perm p 0.0515
+  dominant                   bags  83 win  83 | OOF AP 0.564 [0.380,0.724] AUC 0.674 | train AP 0.680 gap +0.115 | chance 0.337 perm p 0.0027
+  cov>=0.3                   bags  82 win  87 | OOF AP 0.344 [0.233,0.488] AUC 0.554 | train AP 0.657 gap +0.313 | chance 0.329 perm p 0.5859
+
+[4] ABLATION capacity (all windows)
+  ch=24                      bags  83 win 139 | OOF AP 0.473 [0.308,0.652] AUC 0.655 | train AP 0.648 gap +0.174 | chance 0.337 perm p 0.0515
+  ch=8                       bags  83 win 139 | OOF AP 0.481 [0.317,0.651] AUC 0.627 | train AP 0.579 gap +0.099 | chance 0.337 perm p 0.0393
+
+wrote D:\Signal2\reports\b1_tier2.json  (766s total)

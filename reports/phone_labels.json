@@ -1,0 +1,10 @@
+{
+ "_doc": "Hand labels by eye from reports/k_phone/sheet_*.jpg (regions magnified 0.8-4.4x), plus targeted zooms on frame_*.jpg for ambiguous cases. Key = frame key, then student index as emitted by pipeline.phones.person_regions (sorted by y1,x1). 1 = a phone is visible somewhere in this student's padded region, 0 = none visible, -1 = cannot tell (excluded from P/R, counted and reported). Region-level GT deliberately matches the geometry the predictions are scored with; a phone visible in two overlapping regions therefore labels both.",
+ "V4_DSC_0085_7": {"0": 0, "1": 1, "2": 0, "3": 1, "4": 1, "5": 0, "6": 1, "7": 1, "8": 1},
+ "V4_DSC_0032_5": {"0": 0, "1": 0, "2": 0, "3": 0, "4": 0, "5": 1, "6": -1, "7": 0, "8": 0, "9": -1, "10": 0},
+ "V5_DSC_0030_5": {"0": 0, "1": 0, "2": 0, "3": 0, "4": 0, "5": 0, "6": 0, "7": 0, "8": 0, "9": 0, "10": 1, "11": 0},
+ "V4_DSC_0047_5": {"0": 0, "1": 0, "2": 0, "3": 0, "4": 0, "5": -1, "6": 0, "7": -1, "8": 1, "9": 0, "10": -1, "11": 0},
+ "V5_DSC_0088_5": {"0": 0, "1": 0, "2": 1, "3": 0, "4": 1, "5": 0, "6": -1, "7": 1, "8": 1, "9": 0, "10": 0, "11": 0, "12": 1, "13": 0, "14": 1, "15": 1, "16": 1, "17": 1, "18": 0},
+ "V4_DSC_0062_5": {"0": 0, "1": -1, "2": 0, "3": 0, "4": -1, "5": -1, "6": 0, "7": 0, "8": 0, "9": 0},
+ "V4_DSC_0077_5": {"0": 0, "1": -1, "2": 0, "3": 0, "4": -1, "5": -1, "6": 0, "7": 0, "8": 0}
+}

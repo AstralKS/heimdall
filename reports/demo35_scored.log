@@ -1,0 +1,98 @@
+{
+ "video": "samples/speedtest/DSC_0098.MOV",
+ "phase": "V4",
+ "stem": "V4_DSC_0098",
+ "params": {
+  "stride": 2,
+  "imgsz": 1280,
+  "conf": 0.25,
+  "weights": "yolo11n.pt",
+  "device": "cpu",
+  "win_s": 4.0,
+  "hop_s": 2.0,
+  "feat_hz": 5.0,
+  "warmup_s": 2.0,
+  "merge_frac": 0.4,
+  "alert_thr": 0.5,
+  "max_frames": 254
+ },
+ "scored": true,
+ "note": "REAL V4/DSC_0098.MOV front-overhead footage, real YOLO11n person dets at imgsz 1280, real seat-anchored Student_IDs, SCORED with the fitted scorer in models/anomaly (models/fit_all.py). WINDOW GEOMETRY IS FORCED BY ARITHMETIC, NOT PREFERENCE: the clip is 8.48 s and first_score_s = warmup_s + win_s, so the plan's 20 s warm-up + 10 s window would never score a single window - it would never even reach the first Student_ID. warmup 2.0 + win 4.0 / hop 2.0 is the largest geometry that scores anything on this clip. THE MODEL IS ONLY MARGINALLY BETTER THAN CHANCE AND IS NOT VALIDATED: pooled out-of-fold AP 0.4735 against chance 0.3373, ROC-AUC 0.6552, label-permutation p = 0.0515, and a 95% bootstrap CI of 0.308-0.652 that INCLUDES chance (reports/b1_tier2.json, grouped 5-fold CV). Fusion selected w=0.0, so B2 contributed nothing and the fused score is B1's percentile against the tier-2 calibration set. Calibration windows are tier-2 224x224 crops at T=50 (10 s at 5 Hz, imgsz 640); these are T=20 (4 s at 5 Hz) from a 1920x1080 hall at imgsz 1280 - an unquantified domain shift.",
+ "features": {
+  "csv": "reports\\demo35_scored\\V4_DSC_0098_features.csv",
+  "n_rows": 400,
+  "n_observed": 387,
+  "observed_frac": 0.9675,
+  "n_sids": 10,
+  "n_windows": 20,
+  "t_s_span": [
+   2.01,
+   7.81
+  ],
+  "bytes": 47588,
+  "tensor_n_observed": 387,
+  "tensor_observed_sum": 1541.415
+ },
+ "overlay": {
+  "mp4": "reports\\demo35_scored\\V4_DSC_0098_overlay.mp4",
+  "frames_written": 254,
+  "fps": 15.0,
+  "jpgs": [
+   "reports\\demo35_scored\\V4_DSC_0098_f00000.jpg",
+   "reports\\demo35_scored\\V4_DSC_0098_f00084.jpg",
+   "reports\\demo35_scored\\V4_DSC_0098_f00168.jpg",
+   "reports\\demo35_scored\\V4_DSC_0098_f00252.jpg",
+   "reports\\demo35_scored\\V4_DSC_0098_f00336.jpg",
+   "reports\\demo35_scored\\V4_DSC_0098_f00420.jpg"
+  ],
+  "bytes": 15900238
+ },
+ "live": {
+  "first_frame_with_student_id": 120,
+  "first_frame_with_score": 360,
+  "n_score_calls": 2,
+  "n_events": 20
+ },
+ "categories": {
+  "normal": 15,
+  "suspicious": 5
+ },
+ "json": "reports\\demo35_scored\\V4_DSC_0098_demo.json"
+}
+
+CATEGORIES {'normal': 15, 'suspicious': 5} | scored True
+CSV rows 400 == n_windows 20 x T 20 -> True | observed 387 (0.9675) | unobserved 13 | sids 10 | tensor observed 387 sum 1541.415
+unobserved rows written 13/400, non-zero among them 0 (must be 0)
+frames 254 seats 10 first_score_s 6.0 score calls 2 events 20 first frame with score 360 first frame with Student_ID 120
+ALERTS fused >= 0.5: 5
+  t0 4.01 sid 6 fused 0.8345 cat suspicious conf 0.6 n>= 24 b1 0.5432 b1_pct 0.8345 b2_pct 0.7986 novel False cov 1.0
+  t0 4.01 sid 4 fused 0.7914 cat suspicious conf 0.5484 n>= 30 b1 0.322 b1_pct 0.7914 b2_pct 0.7626 novel False cov 1.0
+  t0 2.01 sid 4 fused 0.7338 cat suspicious conf 0.5476 n>= 38 b1 0.134 b1_pct 0.7338 b2_pct 0.7554 novel False cov 1.0
+  t0 2.01 sid 6 fused 0.6763 cat suspicious conf 0.5217 n>= 46 b1 0.0338 b1_pct 0.6763 b2_pct 0.6763 novel False cov 1.0
+  t0 2.01 sid 7 fused 0.5036 cat suspicious conf 0.507 n>= 70 b1 -0.3216 b1_pct 0.5036 b2_pct 0.8489 novel False cov 1.0
+
+ALL EVENTS
+  t0 2.01 sid 0 fused 0.2878 normal conf 0.4423 b1 -0.9934 b2 426.39 nov 0.8345 novel False cov 1.0
+  t0 2.01 sid 1 fused 0.3525 normal conf 0.4479 b1 -0.7474 b2 558.29 nov 0.8705 novel False cov 1.0
+  t0 2.01 sid 2 fused 0.2662 normal conf 0.4423 b1 -1.1242 b2 107.74 nov 0.7266 novel False cov 1.0
+  t0 2.01 sid 3 fused 0.4029 normal conf 0.4651 b1 -0.5872 b2 456.91 nov 0.8489 novel False cov 1.0
+  t0 2.01 sid 4 fused 0.7338 suspicious conf 0.5476 b1 0.134 b2 166.66 nov 0.7554 novel False cov 1.0
+  t0 2.01 sid 5 fused 0.2662 normal conf 0.4423 b1 -1.2098 b2 245.42 nov 0.7986 novel False cov 1.0
+  t0 2.01 sid 6 fused 0.6763 suspicious conf 0.5217 b1 0.0338 b2 72.23 nov 0.6763 novel False cov 1.0
+  t0 2.01 sid 7 fused 0.5036 suspicious conf 0.507 b1 -0.3216 b2 462.7 nov 0.8489 novel False cov 1.0
+  t0 2.01 sid 8 fused 0.0576 normal conf 0.3561 b1 -3.8863 b2 45.23 nov 0.5899 novel False cov 0.8999999761581421
+  t0 2.01 sid 9 fused 0.0576 normal conf 0.3561 b1 -3.5288 b2 67.23 nov 0.6763 novel False cov 1.0
+  t0 4.01 sid 0 fused 0.3813 normal conf 0.4598 b1 -0.6214 b2 563.51 nov 0.8705 novel False cov 1.0
+  t0 4.01 sid 1 fused 0.4532 normal conf 0.4872 b1 -0.426 b2 574.01 nov 0.8777 novel False cov 1.0
+  t0 4.01 sid 2 fused 0.4029 normal conf 0.4651 b1 -0.581 b2 212.32 nov 0.7986 novel False cov 1.0
+  t0 4.01 sid 3 fused 0.3525 normal conf 0.4479 b1 -0.8231 b2 251.67 nov 0.7986 novel False cov 1.0
+  t0 4.01 sid 4 fused 0.7914 suspicious conf 0.5484 b1 0.322 b2 182.09 nov 0.7626 novel False cov 1.0
+  t0 4.01 sid 5 fused 0.1079 normal conf 0.376 b1 -2.7836 b2 750.45 nov 0.8921 novel False cov 1.0
+  t0 4.01 sid 6 fused 0.8345 suspicious conf 0.6 b1 0.5432 b2 207.4 nov 0.7986 novel False cov 1.0
+  t0 4.01 sid 7 fused 0.446 normal conf 0.4872 b1 -0.4389 b2 725.15 nov 0.8921 novel False cov 1.0
+  t0 4.01 sid 8 fused 0.3094 normal conf 0.4433 b1 -0.9081 b2 143.3 nov 0.741 novel False cov 0.44999998807907104
+  t0 4.01 sid 9 fused 0.0935 normal conf 0.3701 b1 -3.2002 b2 61.91 nov 0.6475 novel False cov 1.0
+
+STILLS ['reports\\demo35_scored\\V4_DSC_0098_f00000.jpg', 'reports\\demo35_scored\\V4_DSC_0098_f00084.jpg', 'reports\\demo35_scored\\V4_DSC_0098_f00168.jpg', 'reports\\demo35_scored\\V4_DSC_0098_f00252.jpg', 'reports\\demo35_scored\\V4_DSC_0098_f00336.jpg', 'reports\\demo35_scored\\V4_DSC_0098_f00420.jpg']
+MP4 reports\demo35_scored\V4_DSC_0098_overlay.mp4 15900238 bytes, 254 frames at 15.0 fps
+JSON reports\demo35_scored\V4_DSC_0098_demo.json

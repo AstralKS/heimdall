@@ -1,0 +1,2183 @@
+{
+ "n_labelled": 82,
+ "n_pos": 18,
+ "n_unsure": 12,
+ "rows": [
+  {
+   "cfg": "crop_x640",
+   "ap": 0.6982,
+   "best": {
+    "thr": 0.04,
+    "tp": 14,
+    "fp": 13,
+    "fn": 4,
+    "precision": 0.519,
+    "recall": 0.778,
+    "f1": 0.622
+   },
+   "latency_s": 24.229,
+   "sweep": [
+    {
+     "thr": 0.04,
+     "tp": 14,
+     "fp": 13,
+     "fn": 4,
+     "precision": 0.519,
+     "recall": 0.778,
+     "f1": 0.622
+    },
+    {
+     "thr": 0.05,
+     "tp": 12,
+     "fp": 13,
+     "fn": 6,
+     "precision": 0.48,
+     "recall": 0.667,
+     "f1": 0.558
+    },
+    {
+     "thr": 0.075,
+     "tp": 9,
+     "fp": 12,
+     "fn": 9,
+     "precision": 0.429,
+     "recall": 0.5,
+     "f1": 0.462
+    },
+    {
+     "thr": 0.1,
+     "tp": 9,
+     "fp": 10,
+     "fn": 9,
+     "precision": 0.474,
+     "recall": 0.5,
+     "f1": 0.486
+    },
+    {
+     "thr": 0.15,
+     "tp": 9,
+     "fp": 7,
+     "fn": 9,
+     "precision": 0.562,
+     "recall": 0.5,
+     "f1": 0.529
+    },
+    {
+     "thr": 0.2,
+     "tp": 9,
+     "fp": 2,
+     "fn": 9,
+     "precision": 0.818,
+     "recall": 0.5,
+     "f1": 0.621
+    },
+    {
+     "thr": 0.25,
+     "tp": 8,
+     "fp": 0,
+     "fn": 10,
+     "precision": 1.0,
+     "recall": 0.444,
+     "f1": 0.615
+    },
+    {
+     "thr": 0.3,
+     "tp": 7,
+     "fp": 0,
+     "fn": 11,
+     "precision": 1.0,
+     "recall": 0.389,
+     "f1": 0.56
+    },
+    {
+     "thr": 0.4,
+     "tp": 5,
+     "fp": 0,
+     "fn": 13,
+     "precision": 1.0,
+     "recall": 0.278,
+     "f1": 0.435
+    },
+    {
+     "thr": 0.5,
+     "tp": 5,
+     "fp": 0,
+     "fn": 13,
+     "precision": 1.0,
+     "recall": 0.278,
+     "f1": 0.435
+    },
+    {
+     "thr": 0.6,
+     "tp": 3,
+     "fp": 0,
+     "fn": 15,
+     "precision": 1.0,
+     "recall": 0.167,
+     "f1": 0.286
+    },
+    {
+     "thr": 0.7,
+     "tp": 3,
+     "fp": 0,
+     "fn": 15,
+     "precision": 1.0,
+     "recall": 0.167,
+     "f1": 0.286
+    },
+    {
+     "thr": 0.8,
+     "tp": 0,
+     "fp": 0,
+     "fn": 18,
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0
+    }
+   ],
+   "recall_ci95": [
+    0.548,
+    0.91
+   ],
+   "precision_ci95": [
+    0.34,
+    0.693
+   ],
+   "r_at_p50": 0.778,
+   "r_at_p70": 0.5
+  },
+  {
+   "cfg": "plain_n1920",
+   "ap": 0.6879,
+   "best": {
+    "thr": 0.04,
+    "tp": 11,
+    "fp": 3,
+    "fn": 7,
+    "precision": 0.786,
+    "recall": 0.611,
+    "f1": 0.688
+   },
+   "latency_s": 0.565,
+   "sweep": [
+    {
+     "thr": 0.04,
+     "tp": 11,
+     "fp": 3,
+     "fn": 7,
+     "precision": 0.786,
+     "recall": 0.611,
+     "f1": 0.688
+    },
+    {
+     "thr": 0.05,
+     "tp": 8,
+     "fp": 2,
+     "fn": 10,
+     "precision": 0.8,
+     "recall": 0.444,
+     "f1": 0.571
+    },
+    {
+     "thr": 0.075,
+     "tp": 7,
+     "fp": 2,
+     "fn": 11,
+     "precision": 0.778,
+     "recall": 0.389,
+     "f1": 0.519
+    },
+    {
+     "thr": 0.1,
+     "tp": 7,
+     "fp": 2,
+     "fn": 11,
+     "precision": 0.778,
+     "recall": 0.389,
+     "f1": 0.519
+    },
+    {
+     "thr": 0.15,
+     "tp": 5,
+     "fp": 1,
+     "fn": 13,
+     "precision": 0.833,
+     "recall": 0.278,
+     "f1": 0.417
+    },
+    {
+     "thr": 0.2,
+     "tp": 5,
+     "fp": 0,
+     "fn": 13,
+     "precision": 1.0,
+     "recall": 0.278,
+     "f1": 0.435
+    },
+    {
+     "thr": 0.25,
+     "tp": 3,
+     "fp": 0,
+     "fn": 15,
+     "precision": 1.0,
+     "recall": 0.167,
+     "f1": 0.286
+    },
+    {
+     "thr": 0.3,
+     "tp": 2,
+     "fp": 0,
+     "fn": 16,
+     "precision": 1.0,
+     "recall": 0.111,
+     "f1": 0.2
+    },
+    {
+     "thr": 0.4,
+     "tp": 2,
+     "fp": 0,
+     "fn": 16,
+     "precision": 1.0,
+     "recall": 0.111,
+     "f1": 0.2
+    },
+    {
+     "thr": 0.5,
+     "tp": 1,
+     "fp": 0,
+     "fn": 17,
+     "precision": 1.0,
+     "recall": 0.056,
+     "f1": 0.105
+    },
+    {
+     "thr": 0.6,
+     "tp": 1,
+     "fp": 0,
+     "fn": 17,
+     "precision": 1.0,
+     "recall": 0.056,
+     "f1": 0.105
+    },
+    {
+     "thr": 0.7,
+     "tp": 0,
+     "fp": 0,
+     "fn": 18,
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0
+    },
+    {
+     "thr": 0.8,
+     "tp": 0,
+     "fp": 0,
+     "fn": 18,
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0
+    }
+   ],
+   "recall_ci95": [
+    0.386,
+    0.797
+   ],
+   "precision_ci95": [
+    0.524,
+    0.924
+   ],
+   "r_at_p50": 0.611,
+   "r_at_p70": 0.611
+  },
+  {
+   "cfg": "plain_x1920",
+   "ap": 0.6879,
+   "best": {
+    "thr": 0.04,
+    "tp": 16,
+    "fp": 14,
+    "fn": 2,
+    "precision": 0.533,
+    "recall": 0.889,
+    "f1": 0.667
+   },
+   "latency_s": 10.582,
+   "sweep": [
+    {
+     "thr": 0.04,
+     "tp": 16,
+     "fp": 14,
+     "fn": 2,
+     "precision": 0.533,
+     "recall": 0.889,
+     "f1": 0.667
+    },
+    {
+     "thr": 0.05,
+     "tp": 14,
+     "fp": 12,
+     "fn": 4,
+     "precision": 0.538,
+     "recall": 0.778,
+     "f1": 0.636
+    },
+    {
+     "thr": 0.075,
+     "tp": 14,
+     "fp": 10,
+     "fn": 4,
+     "precision": 0.583,
+     "recall": 0.778,
+     "f1": 0.667
+    },
+    {
+     "thr": 0.1,
+     "tp": 13,
+     "fp": 9,
+     "fn": 5,
+     "precision": 0.591,
+     "recall": 0.722,
+     "f1": 0.65
+    },
+    {
+     "thr": 0.15,
+     "tp": 11,
+     "fp": 8,
+     "fn": 7,
+     "precision": 0.579,
+     "recall": 0.611,
+     "f1": 0.595
+    },
+    {
+     "thr": 0.2,
+     "tp": 10,
+     "fp": 5,
+     "fn": 8,
+     "precision": 0.667,
+     "recall": 0.556,
+     "f1": 0.606
+    },
+    {
+     "thr": 0.25,
+     "tp": 8,
+     "fp": 5,
+     "fn": 10,
+     "precision": 0.615,
+     "recall": 0.444,
+     "f1": 0.516
+    },
+    {
+     "thr": 0.3,
+     "tp": 8,
+     "fp": 4,
+     "fn": 10,
+     "precision": 0.667,
+     "recall": 0.444,
+     "f1": 0.533
+    },
+    {
+     "thr": 0.4,
+     "tp": 5,
+     "fp": 0,
+     "fn": 13,
+     "precision": 1.0,
+     "recall": 0.278,
+     "f1": 0.435
+    },
+    {
+     "thr": 0.5,
+     "tp": 4,
+     "fp": 0,
+     "fn": 14,
+     "precision": 1.0,
+     "recall": 0.222,
+     "f1": 0.364
+    },
+    {
+     "thr": 0.6,
+     "tp": 3,
+     "fp": 0,
+     "fn": 15,
+     "precision": 1.0,
+     "recall": 0.167,
+     "f1": 0.286
+    },
+    {
+     "thr": 0.7,
+     "tp": 1,
+     "fp": 0,
+     "fn": 17,
+     "precision": 1.0,
+     "recall": 0.056,
+     "f1": 0.105
+    },
+    {
+     "thr": 0.8,
+     "tp": 1,
+     "fp": 0,
+     "fn": 17,
+     "precision": 1.0,
+     "recall": 0.056,
+     "f1": 0.105
+    }
+   ],
+   "recall_ci95": [
+    0.672,
+    0.969
+   ],
+   "precision_ci95": [
+    0.361,
+    0.698
+   ],
+   "r_at_p50": 0.889,
+   "r_at_p70": 0.278
+  },
+  {
+   "cfg": "tile_n640",
+   "ap": 0.5973,
+   "best": {
+    "thr": 0.05,
+    "tp": 9,
+    "fp": 3,
+    "fn": 9,
+    "precision": 0.75,
+    "recall": 0.5,
+    "f1": 0.6
+   },
+   "latency_s": 1.29,
+   "sweep": [
+    {
+     "thr": 0.04,
+     "tp": 9,
+     "fp": 5,
+     "fn": 9,
+     "precision": 0.643,
+     "recall": 0.5,
+     "f1": 0.563
+    },
+    {
+     "thr": 0.05,
+     "tp": 9,
+     "fp": 3,
+     "fn": 9,
+     "precision": 0.75,
+     "recall": 0.5,
+     "f1": 0.6
+    },
+    {
+     "thr": 0.075,
+     "tp": 5,
+     "fp": 2,
+     "fn": 13,
+     "precision": 0.714,
+     "recall": 0.278,
+     "f1": 0.4
+    },
+    {
+     "thr": 0.1,
+     "tp": 5,
+     "fp": 1,
+     "fn": 13,
+     "precision": 0.833,
+     "recall": 0.278,
+     "f1": 0.417
+    },
+    {
+     "thr": 0.15,
+     "tp": 5,
+     "fp": 0,
+     "fn": 13,
+     "precision": 1.0,
+     "recall": 0.278,
+     "f1": 0.435
+    },
+    {
+     "thr": 0.2,
+     "tp": 5,
+     "fp": 0,
+     "fn": 13,
+     "precision": 1.0,
+     "recall": 0.278,
+     "f1": 0.435
+    },
+    {
+     "thr": 0.25,
+     "tp": 5,
+     "fp": 0,
+     "fn": 13,
+     "precision": 1.0,
+     "recall": 0.278,
+     "f1": 0.435
+    },
+    {
+     "thr": 0.3,
+     "tp": 5,
+     "fp": 0,
+     "fn": 13,
+     "precision": 1.0,
+     "recall": 0.278,
+     "f1": 0.435
+    },
+    {
+     "thr": 0.4,
+     "tp": 1,
+     "fp": 0,
+     "fn": 17,
+     "precision": 1.0,
+     "recall": 0.056,
+     "f1": 0.105
+    },
+    {
+     "thr": 0.5,
+     "tp": 1,
+     "fp": 0,
+     "fn": 17,
+     "precision": 1.0,
+     "recall": 0.056,
+     "f1": 0.105
+    },
+    {
+     "thr": 0.6,
+     "tp": 1,
+     "fp": 0,
+     "fn": 17,
+     "precision": 1.0,
+     "recall": 0.056,
+     "f1": 0.105
+    },
+    {
+     "thr": 0.7,
+     "tp": 0,
+     "fp": 0,
+     "fn": 18,
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0
+    },
+    {
+     "thr": 0.8,
+     "tp": 0,
+     "fp": 0,
+     "fn": 18,
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0
+    }
+   ],
+   "recall_ci95": [
+    0.29,
+    0.71
+   ],
+   "precision_ci95": [
+    0.468,
+    0.911
+   ],
+   "r_at_p50": 0.5,
+   "r_at_p70": 0.5
+  },
+  {
+   "cfg": "plain_n1280",
+   "ap": 0.5869,
+   "best": {
+    "thr": 0.04,
+    "tp": 6,
+    "fp": 1,
+    "fn": 12,
+    "precision": 0.857,
+    "recall": 0.333,
+    "f1": 0.48
+   },
+   "latency_s": 0.266,
+   "sweep": [
+    {
+     "thr": 0.04,
+     "tp": 6,
+     "fp": 1,
+     "fn": 12,
+     "precision": 0.857,
+     "recall": 0.333,
+     "f1": 0.48
+    },
+    {
+     "thr": 0.05,
+     "tp": 6,
+     "fp": 1,
+     "fn": 12,
+     "precision": 0.857,
+     "recall": 0.333,
+     "f1": 0.48
+    },
+    {
+     "thr": 0.075,
+     "tp": 4,
+     "fp": 0,
+     "fn": 14,
+     "precision": 1.0,
+     "recall": 0.222,
+     "f1": 0.364
+    },
+    {
+     "thr": 0.1,
+     "tp": 4,
+     "fp": 0,
+     "fn": 14,
+     "precision": 1.0,
+     "recall": 0.222,
+     "f1": 0.364
+    },
+    {
+     "thr": 0.15,
+     "tp": 4,
+     "fp": 0,
+     "fn": 14,
+     "precision": 1.0,
+     "recall": 0.222,
+     "f1": 0.364
+    },
+    {
+     "thr": 0.2,
+     "tp": 4,
+     "fp": 0,
+     "fn": 14,
+     "precision": 1.0,
+     "recall": 0.222,
+     "f1": 0.364
+    },
+    {
+     "thr": 0.25,
+     "tp": 1,
+     "fp": 0,
+     "fn": 17,
+     "precision": 1.0,
+     "recall": 0.056,
+     "f1": 0.105
+    },
+    {
+     "thr": 0.3,
+     "tp": 0,
+     "fp": 0,
+     "fn": 18,
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0
+    },
+    {
+     "thr": 0.4,
+     "tp": 0,
+     "fp": 0,
+     "fn": 18,
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0
+    },
+    {
+     "thr": 0.5,
+     "tp": 0,
+     "fp": 0,
+     "fn": 18,
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0
+    },
+    {
+     "thr": 0.6,
+     "tp": 0,
+     "fp": 0,
+     "fn": 18,
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0
+    },
+    {
+     "thr": 0.7,
+     "tp": 0,
+     "fp": 0,
+     "fn": 18,
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0
+    },
+    {
+     "thr": 0.8,
+     "tp": 0,
+     "fp": 0,
+     "fn": 18,
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0
+    }
+   ],
+   "recall_ci95": [
+    0.163,
+    0.563
+   ],
+   "precision_ci95": [
+    0.487,
+    0.974
+   ],
+   "r_at_p50": 0.333,
+   "r_at_p70": 0.333
+  },
+  {
+   "cfg": "tile_n320x2",
+   "ap": 0.4678,
+   "best": {
+    "thr": 0.075,
+    "tp": 6,
+    "fp": 3,
+    "fn": 12,
+    "precision": 0.667,
+    "recall": 0.333,
+    "f1": 0.444
+   },
+   "latency_s": 6.054,
+   "sweep": [
+    {
+     "thr": 0.04,
+     "tp": 8,
+     "fp": 11,
+     "fn": 10,
+     "precision": 0.421,
+     "recall": 0.444,
+     "f1": 0.432
+    },
+    {
+     "thr": 0.05,
+     "tp": 8,
+     "fp": 11,
+     "fn": 10,
+     "precision": 0.421,
+     "recall": 0.444,
+     "f1": 0.432
+    },
+    {
+     "thr": 0.075,
+     "tp": 6,
+     "fp": 3,
+     "fn": 12,
+     "precision": 0.667,
+     "recall": 0.333,
+     "f1": 0.444
+    },
+    {
+     "thr": 0.1,
+     "tp": 4,
+     "fp": 3,
+     "fn": 14,
+     "precision": 0.571,
+     "recall": 0.222,
+     "f1": 0.32
+    },
+    {
+     "thr": 0.15,
+     "tp": 2,
+     "fp": 2,
+     "fn": 16,
+     "precision": 0.5,
+     "recall": 0.111,
+     "f1": 0.182
+    },
+    {
+     "thr": 0.2,
+     "tp": 2,
+     "fp": 2,
+     "fn": 16,
+     "precision": 0.5,
+     "recall": 0.111,
+     "f1": 0.182
+    },
+    {
+     "thr": 0.25,
+     "tp": 2,
+     "fp": 0,
+     "fn": 16,
+     "precision": 1.0,
+     "recall": 0.111,
+     "f1": 0.2
+    },
+    {
+     "thr": 0.3,
+     "tp": 2,
+     "fp": 0,
+     "fn": 16,
+     "precision": 1.0,
+     "recall": 0.111,
+     "f1": 0.2
+    },
+    {
+     "thr": 0.4,
+     "tp": 1,
+     "fp": 0,
+     "fn": 17,
+     "precision": 1.0,
+     "recall": 0.056,
+     "f1": 0.105
+    },
+    {
+     "thr": 0.5,
+     "tp": 1,
+     "fp": 0,
+     "fn": 17,
+     "precision": 1.0,
+     "recall": 0.056,
+     "f1": 0.105
+    },
+    {
+     "thr": 0.6,
+     "tp": 1,
+     "fp": 0,
+     "fn": 17,
+     "precision": 1.0,
+     "recall": 0.056,
+     "f1": 0.105
+    },
+    {
+     "thr": 0.7,
+     "tp": 1,
+     "fp": 0,
+     "fn": 17,
+     "precision": 1.0,
+     "recall": 0.056,
+     "f1": 0.105
+    },
+    {
+     "thr": 0.8,
+     "tp": 0,
+     "fp": 0,
+     "fn": 18,
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0
+    }
+   ],
+   "recall_ci95": [
+    0.163,
+    0.563
+   ],
+   "precision_ci95": [
+    0.354,
+    0.879
+   ],
+   "r_at_p50": 0.333,
+   "r_at_p70": 0.111
+  },
+  {
+   "cfg": "crop_n640",
+   "ap": 0.4499,
+   "best": {
+    "thr": 0.1,
+    "tp": 6,
+    "fp": 2,
+    "fn": 12,
+    "precision": 0.75,
+    "recall": 0.333,
+    "f1": 0.462
+   },
+   "latency_s": 1.455,
+   "sweep": [
+    {
+     "thr": 0.04,
+     "tp": 6,
+     "fp": 6,
+     "fn": 12,
+     "precision": 0.5,
+     "recall": 0.333,
+     "f1": 0.4
+    },
+    {
+     "thr": 0.05,
+     "tp": 6,
+     "fp": 5,
+     "fn": 12,
+     "precision": 0.545,
+     "recall": 0.333,
+     "f1": 0.414
+    },
+    {
+     "thr": 0.075,
+     "tp": 6,
+     "fp": 3,
+     "fn": 12,
+     "precision": 0.667,
+     "recall": 0.333,
+     "f1": 0.444
+    },
+    {
+     "thr": 0.1,
+     "tp": 6,
+     "fp": 2,
+     "fn": 12,
+     "precision": 0.75,
+     "recall": 0.333,
+     "f1": 0.462
+    },
+    {
+     "thr": 0.15,
+     "tp": 5,
+     "fp": 2,
+     "fn": 13,
+     "precision": 0.714,
+     "recall": 0.278,
+     "f1": 0.4
+    },
+    {
+     "thr": 0.2,
+     "tp": 5,
+     "fp": 1,
+     "fn": 13,
+     "precision": 0.833,
+     "recall": 0.278,
+     "f1": 0.417
+    },
+    {
+     "thr": 0.25,
+     "tp": 4,
+     "fp": 1,
+     "fn": 14,
+     "precision": 0.8,
+     "recall": 0.222,
+     "f1": 0.348
+    },
+    {
+     "thr": 0.3,
+     "tp": 2,
+     "fp": 1,
+     "fn": 16,
+     "precision": 0.667,
+     "recall": 0.111,
+     "f1": 0.19
+    },
+    {
+     "thr": 0.4,
+     "tp": 2,
+     "fp": 0,
+     "fn": 16,
+     "precision": 1.0,
+     "recall": 0.111,
+     "f1": 0.2
+    },
+    {
+     "thr": 0.5,
+     "tp": 1,
+     "fp": 0,
+     "fn": 17,
+     "precision": 1.0,
+     "recall": 0.056,
+     "f1": 0.105
+    },
+    {
+     "thr": 0.6,
+     "tp": 1,
+     "fp": 0,
+     "fn": 17,
+     "precision": 1.0,
+     "recall": 0.056,
+     "f1": 0.105
+    },
+    {
+     "thr": 0.7,
+     "tp": 0,
+     "fp": 0,
+     "fn": 18,
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0
+    },
+    {
+     "thr": 0.8,
+     "tp": 0,
+     "fp": 0,
+     "fn": 18,
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0
+    }
+   ],
+   "recall_ci95": [
+    0.163,
+    0.563
+   ],
+   "precision_ci95": [
+    0.409,
+    0.929
+   ],
+   "r_at_p50": 0.333,
+   "r_at_p70": 0.333
+  },
+  {
+   "cfg": "crop_n1280",
+   "ap": 0.4142,
+   "best": {
+    "thr": 0.04,
+    "tp": 6,
+    "fp": 5,
+    "fn": 12,
+    "precision": 0.545,
+    "recall": 0.333,
+    "f1": 0.414
+   },
+   "latency_s": 7.593,
+   "sweep": [
+    {
+     "thr": 0.04,
+     "tp": 6,
+     "fp": 5,
+     "fn": 12,
+     "precision": 0.545,
+     "recall": 0.333,
+     "f1": 0.414
+    },
+    {
+     "thr": 0.05,
+     "tp": 6,
+     "fp": 5,
+     "fn": 12,
+     "precision": 0.545,
+     "recall": 0.333,
+     "f1": 0.414
+    },
+    {
+     "thr": 0.075,
+     "tp": 5,
+     "fp": 4,
+     "fn": 13,
+     "precision": 0.556,
+     "recall": 0.278,
+     "f1": 0.37
+    },
+    {
+     "thr": 0.1,
+     "tp": 3,
+     "fp": 4,
+     "fn": 15,
+     "precision": 0.429,
+     "recall": 0.167,
+     "f1": 0.24
+    },
+    {
+     "thr": 0.15,
+     "tp": 3,
+     "fp": 1,
+     "fn": 15,
+     "precision": 0.75,
+     "recall": 0.167,
+     "f1": 0.273
+    },
+    {
+     "thr": 0.2,
+     "tp": 3,
+     "fp": 0,
+     "fn": 15,
+     "precision": 1.0,
+     "recall": 0.167,
+     "f1": 0.286
+    },
+    {
+     "thr": 0.25,
+     "tp": 3,
+     "fp": 0,
+     "fn": 15,
+     "precision": 1.0,
+     "recall": 0.167,
+     "f1": 0.286
+    },
+    {
+     "thr": 0.3,
+     "tp": 3,
+     "fp": 0,
+     "fn": 15,
+     "precision": 1.0,
+     "recall": 0.167,
+     "f1": 0.286
+    },
+    {
+     "thr": 0.4,
+     "tp": 1,
+     "fp": 0,
+     "fn": 17,
+     "precision": 1.0,
+     "recall": 0.056,
+     "f1": 0.105
+    },
+    {
+     "thr": 0.5,
+     "tp": 0,
+     "fp": 0,
+     "fn": 18,
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0
+    },
+    {
+     "thr": 0.6,
+     "tp": 0,
+     "fp": 0,
+     "fn": 18,
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0
+    },
+    {
+     "thr": 0.7,
+     "tp": 0,
+     "fp": 0,
+     "fn": 18,
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0
+    },
+    {
+     "thr": 0.8,
+     "tp": 0,
+     "fp": 0,
+     "fn": 18,
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0
+    }
+   ],
+   "recall_ci95": [
+    0.163,
+    0.563
+   ],
+   "precision_ci95": [
+    0.28,
+    0.787
+   ],
+   "r_at_p50": 0.333,
+   "r_at_p70": 0.167
+  },
+  {
+   "cfg": "crop_phsh",
+   "ap": 0.35,
+   "best": {
+    "thr": 0.075,
+    "tp": 9,
+    "fp": 17,
+    "fn": 9,
+    "precision": 0.346,
+    "recall": 0.5,
+    "f1": 0.409
+   },
+   "latency_s": 1.393,
+   "sweep": [
+    {
+     "thr": 0.04,
+     "tp": 9,
+     "fp": 23,
+     "fn": 9,
+     "precision": 0.281,
+     "recall": 0.5,
+     "f1": 0.36
+    },
+    {
+     "thr": 0.05,
+     "tp": 9,
+     "fp": 20,
+     "fn": 9,
+     "precision": 0.31,
+     "recall": 0.5,
+     "f1": 0.383
+    },
+    {
+     "thr": 0.075,
+     "tp": 9,
+     "fp": 17,
+     "fn": 9,
+     "precision": 0.346,
+     "recall": 0.5,
+     "f1": 0.409
+    },
+    {
+     "thr": 0.1,
+     "tp": 7,
+     "fp": 14,
+     "fn": 11,
+     "precision": 0.333,
+     "recall": 0.389,
+     "f1": 0.359
+    },
+    {
+     "thr": 0.15,
+     "tp": 6,
+     "fp": 11,
+     "fn": 12,
+     "precision": 0.353,
+     "recall": 0.333,
+     "f1": 0.343
+    },
+    {
+     "thr": 0.2,
+     "tp": 5,
+     "fp": 9,
+     "fn": 13,
+     "precision": 0.357,
+     "recall": 0.278,
+     "f1": 0.313
+    },
+    {
+     "thr": 0.25,
+     "tp": 5,
+     "fp": 5,
+     "fn": 13,
+     "precision": 0.5,
+     "recall": 0.278,
+     "f1": 0.357
+    },
+    {
+     "thr": 0.3,
+     "tp": 4,
+     "fp": 2,
+     "fn": 14,
+     "precision": 0.667,
+     "recall": 0.222,
+     "f1": 0.333
+    },
+    {
+     "thr": 0.4,
+     "tp": 4,
+     "fp": 2,
+     "fn": 14,
+     "precision": 0.667,
+     "recall": 0.222,
+     "f1": 0.333
+    },
+    {
+     "thr": 0.5,
+     "tp": 0,
+     "fp": 2,
+     "fn": 18,
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0
+    },
+    {
+     "thr": 0.6,
+     "tp": 0,
+     "fp": 0,
+     "fn": 18,
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0
+    },
+    {
+     "thr": 0.7,
+     "tp": 0,
+     "fp": 0,
+     "fn": 18,
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0
+    },
+    {
+     "thr": 0.8,
+     "tp": 0,
+     "fp": 0,
+     "fn": 18,
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0
+    }
+   ],
+   "recall_ci95": [
+    0.29,
+    0.71
+   ],
+   "precision_ci95": [
+    0.194,
+    0.538
+   ],
+   "r_at_p50": 0.278,
+   "r_at_p70": 0.0
+  },
+  {
+   "cfg": "crop_ph8n",
+   "ap": 0.2867,
+   "best": {
+    "thr": 0.04,
+    "tp": 18,
+    "fp": 52,
+    "fn": 0,
+    "precision": 0.257,
+    "recall": 1.0,
+    "f1": 0.409
+   },
+   "latency_s": 1.405,
+   "sweep": [
+    {
+     "thr": 0.04,
+     "tp": 18,
+     "fp": 52,
+     "fn": 0,
+     "precision": 0.257,
+     "recall": 1.0,
+     "f1": 0.409
+    },
+    {
+     "thr": 0.05,
+     "tp": 18,
+     "fp": 52,
+     "fn": 0,
+     "precision": 0.257,
+     "recall": 1.0,
+     "f1": 0.409
+    },
+    {
+     "thr": 0.075,
+     "tp": 18,
+     "fp": 52,
+     "fn": 0,
+     "precision": 0.257,
+     "recall": 1.0,
+     "f1": 0.409
+    },
+    {
+     "thr": 0.1,
+     "tp": 18,
+     "fp": 52,
+     "fn": 0,
+     "precision": 0.257,
+     "recall": 1.0,
+     "f1": 0.409
+    },
+    {
+     "thr": 0.15,
+     "tp": 18,
+     "fp": 52,
+     "fn": 0,
+     "precision": 0.257,
+     "recall": 1.0,
+     "f1": 0.409
+    },
+    {
+     "thr": 0.2,
+     "tp": 16,
+     "fp": 50,
+     "fn": 2,
+     "precision": 0.242,
+     "recall": 0.889,
+     "f1": 0.381
+    },
+    {
+     "thr": 0.25,
+     "tp": 16,
+     "fp": 48,
+     "fn": 2,
+     "precision": 0.25,
+     "recall": 0.889,
+     "f1": 0.39
+    },
+    {
+     "thr": 0.3,
+     "tp": 15,
+     "fp": 44,
+     "fn": 3,
+     "precision": 0.254,
+     "recall": 0.833,
+     "f1": 0.39
+    },
+    {
+     "thr": 0.4,
+     "tp": 11,
+     "fp": 35,
+     "fn": 7,
+     "precision": 0.239,
+     "recall": 0.611,
+     "f1": 0.344
+    },
+    {
+     "thr": 0.5,
+     "tp": 11,
+     "fp": 26,
+     "fn": 7,
+     "precision": 0.297,
+     "recall": 0.611,
+     "f1": 0.4
+    },
+    {
+     "thr": 0.6,
+     "tp": 7,
+     "fp": 21,
+     "fn": 11,
+     "precision": 0.25,
+     "recall": 0.389,
+     "f1": 0.304
+    },
+    {
+     "thr": 0.7,
+     "tp": 6,
+     "fp": 19,
+     "fn": 12,
+     "precision": 0.24,
+     "recall": 0.333,
+     "f1": 0.279
+    },
+    {
+     "thr": 0.8,
+     "tp": 4,
+     "fp": 11,
+     "fn": 14,
+     "precision": 0.267,
+     "recall": 0.222,
+     "f1": 0.242
+    }
+   ],
+   "recall_ci95": [
+    0.824,
+    1.0
+   ],
+   "precision_ci95": [
+    0.169,
+    0.37
+   ],
+   "r_at_p50": 0.0,
+   "r_at_p70": 0.0
+  },
+  {
+   "cfg": "cls_driver",
+   "ap": 0.1788,
+   "best": {
+    "thr": 0.04,
+    "tp": 1,
+    "fp": 7,
+    "fn": 17,
+    "precision": 0.125,
+    "recall": 0.056,
+    "f1": 0.077
+   },
+   "latency_s": 0.257,
+   "sweep": [
+    {
+     "thr": 0.04,
+     "tp": 1,
+     "fp": 7,
+     "fn": 17,
+     "precision": 0.125,
+     "recall": 0.056,
+     "f1": 0.077
+    },
+    {
+     "thr": 0.05,
+     "tp": 0,
+     "fp": 5,
+     "fn": 18,
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0
+    },
+    {
+     "thr": 0.075,
+     "tp": 0,
+     "fp": 4,
+     "fn": 18,
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0
+    },
+    {
+     "thr": 0.1,
+     "tp": 0,
+     "fp": 1,
+     "fn": 18,
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0
+    },
+    {
+     "thr": 0.15,
+     "tp": 0,
+     "fp": 1,
+     "fn": 18,
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0
+    },
+    {
+     "thr": 0.2,
+     "tp": 0,
+     "fp": 1,
+     "fn": 18,
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0
+    },
+    {
+     "thr": 0.25,
+     "tp": 0,
+     "fp": 1,
+     "fn": 18,
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0
+    },
+    {
+     "thr": 0.3,
+     "tp": 0,
+     "fp": 1,
+     "fn": 18,
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0
+    },
+    {
+     "thr": 0.4,
+     "tp": 0,
+     "fp": 1,
+     "fn": 18,
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0
+    },
+    {
+     "thr": 0.5,
+     "tp": 0,
+     "fp": 0,
+     "fn": 18,
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0
+    },
+    {
+     "thr": 0.6,
+     "tp": 0,
+     "fp": 0,
+     "fn": 18,
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0
+    },
+    {
+     "thr": 0.7,
+     "tp": 0,
+     "fp": 0,
+     "fn": 18,
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0
+    },
+    {
+     "thr": 0.8,
+     "tp": 0,
+     "fp": 0,
+     "fn": 18,
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0
+    }
+   ],
+   "recall_ci95": [
+    0.01,
+    0.258
+   ],
+   "precision_ci95": [
+    0.022,
+    0.471
+   ],
+   "r_at_p50": 0.0,
+   "r_at_p70": 0.0
+  }
+ ],
+ "strat_top": {
+  "far": {
+   "n": 22,
+   "pos": 4,
+   "recall": 1.0
+  },
+  "mid": {
+   "n": 29,
+   "pos": 6,
+   "recall": 0.667
+  },
+  "near": {
+   "n": 19,
+   "pos": 8,
+   "recall": 0.75
+  },
+  "V4": {
+   "n": 40,
+   "pos": 8,
+   "recall": 0.875
+  },
+  "V5": {
+   "n": 30,
+   "pos": 10,
+   "recall": 0.7
+  }
+ },
+ "labels_used": [
+  {
+   "key": "V4_DSC_0085_7",
+   "phase": "V4",
+   "i": 0,
+   "y": 0,
+   "person_h": 132
+  },
+  {
+   "key": "V4_DSC_0085_7",
+   "phase": "V4",
+   "i": 1,
+   "y": 1,
+   "person_h": 137
+  },
+  {
+   "key": "V4_DSC_0085_7",
+   "phase": "V4",
+   "i": 2,
+   "y": 0,
+   "person_h": 169
+  },
+  {
+   "key": "V4_DSC_0085_7",
+   "phase": "V4",
+   "i": 3,
+   "y": 1,
+   "person_h": 148
+  },
+  {
+   "key": "V4_DSC_0085_7",
+   "phase": "V4",
+   "i": 4,
+   "y": 1,
+   "person_h": 204
+  },
+  {
+   "key": "V4_DSC_0085_7",
+   "phase": "V4",
+   "i": 5,
+   "y": 0,
+   "person_h": 161
+  },
+  {
+   "key": "V4_DSC_0085_7",
+   "phase": "V4",
+   "i": 6,
+   "y": 1,
+   "person_h": 322
+  },
+  {
+   "key": "V4_DSC_0085_7",
+   "phase": "V4",
+   "i": 7,
+   "y": 1,
+   "person_h": 252
+  },
+  {
+   "key": "V4_DSC_0085_7",
+   "phase": "V4",
+   "i": 8,
+   "y": 1,
+   "person_h": 315
+  },
+  {
+   "key": "V4_DSC_0032_5",
+   "phase": "V4",
+   "i": 0,
+   "y": 0,
+   "person_h": 160
+  },
+  {
+   "key": "V4_DSC_0032_5",
+   "phase": "V4",
+   "i": 1,
+   "y": 0,
+   "person_h": 183
+  },
+  {
+   "key": "V4_DSC_0032_5",
+   "phase": "V4",
+   "i": 2,
+   "y": 0,
+   "person_h": 245
+  },
+  {
+   "key": "V4_DSC_0032_5",
+   "phase": "V4",
+   "i": 3,
+   "y": 0,
+   "person_h": 232
+  },
+  {
+   "key": "V4_DSC_0032_5",
+   "phase": "V4",
+   "i": 4,
+   "y": 0,
+   "person_h": 196
+  },
+  {
+   "key": "V4_DSC_0032_5",
+   "phase": "V4",
+   "i": 5,
+   "y": 1,
+   "person_h": 261
+  },
+  {
+   "key": "V4_DSC_0032_5",
+   "phase": "V4",
+   "i": 6,
+   "y": -1,
+   "person_h": 310
+  },
+  {
+   "key": "V4_DSC_0032_5",
+   "phase": "V4",
+   "i": 7,
+   "y": 0,
+   "person_h": 241
+  },
+  {
+   "key": "V4_DSC_0032_5",
+   "phase": "V4",
+   "i": 8,
+   "y": 0,
+   "person_h": 507
+  },
+  {
+   "key": "V4_DSC_0032_5",
+   "phase": "V4",
+   "i": 9,
+   "y": -1,
+   "person_h": 422
+  },
+  {
+   "key": "V4_DSC_0032_5",
+   "phase": "V4",
+   "i": 10,
+   "y": 0,
+   "person_h": 336
+  },
+  {
+   "key": "V4_DSC_0047_5",
+   "phase": "V4",
+   "i": 0,
+   "y": 0,
+   "person_h": 110
+  },
+  {
+   "key": "V4_DSC_0047_5",
+   "phase": "V4",
+   "i": 1,
+   "y": 0,
+   "person_h": 84
+  },
+  {
+   "key": "V4_DSC_0047_5",
+   "phase": "V4",
+   "i": 2,
+   "y": 0,
+   "person_h": 170
+  },
+  {
+   "key": "V4_DSC_0047_5",
+   "phase": "V4",
+   "i": 3,
+   "y": 0,
+   "person_h": 143
+  },
+  {
+   "key": "V4_DSC_0047_5",
+   "phase": "V4",
+   "i": 4,
+   "y": 0,
+   "person_h": 107
+  },
+  {
+   "key": "V4_DSC_0047_5",
+   "phase": "V4",
+   "i": 5,
+   "y": -1,
+   "person_h": 143
+  },
+  {
+   "key": "V4_DSC_0047_5",
+   "phase": "V4",
+   "i": 6,
+   "y": 0,
+   "person_h": 141
+  },
+  {
+   "key": "V4_DSC_0047_5",
+   "phase": "V4",
+   "i": 7,
+   "y": -1,
+   "person_h": 198
+  },
+  {
+   "key": "V4_DSC_0047_5",
+   "phase": "V4",
+   "i": 8,
+   "y": 1,
+   "person_h": 203
+  },
+  {
+   "key": "V4_DSC_0047_5",
+   "phase": "V4",
+   "i": 9,
+   "y": 0,
+   "person_h": 245
+  },
+  {
+   "key": "V4_DSC_0047_5",
+   "phase": "V4",
+   "i": 10,
+   "y": -1,
+   "person_h": 250
+  },
+  {
+   "key": "V4_DSC_0047_5",
+   "phase": "V4",
+   "i": 11,
+   "y": 0,
+   "person_h": 265
+  },
+  {
+   "key": "V4_DSC_0062_5",
+   "phase": "V4",
+   "i": 0,
+   "y": 0,
+   "person_h": 125
+  },
+  {
+   "key": "V4_DSC_0062_5",
+   "phase": "V4",
+   "i": 1,
+   "y": -1,
+   "person_h": 114
+  },
+  {
+   "key": "V4_DSC_0062_5",
+   "phase": "V4",
+   "i": 2,
+   "y": 0,
+   "person_h": 147
+  },
+  {
+   "key": "V4_DSC_0062_5",
+   "phase": "V4",
+   "i": 3,
+   "y": 0,
+   "person_h": 137
+  },
+  {
+   "key": "V4_DSC_0062_5",
+   "phase": "V4",
+   "i": 4,
+   "y": -1,
+   "person_h": 194
+  },
+  {
+   "key": "V4_DSC_0062_5",
+   "phase": "V4",
+   "i": 5,
+   "y": -1,
+   "person_h": 162
+  },
+  {
+   "key": "V4_DSC_0062_5",
+   "phase": "V4",
+   "i": 6,
+   "y": 0,
+   "person_h": 239
+  },
+  {
+   "key": "V4_DSC_0062_5",
+   "phase": "V4",
+   "i": 7,
+   "y": 0,
+   "person_h": 216
+  },
+  {
+   "key": "V4_DSC_0062_5",
+   "phase": "V4",
+   "i": 8,
+   "y": 0,
+   "person_h": 263
+  },
+  {
+   "key": "V4_DSC_0062_5",
+   "phase": "V4",
+   "i": 9,
+   "y": 0,
+   "person_h": 301
+  },
+  {
+   "key": "V4_DSC_0077_5",
+   "phase": "V4",
+   "i": 0,
+   "y": 0,
+   "person_h": 128
+  },
+  {
+   "key": "V4_DSC_0077_5",
+   "phase": "V4",
+   "i": 1,
+   "y": -1,
+   "person_h": 118
+  },
+  {
+   "key": "V4_DSC_0077_5",
+   "phase": "V4",
+   "i": 2,
+   "y": 0,
+   "person_h": 152
+  },
+  {
+   "key": "V4_DSC_0077_5",
+   "phase": "V4",
+   "i": 3,
+   "y": 0,
+   "person_h": 146
+  },
+  {
+   "key": "V4_DSC_0077_5",
+   "phase": "V4",
+   "i": 4,
+   "y": -1,
+   "person_h": 212
+  },
+  {
+   "key": "V4_DSC_0077_5",
+   "phase": "V4",
+   "i": 5,
+   "y": -1,
+   "person_h": 181
+  },
+  {
+   "key": "V4_DSC_0077_5",
+   "phase": "V4",
+   "i": 6,
+   "y": 0,
+   "person_h": 230
+  },
+  {
+   "key": "V4_DSC_0077_5",
+   "phase": "V4",
+   "i": 7,
+   "y": 0,
+   "person_h": 192
+  },
+  {
+   "key": "V4_DSC_0077_5",
+   "phase": "V4",
+   "i": 8,
+   "y": 0,
+   "person_h": 290
+  },
+  {
+   "key": "V5_DSC_0030_5",
+   "phase": "V5",
+   "i": 0,
+   "y": 0,
+   "person_h": 179
+  },
+  {
+   "key": "V5_DSC_0030_5",
+   "phase": "V5",
+   "i": 1,
+   "y": 0,
+   "person_h": 106
+  },
+  {
+   "key": "V5_DSC_0030_5",
+   "phase": "V5",
+   "i": 2,
+   "y": 0,
+   "person_h": 116
+  },
+  {
+   "key": "V5_DSC_0030_5",
+   "phase": "V5",
+   "i": 3,
+   "y": 0,
+   "person_h": 200
+  },
+  {
+   "key": "V5_DSC_0030_5",
+   "phase": "V5",
+   "i": 4,
+   "y": 0,
+   "person_h": 123
+  },
+  {
+   "key": "V5_DSC_0030_5",
+   "phase": "V5",
+   "i": 5,
+   "y": 0,
+   "person_h": 124
+  },
+  {
+   "key": "V5_DSC_0030_5",
+   "phase": "V5",
+   "i": 6,
+   "y": 0,
+   "person_h": 239
+  },
+  {
+   "key": "V5_DSC_0030_5",
+   "phase": "V5",
+   "i": 7,
+   "y": 0,
+   "person_h": 191
+  },
+  {
+   "key": "V5_DSC_0030_5",
+   "phase": "V5",
+   "i": 8,
+   "y": 0,
+   "person_h": 211
+  },
+  {
+   "key": "V5_DSC_0030_5",
+   "phase": "V5",
+   "i": 9,
+   "y": 0,
+   "person_h": 227
+  },
+  {
+   "key": "V5_DSC_0030_5",
+   "phase": "V5",
+   "i": 10,
+   "y": 1,
+   "person_h": 285
+  },
+  {
+   "key": "V5_DSC_0030_5",
+   "phase": "V5",
+   "i": 11,
+   "y": 0,
+   "person_h": 331
+  },
+  {
+   "key": "V5_DSC_0088_5",
+   "phase": "V5",
+   "i": 0,
+   "y": 0,
+   "person_h": 73
+  },
+  {
+   "key": "V5_DSC_0088_5",
+   "phase": "V5",
+   "i": 1,
+   "y": 0,
+   "person_h": 171
+  },
+  {
+   "key": "V5_DSC_0088_5",
+   "phase": "V5",
+   "i": 2,
+   "y": 1,
+   "person_h": 266
+  },
+  {
+   "key": "V5_DSC_0088_5",
+   "phase": "V5",
+   "i": 3,
+   "y": 0,
+   "person_h": 118
+  },
+  {
+   "key": "V5_DSC_0088_5",
+   "phase": "V5",
+   "i": 4,
+   "y": 1,
+   "person_h": 109
+  },
+  {
+   "key": "V5_DSC_0088_5",
+   "phase": "V5",
+   "i": 5,
+   "y": 0,
+   "person_h": 276
+  },
+  {
+   "key": "V5_DSC_0088_5",
+   "phase": "V5",
+   "i": 6,
+   "y": -1,
+   "person_h": 115
+  },
+  {
+   "key": "V5_DSC_0088_5",
+   "phase": "V5",
+   "i": 7,
+   "y": 1,
+   "person_h": 217
+  },
+  {
+   "key": "V5_DSC_0088_5",
+   "phase": "V5",
+   "i": 8,
+   "y": 1,
+   "person_h": 145
+  },
+  {
+   "key": "V5_DSC_0088_5",
+   "phase": "V5",
+   "i": 9,
+   "y": 0,
+   "person_h": 168
+  },
+  {
+   "key": "V5_DSC_0088_5",
+   "phase": "V5",
+   "i": 10,
+   "y": 0,
+   "person_h": 383
+  },
+  {
+   "key": "V5_DSC_0088_5",
+   "phase": "V5",
+   "i": 11,
+   "y": 0,
+   "person_h": 278
+  },
+  {
+   "key": "V5_DSC_0088_5",
+   "phase": "V5",
+   "i": 12,
+   "y": 1,
+   "person_h": 189
+  },
+  {
+   "key": "V5_DSC_0088_5",
+   "phase": "V5",
+   "i": 13,
+   "y": 0,
+   "person_h": 131
+  },
+  {
+   "key": "V5_DSC_0088_5",
+   "phase": "V5",
+   "i": 14,
+   "y": 1,
+   "person_h": 391
+  },
+  {
+   "key": "V5_DSC_0088_5",
+   "phase": "V5",
+   "i": 15,
+   "y": 1,
+   "person_h": 185
+  },
+  {
+   "key": "V5_DSC_0088_5",
+   "phase": "V5",
+   "i": 16,
+   "y": 1,
+   "person_h": 207
+  },
+  {
+   "key": "V5_DSC_0088_5",
+   "phase": "V5",
+   "i": 17,
+   "y": 1,
+   "person_h": 304
+  },
+  {
+   "key": "V5_DSC_0088_5",
+   "phase": "V5",
+   "i": 18,
+   "y": 0,
+   "person_h": 298
+  }
+ ]
+}

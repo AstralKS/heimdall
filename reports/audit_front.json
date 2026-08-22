@@ -1,0 +1,32 @@
+{
+  "n_images": 1100,
+  "split_counts": {
+    "train": 799,
+    "valid": 116,
+    "test": 185
+  },
+  "scene_threshold": 0.9,
+  "n_scenes": 2,
+  "scene_sizes": [
+    569,
+    531
+  ],
+  "dup_threshold": 0.95,
+  "leakage": {
+    "valid": {
+      "n": 116,
+      "leaked_pct": 100.0,
+      "median_max_cos": 0.9971,
+      "max_cos": 0.9998
+    },
+    "test": {
+      "n": 185,
+      "leaked_pct": 100.0,
+      "median_max_cos": 0.997,
+      "max_cos": 0.9999
+    }
+  },
+  "median_frame_gap": 244,
+  "pct_gap_le_1": 0.27,
+  "longest_consecutive_run": 2
+}

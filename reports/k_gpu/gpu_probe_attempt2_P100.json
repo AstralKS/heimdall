@@ -1,0 +1,124 @@
+{
+ "host": {
+  "python": "3.12.13",
+  "platform": "Linux-6.12.90+-x86_64-with-glibc2.35",
+  "cpu_count": 4
+ },
+ "nvidia_smi": "Tesla P100-PCIE-16GB, 6.0, 16384 MiB, 580.159.04",
+ "torch": {
+  "version": "2.10.0+cu128",
+  "cuda_build": "12.8",
+  "cudnn": 91002,
+  "is_available": true,
+  "device_count": 1,
+  "device_name": "Tesla P100-PCIE-16GB",
+  "capability": [
+   6,
+   0
+  ],
+  "arch_list": [
+   "sm_70",
+   "sm_75",
+   "sm_80",
+   "sm_86",
+   "sm_90",
+   "sm_100",
+   "sm_120"
+  ]
+ },
+ "bare_matmul": {
+  "launched": null,
+  "synced": false,
+  "exception": "AcceleratorError: CUDA error: no kernel image is available for execution on the device\nSearch for `cudaErrorNoKernelImageForDevice' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.\nCUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.\nFor debugging consider passing CUDA_LAUNCH_BLOCKING=1\nCompile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.\n",
+  "value": null
+ },
+ "device_py_verdict": {
+  "device": "cpu",
+  "reason": "capability_too_low",
+  "detail": "sm_60 < sm_70",
+  "min_capability": [
+   7,
+   0
+  ],
+  "torch_version": "2.10.0+cu128",
+  "torch_cuda_build": "12.8",
+  "device_count": 1,
+  "device_name": "Tesla P100-PCIE-16GB",
+  "capability": [
+   6,
+   0
+  ],
+  "matmul_ok": null
+ },
+ "yolo": {
+  "gpu": {
+   "skipped": true,
+   "why": "capability_too_low"
+  },
+  "gpu_forced_anyway": {
+   "device": "cuda:0",
+   "per_frame_s": [],
+   "n_boxes": [],
+   "error": "AcceleratorError: CUDA error: no kernel image is available for execution on the device\nSearch for `cudaErrorNoKernelImageForDevice' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.\nCUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.\nFor debugging consider passing CUDA_LAUNCH_BLOCKING=1\nCompile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.\n"
+  },
+  "cpu": {
+   "device": "cpu",
+   "per_frame_s": [
+    7.2766,
+    0.4306,
+    0.3038,
+    0.2999,
+    0.2981,
+    0.2971,
+    0.2959,
+    0.2974,
+    0.3012,
+    0.3018,
+    0.3007,
+    0.2966
+   ],
+   "n_boxes": [
+    7,
+    8,
+    7,
+    7,
+    8,
+    7,
+    8,
+    9,
+    9,
+    9,
+    9,
+    8
+   ],
+   "error": null,
+   "warmup_first_frame_s": 7.2766,
+   "median_s": 0.2999,
+   "mean_s": 0.3112,
+   "n_timed": 11
+  }
+ },
+ "speedup": {
+  "measured": false,
+  "why": "capability_too_low"
+ },
+ "imgsz": 1280,
+ "video": {
+  "file": "DSC_0032.MOV",
+  "n_frames_total": 93,
+  "n_frames_used": 12,
+  "shape": [
+   1080,
+   1920,
+   3
+  ]
+ },
+ "gate_check": {
+  "expected_from_independent_facts": "cpu",
+  "device_py_returned": "cpu",
+  "agrees": true,
+  "yolo_gpu_worked": false,
+  "gate_was_right_end_to_end": true
+ },
+ "elapsed_s": 27.8
+}

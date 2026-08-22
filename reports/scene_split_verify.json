@@ -1,0 +1,43 @@
+{
+  "dup_threshold": 0.95,
+  "scene_threshold": 0.9,
+  "folds": {
+    "A": {
+      "test": {
+        "max_cos": 0.5061,
+        "median_max_cos": 0.4491,
+        "pct_at_or_above_limit": 0.0,
+        "limit": 0.9,
+        "gated": true,
+        "passed": true
+      },
+      "val": {
+        "max_cos": 0.9959,
+        "median_max_cos": 0.9882,
+        "pct_at_or_above_limit": 100.0,
+        "limit": 0.95,
+        "gated": false,
+        "passed": false
+      }
+    },
+    "B": {
+      "test": {
+        "max_cos": 0.5061,
+        "median_max_cos": 0.4305,
+        "pct_at_or_above_limit": 0.0,
+        "limit": 0.9,
+        "gated": true,
+        "passed": true
+      },
+      "val": {
+        "max_cos": 0.9994,
+        "median_max_cos": 0.9931,
+        "pct_at_or_above_limit": 100.0,
+        "limit": 0.95,
+        "gated": false,
+        "passed": false
+      }
+    }
+  },
+  "verdict": "PASS -- no scene-disjoint test frame has a near-duplicate in its train set"
+}

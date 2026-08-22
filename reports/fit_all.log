@@ -1,0 +1,91 @@
+tier 2: windows (139, 50, 7) bags 83 (28 cheat / 55 normal) window positives 47
+[B1] fitted on ALL 83 bags in 42.8s | params 6,841 | IN-SAMPLE bag AP 0.6613 AUC 0.7909 | IN-SAMPLE window AP 0.5394
+     IN-SAMPLE. NOT a capability estimate. The estimate is the CV: OOF AP 0.4735 vs chance 0.3373, perm p 0.0515, CI 0.308-0.652 (includes chance).
+[B2] descriptor (139, 30) | usable for the covariance 105/139 (< 5 observed cells excluded from the fit, still scored) | q 0.2 kept 84 iters 2 thr 47.72 | flag rate 0.396
+     in-sample q sweep (DIAGNOSTIC, selects nothing): {0.05: 0.3367, 0.1: 0.3453, 0.2: 0.341, 0.3: 0.3394, 0.4: 0.3403} vs chance AP 0.3381
+[F]  w selected 0.0 (b2_used False) | AP b1 0.5394 b2 0.341 fused 0.5394 gain 0.0 | bootstrap veto wins 0.75 (needs >= 0.95)
+     w sweep [{'w': 0.0, 'ap': 0.5394, 'auc': 0.7248}, {'w': 0.1, 'ap': 0.5445, 'auc': 0.7259}, {'w': 0.2, 'ap': 0.5466, 'auc': 0.7244}, {'w': 0.3, 'ap': 0.5387, 'auc': 0.7122}, {'w': 0.5, 'ap': 0.5226, 'auc': 0.6481}]
+     precision target 0.5: {'thr': 0.4892086330935252, 'precision': 0.5, 'recall': 0.7659574468085106, 'n_flagged': 72}
+     precision target 0.8: {'thr': 0.9928057553956835, 'precision': 1.0, 'recall': 0.0425531914893617, 'n_flagged': 2}
+     B2 CONTRIBUTED NOTHING: w=0.0 was kept, so the fused score IS B1's percentile. Not overridden. The novelty channel still reports B2 separately.
+[P]  round trip: 24 windows x 13 fields identical after reload | files ['b1_topkmil.pt', 'b2_trimmed_gaussian.npz', 'fusion_cal.npz', 'scorer.json']
+
+PROVENANCE {
+ "fitted_at": "2026-08-22T05:11:47",
+ "n_bags": 83,
+ "n_windows": 139,
+ "T": 50,
+ "d_in": 7,
+ "n_bag_pos": 28,
+ "n_window_pos": 47,
+ "held_out_fold": null,
+ "b1_hparams": {
+  "ch": 24,
+  "k_top": 3,
+  "seed": 0,
+  "epochs": 120,
+  "lr": 0.003,
+  "margin": 1.0,
+  "lam_sparse": 0.008,
+  "aug": true
+ },
+ "in_sample_bag_ap": 0.6613,
+ "in_sample_window_ap": 0.5394,
+ "in_sample_note": "in-sample, NOT a capability estimate",
+ "cv_copied_from_reports_b1_tier2_json": {
+  "pooled_oof_ap": 0.4734991694222928,
+  "pooled_oof_auc": 0.6551948051948052,
+  "ci95": [
+   0.30814388119590536,
+   0.6524004899677889
+  ],
+  "perm_p": 0.0514948505149485,
+  "chance": 0.3373493975903614,
+  "mean_train_ap": 0.647588061226662,
+  "gap": 0.1740888918043692,
+  "protocol": "grouped 5-fold CV, appearance groups at cosine 0.95, reports/b1_tier2.json",
+  "verdict": "NOT validated: the 95% CI includes chance and permutation p = 0.0515"
+ },
+ "b2_q": 0.2,
+ "b2_q_note": "code default; 4.3's sweep never settled and demoted B2",
+ "b2_q_sweep_in_sample_diagnostic": {
+  "0.05": 0.3367,
+  "0.1": 0.3453,
+  "0.2": 0.341,
+  "0.3": 0.3394,
+  "0.4": 0.3403
+ },
+ "w_selected": 0.0,
+ "b2_used": false,
+ "fusion": {
+  "ap_b1_alone": 0.5394,
+  "ap_b2_alone": 0.341,
+  "ap_fused": 0.5394,
+  "gain_over_b1": 0.0,
+  "bootstrap": {
+   "n_boot": 200,
+   "frac_resamples_fused_wins": 0.75
+  },
+  "thresholds": {
+   "0.5": {
+    "thr": 0.4892086330935252,
+    "precision": 0.5,
+    "recall": 0.7659574468085106,
+    "n_flagged": 72
+   },
+   "0.8": {
+    "thr": 0.9928057553956835,
+    "precision": 1.0,
+    "recall": 0.0425531914893617,
+    "n_flagged": 2
+   }
+  },
+  "novelty_cut_pct": 0.95,
+  "n_cal": 139,
+  "n_pos_cal": 47
+ },
+ "elapsed_s": 44.6
+}
+
+sanity, calibration windows scored through the reloaded scorer: {'normal': 3, 'suspicious': 19, 'cheating': 2} (these are tier-2 crops, not the demo)
+EXIT=0

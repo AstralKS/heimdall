@@ -1,0 +1,420 @@
+[{"stream_name":"stdout","time":1.998957974,"data":"=== /kaggle/input tree (2 levels) ===\n"}
+,{"stream_name":"stdout","time":1.999038792,"data":"  datasets/\n"}
+,{"stream_name":"stdout","time":1.999060216,"data":"     rimmajeed/  1\n"}
+,{"stream_name":"stdout","time":3.16001248,"data":"=== using root: /kaggle/input/datasets ===\n"}
+,{"stream_name":"stdout","time":3.198770595,"data":"found 786 video files under /kaggle/input/datasets\n"}
+,{"stream_name":"stdout","time":3.19880771,"data":"probing with 8 workers ...\n"}
+,{"stream_name":"stdout","time":74.330956981,"data":"  100/786  (72s)\n"}
+,{"stream_name":"stdout","time":156.041931876,"data":"  200/786  (154s)\n"}
+,{"stream_name":"stdout","time":242.640147833,"data":"  300/786  (241s)\n"}
+,{"stream_name":"stdout","time":331.995903562,"data":"  400/786  (330s)\n"}
+,{"stream_name":"stderr","time":391.507479111,"data":"[h264 @ 0x7e79cc1b2680] Error splitting the input into NAL units.\n"}
+,{"stream_name":"stderr","time":410.829128894,"data":"[h264 @ 0x7e79cc1a59c0] left block unavailable for requested intra mode\n"}
+,{"stream_name":"stderr","time":410.82917644,"data":"[h264 @ 0x7e79cc1a59c0] error while decoding MB 0 22, bytestream 169789\n"}
+,{"stream_name":"stderr","time":417.30269263,"data":"[h264 @ 0x7e79d4019e80] Invalid NAL unit size (33787255 \u003e 232823).\n"}
+,{"stream_name":"stderr","time":417.302886429,"data":"[h264 @ 0x7e79d4019e80] missing picture in access unit with size 232833\n"}
+,{"stream_name":"stderr","time":417.303087683,"data":"[h264 @ 0x7e79d4059fc0] Invalid NAL unit size (33787255 \u003e 232823).\n"}
+,{"stream_name":"stderr","time":417.303264647,"data":"[h264 @ 0x7e79d4059fc0] Error splitting the input into NAL units.\n"}
+,{"stream_name":"stderr","time":417.309708196,"data":"[h264 @ 0x7e79d40713c0] co located POCs unavailable\n"}
+,{"stream_name":"stderr","time":417.313668722,"data":"[h264 @ 0x7e79d401c080] co located POCs unavailable\n"}
+,{"stream_name":"stderr","time":417.428979879,"data":"[h264 @ 0x7e79d4019e80] Invalid NAL unit size (33787255 \u003e 232823).\n"}
+,{"stream_name":"stderr","time":417.429021247,"data":"[h264 @ 0x7e79d4019e80] missing picture in access unit with size 232833\n"}
+,{"stream_name":"stderr","time":417.42902837,"data":"[h264 @ 0x7e79d4059fc0] Invalid NAL unit size (33787255 \u003e 232823).\n"}
+,{"stream_name":"stderr","time":417.429033781,"data":"[h264 @ 0x7e79d4059fc0] Error splitting the input into NAL units.\n"}
+,{"stream_name":"stderr","time":417.431722597,"data":"[h264 @ 0x7e79d40713c0] co located POCs unavailable\n"}
+,{"stream_name":"stderr","time":417.434375054,"data":"[h264 @ 0x7e79d401c080] co located POCs unavailable\n"}
+,{"stream_name":"stderr","time":418.196055311,"data":"[h264 @ 0x7e79d4019e80] Invalid NAL unit size (33787255 \u003e 232823).\n"}
+,{"stream_name":"stderr","time":418.19612433,"data":"[h264 @ 0x7e79d4019e80] missing picture in access unit with size 232833\n"}
+,{"stream_name":"stderr","time":418.197770172,"data":"[h264 @ 0x7e79d401c080] Invalid NAL unit size (33787255 \u003e 232823).\n"}
+,{"stream_name":"stderr","time":418.197831307,"data":"[h264 @ 0x7e79d401c080] Error splitting the input into NAL units.\n"}
+,{"stream_name":"stderr","time":418.240620234,"data":"[h264 @ 0x7e79d4393380] co located POCs unavailable\n"}
+,{"stream_name":"stderr","time":418.242796786,"data":"[h264 @ 0x7e79d4059fc0] co located POCs unavailable\n"}
+,{"stream_name":"stdout","time":421.502201025,"data":"  500/786  (420s)\n"}
+,{"stream_name":"stderr","time":453.053044226,"data":"[h264 @ 0x7e79cc66fc40] Invalid NAL unit size (1073743874 \u003e 38173).\n"}
+,{"stream_name":"stderr","time":453.053113752,"data":"[h264 @ 0x7e79cc66fc40] missing picture in access unit with size 38177\n"}
+,{"stream_name":"stderr","time":453.053149426,"data":"[h264 @ 0x7e79cc59f700] Invalid NAL unit size (1073743874 \u003e 38173).\n"}
+,{"stream_name":"stderr","time":453.053154446,"data":"[h264 @ 0x7e79cc59f700] Error splitting the input into NAL units.\n"}
+,{"stream_name":"stderr","time":453.665062324,"data":"[h264 @ 0x7e79cc0dc300] co located POCs unavailable\n"}
+,{"stream_name":"stderr","time":453.838386741,"data":"[h264 @ 0x7e79d80d8740] left block unavailable for requested intra4x4 mode -1\n"}
+,{"stream_name":"stderr","time":453.838441121,"data":"[h264 @ 0x7e79d80d8740] error while decoding MB 0 15, bytestream 186632\n"}
+,{"stream_name":"stderr","time":454.696654329,"data":"[h264 @ 0x7e79d81119c0] left block unavailable for requested intra4x4 mode -1\n"}
+,{"stream_name":"stderr","time":454.696835735,"data":"[h264 @ 0x7e79d81119c0] error while decoding MB 0 15, bytestream 186632\n"}
+,{"stream_name":"stderr","time":462.524983399,"data":"[h264 @ 0x7e79b858dec0] top block unavailable for requested intra mode\n"}
+,{"stream_name":"stderr","time":462.525033978,"data":"[h264 @ 0x7e79b858dec0] error while decoding MB 52 0, bytestream 42213\n"}
+,{"stream_name":"stderr","time":462.877586332,"data":"[h264 @ 0x7e79cc1c2540] Invalid NAL unit size (29273244 \u003e 72163).\n"}
+,{"stream_name":"stderr","time":462.877626994,"data":"[h264 @ 0x7e79cc1c2540] missing picture in access unit with size 72177\n"}
+,{"stream_name":"stderr","time":466.697935155,"data":"[h264 @ 0x7e79cc0cdd80] cabac decode of qscale diff failed at 83 26\n"}
+,{"stream_name":"stderr","time":466.697977509,"data":"[h264 @ 0x7e79cc0cdd80] error while decoding MB 83 26, bytestream 27822\n"}
+,{"stream_name":"stderr","time":466.997197236,"data":"[h264 @ 0x7e79cc66fc40] non-existing PPS 2 referenced\n"}
+,{"stream_name":"stderr","time":466.997288527,"data":"[h264 @ 0x7e79cc1f0440] non-existing PPS 2 referenced\n"}
+,{"stream_name":"stderr","time":466.997296244,"data":"[h264 @ 0x7e79cc1f0440] no frame!\n"}
+,{"stream_name":"stderr","time":467.252863767,"data":"[h264 @ 0x7e79cc1f0440] left block unavailable for requested intra mode\n"}
+,{"stream_name":"stderr","time":467.25290532,"data":"[h264 @ 0x7e79cc1f0440] error while decoding MB 0 15, bytestream 95277\n"}
+,{"stream_name":"stderr","time":479.070098478,"data":"[h264 @ 0x7e79c055fbc0] Invalid NAL unit size (1370419488 \u003e 38348).\n"}
+,{"stream_name":"stderr","time":479.070310829,"data":"[h264 @ 0x7e79c055fbc0] missing picture in access unit with size 38422\n"}
+,{"stream_name":"stderr","time":479.070824794,"data":"[h264 @ 0x7e79c055fbc0] Invalid NAL unit size (4300426 \u003e 106122).\n"}
+,{"stream_name":"stderr","time":479.071053847,"data":"[h264 @ 0x7e79c055fbc0] missing picture in access unit with size 106132\n"}
+,{"stream_name":"stderr","time":479.071292851,"data":"[h264 @ 0x7e79c08cfdc0] Invalid NAL unit size (1370419488 \u003e 38348).\n"}
+,{"stream_name":"stderr","time":479.071481531,"data":"[h264 @ 0x7e79c08cfdc0] Error splitting the input into NAL units.\n"}
+,{"stream_name":"stderr","time":479.076676553,"data":"[h264 @ 0x7e79c0563a00] Invalid NAL unit size (4300426 \u003e 106122).\n"}
+,{"stream_name":"stderr","time":479.076850407,"data":"[h264 @ 0x7e79c0563a00] Error splitting the input into NAL units.\n"}
+,{"stream_name":"stderr","time":480.570904504,"data":"[h264 @ 0x7e79c80f4880] reference count overflow\n"}
+,{"stream_name":"stderr","time":480.570941981,"data":"[h264 @ 0x7e79c80f4880] no frame!\n"}
+,{"stream_name":"stderr","time":480.663905484,"data":"[h264 @ 0x7e79c8192c80] top block unavailable for requested intra mode\n"}
+,{"stream_name":"stderr","time":480.663961846,"data":"[h264 @ 0x7e79c8192c80] error while decoding MB 29 0, bytestream 40825\n"}
+,{"stream_name":"stderr","time":481.13846118,"data":"[h264 @ 0x7e79cc0ce400] left block unavailable for requested intra4x4 mode -1\n"}
+,{"stream_name":"stderr","time":481.138503824,"data":"[h264 @ 0x7e79cc0ce400] error while decoding MB 0 13, bytestream 272523\n"}
+,{"stream_name":"stderr","time":484.573916876,"data":"[h264 @ 0x7e79b8111200] left block unavailable for requested intra mode\n"}
+,{"stream_name":"stderr","time":484.5740885,"data":"[h264 @ 0x7e79b8111200] error while decoding MB 0 25, bytestream 200963\n"}
+,{"stream_name":"stderr","time":484.648264147,"data":"[h264 @ 0x7e79b8111200] Invalid NAL unit size (184070806 \u003e 1004).\n"}
+,{"stream_name":"stderr","time":484.648739408,"data":"[h264 @ 0x7e79b8111200] Error splitting the input into NAL units.\n"}
+,{"stream_name":"stderr","time":484.689236733,"data":"[h264 @ 0x7e79b81b5680] Invalid NAL unit size (268435458 \u003e 44186).\n"}
+,{"stream_name":"stderr","time":484.689274371,"data":"[h264 @ 0x7e79b81b5680] missing picture in access unit with size 44190\n"}
+,{"stream_name":"stderr","time":484.697901594,"data":"[h264 @ 0x7e79b87ed680] Invalid NAL unit size (268435458 \u003e 44186).\n"}
+,{"stream_name":"stderr","time":484.698042377,"data":"[h264 @ 0x7e79b87ed680] Error splitting the input into NAL units.\n"}
+,{"stream_name":"stderr","time":484.69873722,"data":"[h264 @ 0x7e79b81b5680] Invalid NAL unit size (-1974810424 \u003e 64).\n"}
+,{"stream_name":"stderr","time":484.698767176,"data":"[h264 @ 0x7e79b81b5680] missing picture in access unit with size 115696\n"}
+,{"stream_name":"stderr","time":484.69900078,"data":"[h264 @ 0x7e79b875c7c0] Invalid NAL unit size (-1974810424 \u003e 64).\n"}
+,{"stream_name":"stderr","time":484.699013452,"data":"[h264 @ 0x7e79b875c7c0] Error splitting the input into NAL units.\n"}
+,{"stream_name":"stderr","time":485.27739825,"data":"[h264 @ 0x7e79d83a5ac0] left block unavailable for requested intra4x4 mode -1\n"}
+,{"stream_name":"stderr","time":485.277439764,"data":"[h264 @ 0x7e79d83a5ac0] error while decoding MB 0 7, bytestream 297639\n"}
+,{"stream_name":"stderr","time":485.384021224,"data":"[h264 @ 0x7e79cc1f66c0] Invalid NAL unit size (-685724050 \u003e 32764).\n"}
+,{"stream_name":"stderr","time":485.384204001,"data":"[h264 @ 0x7e79cc1f66c0] Error splitting the input into NAL units.\n"}
+,{"stream_name":"stderr","time":485.81865181,"data":"[h264 @ 0x7e79d80daa80] left block unavailable for requested intra mode\n"}
+,{"stream_name":"stderr","time":485.818694968,"data":"[h264 @ 0x7e79d80daa80] error while decoding MB 0 23, bytestream 80752\n"}
+,{"stream_name":"stderr","time":486.375975428,"data":"[h264 @ 0x7e79d8104a00] left block unavailable for requested intra mode\n"}
+,{"stream_name":"stderr","time":486.376021378,"data":"[h264 @ 0x7e79d8104a00] error while decoding MB 0 23, bytestream 83231\n"}
+,{"stream_name":"stderr","time":487.475831794,"data":"[h264 @ 0x7e79c03b3980] Invalid NAL unit size (131074 \u003e 110587).\n"}
+,{"stream_name":"stderr","time":487.475886399,"data":"[h264 @ 0x7e79c03b3980] missing picture in access unit with size 110591\n"}
+,{"stream_name":"stderr","time":487.475894456,"data":"[h264 @ 0x7e79c010b100] Invalid NAL unit size (131074 \u003e 110587).\n"}
+,{"stream_name":"stderr","time":487.475900096,"data":"[h264 @ 0x7e79c010b100] Error splitting the input into NAL units.\n"}
+,{"stream_name":"stderr","time":487.59733637,"data":"[h264 @ 0x7e79c00cf9c0] top block unavailable for requested intra mode -1\n"}
+,{"stream_name":"stderr","time":487.597376973,"data":"[h264 @ 0x7e79c00cf9c0] error while decoding MB 43 0, bytestream 40503\n"}
+,{"stream_name":"stderr","time":488.502406483,"data":"[h264 @ 0x7e79d4008380] left block unavailable for requested intra mode\n"}
+,{"stream_name":"stderr","time":488.502477645,"data":"[h264 @ 0x7e79d4008380] error while decoding MB 0 10, bytestream 285261\n"}
+,{"stream_name":"stderr","time":488.743932588,"data":"[h264 @ 0x7e79b81b5680] Invalid NAL unit size (16777218 \u003e 118887).\n"}
+,{"stream_name":"stderr","time":488.743997863,"data":"[h264 @ 0x7e79b81b5680] missing picture in access unit with size 118891\n"}
+,{"stream_name":"stderr","time":488.74497666,"data":"[h264 @ 0x7e79b9461140] Invalid NAL unit size (16777218 \u003e 118887).\n"}
+,{"stream_name":"stderr","time":488.745206816,"data":"[h264 @ 0x7e79b9461140] Error splitting the input into NAL units.\n"}
+,{"stream_name":"stderr","time":488.854557148,"data":"[h264 @ 0x7e79c81b00c0] left block unavailable for requested intra4x4 mode -1\n"}
+,{"stream_name":"stderr","time":488.854824941,"data":"[h264 @ 0x7e79c81b00c0] error while decoding MB 0 59, bytestream 19396\n"}
+,{"stream_name":"stderr","time":488.908469665,"data":"[h264 @ 0x7e79c81b00c0] co located POCs unavailable\n"}
+,{"stream_name":"stderr","time":488.909146879,"data":"[h264 @ 0x7e79c86dee40] co located POCs unavailable\n"}
+,{"stream_name":"stderr","time":488.911698567,"data":"[h264 @ 0x7e79c81ddc80] left block unavailable for requested intra4x4 mode -1\n"}
+,{"stream_name":"stderr","time":488.911729282,"data":"[h264 @ 0x7e79c81ddc80] error while decoding MB 0 5, bytestream 104162\n"}
+,{"stream_name":"stderr","time":489.359730847,"data":"[h264 @ 0x7e79d41b0540] left block unavailable for requested intra mode\n"}
+,{"stream_name":"stderr","time":489.359770426,"data":"[h264 @ 0x7e79d41b0540] error while decoding MB 0 20, bytestream 87381\n"}
+,{"stream_name":"stderr","time":489.394882086,"data":"[h264 @ 0x7e79d400ccc0] Invalid NAL unit size (0 \u003e 41653).\n"}
+,{"stream_name":"stderr","time":489.394940746,"data":"[h264 @ 0x7e79d400ccc0] missing picture in access unit with size 41657\n"}
+,{"stream_name":"stderr","time":489.568006828,"data":"[h264 @ 0x7e79d4008380] co located POCs unavailable\n"}
+,{"stream_name":"stderr","time":489.57123084,"data":"[h264 @ 0x7e79d4023680] Invalid NAL unit size (0 \u003e 41653).\n"}
+,{"stream_name":"stderr","time":489.571292527,"data":"[h264 @ 0x7e79d4023680] Error splitting the input into NAL units.\n"}
+,{"stream_name":"stderr","time":491.17771328,"data":"[h264 @ 0x7e79cc69f6c0] Invalid NAL unit size (61515 \u003e 45131).\n"}
+,{"stream_name":"stderr","time":491.177779749,"data":"[h264 @ 0x7e79cc69f6c0] missing picture in access unit with size 45141\n"}
+,{"stream_name":"stderr","time":491.182649756,"data":"[h264 @ 0x7e79cc0cef00] Invalid NAL unit size (61515 \u003e 45131).\n"}
+,{"stream_name":"stderr","time":491.182700764,"data":"[h264 @ 0x7e79cc0cef00] Error splitting the input into NAL units.\n"}
+,{"stream_name":"stderr","time":491.448753895,"data":"[h264 @ 0x7e79c858bf80] left block unavailable for requested intra4x4 mode -1\n"}
+,{"stream_name":"stderr","time":491.448825305,"data":"[h264 @ 0x7e79c858bf80] error while decoding MB 0 36, bytestream 100690\n"}
+,{"stream_name":"stderr","time":492.169189402,"data":"[h264 @ 0x7e79d8827ac0] cabac decode of qscale diff failed at 74 20\n"}
+,{"stream_name":"stderr","time":492.169258075,"data":"[h264 @ 0x7e79d8827ac0] error while decoding MB 74 20, bytestream 30066\n"}
+,{"stream_name":"stderr","time":492.228851271,"data":"[h264 @ 0x7e79d8179700] Invalid NAL unit size (4245677 \u003e 51373).\n"}
+,{"stream_name":"stderr","time":492.228901405,"data":"[h264 @ 0x7e79d8179700] missing picture in access unit with size 51383\n"}
+,{"stream_name":"stderr","time":492.236682061,"data":"[h264 @ 0x7e79d81119c0] Invalid NAL unit size (4245677 \u003e 51373).\n"}
+,{"stream_name":"stderr","time":492.236755111,"data":"[h264 @ 0x7e79d81119c0] Error splitting the input into NAL units.\n"}
+,{"stream_name":"stderr","time":492.310035005,"data":"[h264 @ 0x7e79c858df40] left block unavailable for requested intra4x4 mode -1\n"}
+,{"stream_name":"stderr","time":492.310098133,"data":"[h264 @ 0x7e79c858df40] error while decoding MB 0 36, bytestream 100690\n"}
+,{"stream_name":"stderr","time":493.724331818,"data":"[h264 @ 0x7e79c81a2040] Invalid NAL unit size (4251805 \u003e 57757).\n"}
+,{"stream_name":"stderr","time":493.72436964,"data":"[h264 @ 0x7e79c81a2040] missing picture in access unit with size 57767\n"}
+,{"stream_name":"stderr","time":493.72643359,"data":"[h264 @ 0x7e79c81a2040] Invalid NAL unit size (-2075579529 \u003e 53035).\n"}
+,{"stream_name":"stderr","time":493.726493623,"data":"[h264 @ 0x7e79c81a2040] missing picture in access unit with size 54069\n"}
+,{"stream_name":"stderr","time":493.72876464,"data":"[h264 @ 0x7e79c85aeb80] Invalid NAL unit size (4251805 \u003e 57757).\n"}
+,{"stream_name":"stderr","time":493.728798675,"data":"[h264 @ 0x7e79c85aeb80] Error splitting the input into NAL units.\n"}
+,{"stream_name":"stderr","time":493.732390542,"data":"[h264 @ 0x7e79c80f6140] Invalid NAL unit size (-2075579529 \u003e 53035).\n"}
+,{"stream_name":"stderr","time":493.732449567,"data":"[h264 @ 0x7e79c80f6140] Error splitting the input into NAL units.\n"}
+,{"stream_name":"stderr","time":493.736713522,"data":"[h264 @ 0x7e79c80f7d80] top block unavailable for requested intra mode\n"}
+,{"stream_name":"stderr","time":493.736757846,"data":"[h264 @ 0x7e79c80f7d80] error while decoding MB 87 0, bytestream 118229\n"}
+,{"stream_name":"stderr","time":493.766041726,"data":"[h264 @ 0x7e79c858df40] left block unavailable for requested intra4x4 mode -1\n"}
+,{"stream_name":"stderr","time":493.76610973,"data":"[h264 @ 0x7e79c858df40] error while decoding MB 0 18, bytestream 242348\n"}
+,{"stream_name":"stderr","time":493.86666997,"data":"[h264 @ 0x7e79c81a2040] Invalid NAL unit size (4251805 \u003e 57757).\n"}
+,{"stream_name":"stderr","time":493.866722432,"data":"[h264 @ 0x7e79c81a2040] missing picture in access unit with size 57767\n"}
+,{"stream_name":"stderr","time":493.867778934,"data":"[h264 @ 0x7e79c81a2040] Invalid NAL unit size (-2075579529 \u003e 53035).\n"}
+,{"stream_name":"stderr","time":493.867852968,"data":"[h264 @ 0x7e79c81a2040] missing picture in access unit with size 54069\n"}
+,{"stream_name":"stderr","time":493.867902387,"data":"[h264 @ 0x7e79c85aeb80] Invalid NAL unit size (4251805 \u003e 57757).\n"}
+,{"stream_name":"stderr","time":493.868030346,"data":"[h264 @ 0x7e79c85aeb80] Error splitting the input into NAL units.\n"}
+,{"stream_name":"stderr","time":493.868523487,"data":"[h264 @ 0x7e79c80f6140] Invalid NAL unit size (-2075579529 \u003e 53035).\n"}
+,{"stream_name":"stderr","time":493.868538997,"data":"[h264 @ 0x7e79c80f6140] Error splitting the input into NAL units.\n"}
+,{"stream_name":"stderr","time":493.872629335,"data":"[h264 @ 0x7e79c80f7d80] top block unavailable for requested intra mode\n"}
+,{"stream_name":"stderr","time":493.872687306,"data":"[h264 @ 0x7e79c80f7d80] error while decoding MB 87 0, bytestream 118229\n"}
+,{"stream_name":"stderr","time":493.885672683,"data":"[h264 @ 0x7e79c858df40] left block unavailable for requested intra4x4 mode -1\n"}
+,{"stream_name":"stderr","time":493.885707596,"data":"[h264 @ 0x7e79c858df40] error while decoding MB 0 18, bytestream 242348\n"}
+,{"stream_name":"stderr","time":493.943978761,"data":"[h264 @ 0x7e79c81a2040] Invalid NAL unit size (4251805 \u003e 57757).\n"}
+,{"stream_name":"stderr","time":493.944185043,"data":"[h264 @ 0x7e79c81a2040] missing picture in access unit with size 57767\n"}
+,{"stream_name":"stderr","time":493.944755264,"data":"[h264 @ 0x7e79c81a2040] Invalid NAL unit size (-2075579529 \u003e 53035).\n"}
+,{"stream_name":"stderr","time":493.944960055,"data":"[h264 @ 0x7e79c81a2040] missing picture in access unit with size 54069\n"}
+,{"stream_name":"stderr","time":493.945203752,"data":"[h264 @ 0x7e79c85aeb80] Invalid NAL unit size (4251805 \u003e 57757).\n"}
+,{"stream_name":"stderr","time":493.945213648,"data":"[h264 @ 0x7e79c85aeb80] Error splitting the input into NAL units.\n"}
+,{"stream_name":"stderr","time":493.945840589,"data":"[h264 @ 0x7e79c80f6140] Invalid NAL unit size (-2075579529 \u003e 53035).\n"}
+,{"stream_name":"stderr","time":493.945860177,"data":"[h264 @ 0x7e79c80f6140] Error splitting the input into NAL units.\n"}
+,{"stream_name":"stderr","time":493.947779815,"data":"[h264 @ 0x7e79c80f7d80] top block unavailable for requested intra mode\n"}
+,{"stream_name":"stderr","time":493.947803139,"data":"[h264 @ 0x7e79c80f7d80] error while decoding MB 87 0, bytestream 118229\n"}
+,{"stream_name":"stderr","time":493.959813672,"data":"[h264 @ 0x7e79c858df40] left block unavailable for requested intra4x4 mode -1\n"}
+,{"stream_name":"stderr","time":493.95997967,"data":"[h264 @ 0x7e79c858df40] error while decoding MB 0 18, bytestream 242348\n"}
+,{"stream_name":"stderr","time":494.268469362,"data":"[mov,mp4,m4a,3gp,3g2,mj2 @ 0x7e79dc443e00] moov atom not found\n"}
+,{"stream_name":"stderr","time":494.273009071,"data":"[h264 @ 0x7e79c458bc00] Invalid NAL unit size (55443 \u003e 39059).\n"}
+,{"stream_name":"stderr","time":494.273054237,"data":"[h264 @ 0x7e79c458bc00] missing picture in access unit with size 39069\n"}
+,{"stream_name":"stderr","time":494.274655423,"data":"[h264 @ 0x7e79c4013700] Invalid NAL unit size (55443 \u003e 39059).\n"}
+,{"stream_name":"stderr","time":494.274726882,"data":"[h264 @ 0x7e79c4013700] Error splitting the input into NAL units.\n"}
+,{"stream_name":"stderr","time":494.857757292,"data":"[h264 @ 0x7e79c80f6140] left block unavailable for requested intra4x4 mode -1\n"}
+,{"stream_name":"stderr","time":494.858009495,"data":"[h264 @ 0x7e79c80f6140] error while decoding MB 0 18, bytestream 242348\n"}
+,{"stream_name":"stderr","time":494.91835148,"data":"[h264 @ 0x7e79c81a2040] Invalid NAL unit size (4251805 \u003e 57757).\n"}
+,{"stream_name":"stderr","time":494.918414601,"data":"[h264 @ 0x7e79c81a2040] missing picture in access unit with size 57767\n"}
+,{"stream_name":"stderr","time":494.920108448,"data":"[h264 @ 0x7e79c81a2040] Invalid NAL unit size (-2075579529 \u003e 53035).\n"}
+,{"stream_name":"stderr","time":494.920152719,"data":"[h264 @ 0x7e79c81a2040] missing picture in access unit with size 54069\n"}
+,{"stream_name":"stderr","time":494.920217072,"data":"[h264 @ 0x7e79c80f7d80] Invalid NAL unit size (4251805 \u003e 57757).\n"}
+,{"stream_name":"stderr","time":494.92029413,"data":"[h264 @ 0x7e79c80f7d80] Error splitting the input into NAL units.\n"}
+,{"stream_name":"stderr","time":494.928166307,"data":"[h264 @ 0x7e79c858df40] Invalid NAL unit size (-2075579529 \u003e 53035).\n"}
+,{"stream_name":"stderr","time":494.92842407,"data":"[h264 @ 0x7e79c858df40] Error splitting the input into NAL units.\n"}
+,{"stream_name":"stderr","time":494.929191799,"data":"[h264 @ 0x7e79c85aeb80] top block unavailable for requested intra mode\n"}
+,{"stream_name":"stderr","time":494.929220809,"data":"[h264 @ 0x7e79c85aeb80] error while decoding MB 87 0, bytestream 118229\n"}
+,{"stream_name":"stderr","time":496.362007091,"data":"[h264 @ 0x7e79d4084580] left block unavailable for requested intra4x4 mode -1\n"}
+,{"stream_name":"stderr","time":496.362070195,"data":"[h264 @ 0x7e79d4084580] error while decoding MB 0 24, bytestream 210248\n"}
+,{"stream_name":"stderr","time":497.267744446,"data":"[h264 @ 0x7e79b80db340] left block unavailable for requested intra mode\n"}
+,{"stream_name":"stderr","time":497.267824186,"data":"[h264 @ 0x7e79b80db340] error while decoding MB 0 3, bytestream 306630\n"}
+,{"stream_name":"stderr","time":497.325871779,"data":"[h264 @ 0x7e79dc59a180] left block unavailable for requested intra mode\n"}
+,{"stream_name":"stderr","time":497.325926965,"data":"[h264 @ 0x7e79dc59a180] error while decoding MB 0 45, bytestream 100366\n"}
+,{"stream_name":"stderr","time":497.939592348,"data":"[h264 @ 0x7e79cc1ae600] left block unavailable for requested intra4x4 mode -1\n"}
+,{"stream_name":"stderr","time":497.939861555,"data":"[h264 @ 0x7e79cc1ae600] error while decoding MB 0 33, bytestream 164045\n"}
+,{"stream_name":"stderr","time":498.075702824,"data":"[h264 @ 0x7e79cd4e8d40] Invalid NAL unit size (1206753643 \u003e 40312).\n"}
+,{"stream_name":"stderr","time":498.075754535,"data":"[h264 @ 0x7e79cd4e8d40] missing picture in access unit with size 44418\n"}
+,{"stream_name":"stderr","time":498.079817822,"data":"[h264 @ 0x7e79cc453a80] Invalid NAL unit size (1206753643 \u003e 40312).\n"}
+,{"stream_name":"stderr","time":498.079894611,"data":"[h264 @ 0x7e79cc453a80] Error splitting the input into NAL units.\n"}
+,{"stream_name":"stderr","time":498.092824487,"data":"[h264 @ 0x7e79cc1ae600] top block unavailable for requested intra mode\n"}
+,{"stream_name":"stderr","time":498.093083372,"data":"[h264 @ 0x7e79cc1ae600] error while decoding MB 87 0, bytestream 44777\n"}
+,{"stream_name":"stderr","time":498.096144293,"data":"[h264 @ 0x7e79cc1f58c0] top block unavailable for requested intra mode -1\n"}
+,{"stream_name":"stderr","time":498.09636361,"data":"[h264 @ 0x7e79cc1f58c0] error while decoding MB 40 0, bytestream 112144\n"}
+,{"stream_name":"stderr","time":498.097741537,"data":"[h264 @ 0x7e79dc0d03c0] Invalid NAL unit size (134217730 \u003e 56438).\n"}
+,{"stream_name":"stderr","time":498.097914938,"data":"[h264 @ 0x7e79dc0d03c0] missing picture in access unit with size 56442\n"}
+,{"stream_name":"stderr","time":498.098548477,"data":"[h264 @ 0x7e79dc3ce840] Invalid NAL unit size (134217730 \u003e 56438).\n"}
+,{"stream_name":"stderr","time":498.098743286,"data":"[h264 @ 0x7e79dc3ce840] Error splitting the input into NAL units.\n"}
+,{"stream_name":"stderr","time":498.125714997,"data":"[h264 @ 0x7e79cc0cdf00] cabac decode of qscale diff failed at 23 64\n"}
+,{"stream_name":"stderr","time":498.125773296,"data":"[h264 @ 0x7e79cc0cdf00] error while decoding MB 23 64, bytestream 3770\n"}
+,{"stream_name":"stderr","time":498.155946639,"data":"[h264 @ 0x7e79cd4e8d40] Invalid NAL unit size (42460 \u003e 42204).\n"}
+,{"stream_name":"stderr","time":498.155997605,"data":"[h264 @ 0x7e79cd4e8d40] missing picture in access unit with size 42214\n"}
+,{"stream_name":"stderr","time":498.158724844,"data":"[h264 @ 0x7e79cc453a80] Invalid NAL unit size (42460 \u003e 42204).\n"}
+,{"stream_name":"stderr","time":498.158806575,"data":"[h264 @ 0x7e79cc453a80] Error splitting the input into NAL units.\n"}
+,{"stream_name":"stderr","time":498.182796979,"data":"[h264 @ 0x7e79dc59a180] left block unavailable for requested intra4x4 mode -1\n"}
+,{"stream_name":"stderr","time":498.182863537,"data":"[h264 @ 0x7e79dc59a180] error while decoding MB 0 36, bytestream 143348\n"}
+,{"stream_name":"stderr","time":498.265426931,"data":"[h264 @ 0x7e79dc0d03c0] Invalid NAL unit size (134217730 \u003e 56438).\n"}
+,{"stream_name":"stderr","time":498.265476497,"data":"[h264 @ 0x7e79dc0d03c0] missing picture in access unit with size 56442\n"}
+,{"stream_name":"stderr","time":498.266631674,"data":"[h264 @ 0x7e79dc3ce840] Invalid NAL unit size (134217730 \u003e 56438).\n"}
+,{"stream_name":"stderr","time":498.266860979,"data":"[h264 @ 0x7e79dc3ce840] Error splitting the input into NAL units.\n"}
+,{"stream_name":"stderr","time":498.355487858,"data":"[h264 @ 0x7e79dc59a180] left block unavailable for requested intra4x4 mode -1\n"}
+,{"stream_name":"stderr","time":498.355705218,"data":"[h264 @ 0x7e79dc59a180] error while decoding MB 0 36, bytestream 143348\n"}
+,{"stream_name":"stderr","time":498.417234457,"data":"[h264 @ 0x7e79dc0d03c0] Invalid NAL unit size (134217730 \u003e 56438).\n"}
+,{"stream_name":"stderr","time":498.41743679,"data":"[h264 @ 0x7e79dc0d03c0] missing picture in access unit with size 56442\n"}
+,{"stream_name":"stderr","time":498.420864802,"data":"[h264 @ 0x7e79dc3ce840] Invalid NAL unit size (134217730 \u003e 56438).\n"}
+,{"stream_name":"stderr","time":498.421064026,"data":"[h264 @ 0x7e79dc3ce840] Error splitting the input into NAL units.\n"}
+,{"stream_name":"stderr","time":498.497117696,"data":"[h264 @ 0x7e79dc59a180] left block unavailable for requested intra4x4 mode -1\n"}
+,{"stream_name":"stderr","time":498.497178616,"data":"[h264 @ 0x7e79dc59a180] error while decoding MB 0 36, bytestream 143348\n"}
+,{"stream_name":"stderr","time":499.559939027,"data":"[h264 @ 0x7e79dc0d9600] left block unavailable for requested intra4x4 mode -1\n"}
+,{"stream_name":"stderr","time":499.560160456,"data":"[h264 @ 0x7e79dc0d9600] error while decoding MB 0 36, bytestream 143348\n"}
+,{"stream_name":"stderr","time":499.69473607,"data":"[h264 @ 0x7e79dc0d03c0] Invalid NAL unit size (134217730 \u003e 56438).\n"}
+,{"stream_name":"stderr","time":499.694963099,"data":"[h264 @ 0x7e79dc0d03c0] missing picture in access unit with size 56442\n"}
+,{"stream_name":"stderr","time":499.704127929,"data":"[h264 @ 0x7e79dc0f9c80] Invalid NAL unit size (134217730 \u003e 56438).\n"}
+,{"stream_name":"stderr","time":499.704197492,"data":"[h264 @ 0x7e79dc0f9c80] Error splitting the input into NAL units.\n"}
+,{"stream_name":"stderr","time":500.275484325,"data":"[h264 @ 0x7e79d4197300] left block unavailable for requested intra mode\n"}
+,{"stream_name":"stderr","time":500.275591375,"data":"[h264 @ 0x7e79d4197300] error while decoding MB 0 41, bytestream 75777\n"}
+,{"stream_name":"stderr","time":500.425725444,"data":"[h264 @ 0x7e79d4197300] top block unavailable for requested intra mode\n"}
+,{"stream_name":"stderr","time":500.425765583,"data":"[h264 @ 0x7e79d4197300] error while decoding MB 13 0, bytestream 19906\n"}
+,{"stream_name":"stderr","time":500.810542553,"data":"[h264 @ 0x7e79d4197300] Invalid NAL unit size (16800076 \u003e 22796).\n"}
+,{"stream_name":"stderr","time":500.810604249,"data":"[h264 @ 0x7e79d4197300] missing picture in access unit with size 22806\n"}
+,{"stream_name":"stderr","time":500.810612471,"data":"[h264 @ 0x7e79d4197300] Invalid NAL unit size (16800076 \u003e 22796).\n"}
+,{"stream_name":"stderr","time":500.810616873,"data":"[h264 @ 0x7e79d4197300] Error splitting the input into NAL units.\n"}
+,{"stream_name":"stderr","time":501.391949658,"data":"[h264 @ 0x7e79dc0d9600] left block unavailable for requested intra mode\n"}
+,{"stream_name":"stderr","time":501.392013051,"data":"[h264 @ 0x7e79dc0d9600] error while decoding MB 0 28, bytestream 184437\n"}
+,{"stream_name":"stderr","time":501.435207742,"data":"[h264 @ 0x7e79d4197300] Invalid NAL unit size (-74918 \u003e 21668).\n"}
+,{"stream_name":"stderr","time":501.435257923,"data":"[h264 @ 0x7e79d4197300] missing picture in access unit with size 21686\n"}
+,{"stream_name":"stderr","time":501.435332203,"data":"[h264 @ 0x7e79d4197300] Invalid NAL unit size (-74918 \u003e 21668).\n"}
+,{"stream_name":"stderr","time":501.435339419,"data":"[h264 @ 0x7e79d4197300] Error splitting the input into NAL units.\n"}
+,{"stream_name":"stderr","time":501.538717657,"data":"[h264 @ 0x7e79d419eec0] top block unavailable for requested intra mode\n"}
+,{"stream_name":"stderr","time":501.538799267,"data":"[h264 @ 0x7e79d419eec0] error while decoding MB 13 0, bytestream 19906\n"}
+,{"stream_name":"stderr","time":501.662769582,"data":"[h264 @ 0x7e79d4053200] left block unavailable for requested intra mode\n"}
+,{"stream_name":"stderr","time":501.662824232,"data":"[h264 @ 0x7e79d4053200] error while decoding MB 0 41, bytestream 75777\n"}
+,{"stream_name":"stderr","time":501.72463883,"data":"[h264 @ 0x7e79d4053200] Invalid NAL unit size (16800076 \u003e 22796).\n"}
+,{"stream_name":"stderr","time":501.72478785,"data":"[h264 @ 0x7e79d4053200] Error splitting the input into NAL units.\n"}
+,{"stream_name":"stderr","time":502.113891772,"data":"[h264 @ 0x7e79d400ccc0] Invalid NAL unit size (2097154 \u003e 39192).\n"}
+,{"stream_name":"stderr","time":502.113931704,"data":"[h264 @ 0x7e79d400ccc0] missing picture in access unit with size 39196\n"}
+,{"stream_name":"stderr","time":502.122540477,"data":"[h264 @ 0x7e79d41afcc0] Invalid NAL unit size (2097154 \u003e 39192).\n"}
+,{"stream_name":"stderr","time":502.122747578,"data":"[h264 @ 0x7e79d41afcc0] Error splitting the input into NAL units.\n"}
+,{"stream_name":"stderr","time":502.125264124,"data":"[h264 @ 0x7e79b8591bc0] Invalid NAL unit size (524290 \u003e 106533).\n"}
+,{"stream_name":"stderr","time":502.126618851,"data":"[h264 @ 0x7e79b8591bc0] missing picture in access unit with size 106537\n"}
+,{"stream_name":"stderr","time":502.133834719,"data":"[h264 @ 0x7e79b81a3bc0] Invalid NAL unit size (524290 \u003e 106533).\n"}
+,{"stream_name":"stderr","time":502.133902588,"data":"[h264 @ 0x7e79b81a3bc0] Error splitting the input into NAL units.\n"}
+,{"stream_name":"stderr","time":502.191277811,"data":"[h264 @ 0x7e79d4053200] no frame!\n"}
+,{"stream_name":"stderr","time":503.672398796,"data":"[h264 @ 0x7e79d80c9380] Invalid NAL unit size (-1091799146 \u003e 42431).\n"}
+,{"stream_name":"stderr","time":503.672468308,"data":"[h264 @ 0x7e79d80c9380] missing picture in access unit with size 42473\n"}
+,{"stream_name":"stderr","time":503.675208947,"data":"[h264 @ 0x7e79d8193f00] Invalid NAL unit size (-1091799146 \u003e 42431).\n"}
+,{"stream_name":"stderr","time":503.675249797,"data":"[h264 @ 0x7e79d8193f00] Error splitting the input into NAL units.\n"}
+,{"stream_name":"stdout","time":503.961889624,"data":"  600/786  (502s)\n"}
+,{"stream_name":"stderr","time":504.422960024,"data":"[h264 @ 0x7e79c0012740] top block unavailable for requested intra mode\n"}
+,{"stream_name":"stderr","time":504.423009026,"data":"[h264 @ 0x7e79c0012740] error while decoding MB 7 0, bytestream 109356\n"}
+,{"stream_name":"stderr","time":505.496561444,"data":"[h264 @ 0x7e79d405afc0] Invalid NAL unit size (546796 \u003e 22508).\n"}
+,{"stream_name":"stderr","time":505.496885306,"data":"[h264 @ 0x7e79d405afc0] missing picture in access unit with size 22518\n"}
+,{"stream_name":"stderr","time":505.497052151,"data":"[h264 @ 0x7e79d405afc0] Invalid NAL unit size (546796 \u003e 22508).\n"}
+,{"stream_name":"stderr","time":505.497213406,"data":"[h264 @ 0x7e79d405afc0] Error splitting the input into NAL units.\n"}
+,{"stream_name":"stderr","time":506.148907411,"data":"[h264 @ 0x7e79d405afc0] Invalid NAL unit size (158141586 \u003e 22512).\n"}
+,{"stream_name":"stderr","time":506.148961408,"data":"[h264 @ 0x7e79d405afc0] missing picture in access unit with size 22778\n"}
+,{"stream_name":"stderr","time":506.149069108,"data":"[h264 @ 0x7e79d405afc0] Invalid NAL unit size (158141586 \u003e 22512).\n"}
+,{"stream_name":"stderr","time":506.149154642,"data":"[h264 @ 0x7e79d405afc0] Error splitting the input into NAL units.\n"}
+,{"stream_name":"stderr","time":506.481597822,"data":"[h264 @ 0x7e79d405afc0] Invalid NAL unit size (536870914 \u003e 98025).\n"}
+,{"stream_name":"stderr","time":506.482024972,"data":"[h264 @ 0x7e79d405afc0] missing picture in access unit with size 98029\n"}
+,{"stream_name":"stderr","time":506.482370547,"data":"[h264 @ 0x7e79d405afc0] Invalid NAL unit size (-1266594 \u003e 29261).\n"}
+,{"stream_name":"stderr","time":506.482385243,"data":"[h264 @ 0x7e79d405afc0] missing picture in access unit with size 29279\n"}
+,{"stream_name":"stderr","time":506.538342995,"data":"[h264 @ 0x7e79d41590c0] Invalid NAL unit size (546796 \u003e 22508).\n"}
+,{"stream_name":"stderr","time":506.53855916,"data":"[h264 @ 0x7e79d41590c0] Error splitting the input into NAL units.\n"}
+,{"stream_name":"stderr","time":507.240093785,"data":"[h264 @ 0x7e79b8001100] Invalid NAL unit size (-1064205911 \u003e 9402).\n"}
+,{"stream_name":"stderr","time":507.240132303,"data":"[h264 @ 0x7e79b8001100] missing picture in access unit with size 25796\n"}
+,{"stream_name":"stderr","time":507.880096683,"data":"[h264 @ 0x7e79b8591bc0] Invalid NAL unit size (-1064205911 \u003e 9402).\n"}
+,{"stream_name":"stderr","time":507.880797247,"data":"[h264 @ 0x7e79b8591bc0] missing picture in access unit with size 25796\n"}
+,{"stream_name":"stderr","time":507.880816696,"data":"[h264 @ 0x7e79b814a540] Invalid NAL unit size (-1064205911 \u003e 9402).\n"}
+,{"stream_name":"stderr","time":507.8808221,"data":"[h264 @ 0x7e79b814a540] Error splitting the input into NAL units.\n"}
+,{"stream_name":"stderr","time":508.893410197,"data":"[h264 @ 0x7e79c4115740] Invalid NAL unit size (110121 \u003e 108073).\n"}
+,{"stream_name":"stderr","time":508.893485667,"data":"[h264 @ 0x7e79c4115740] missing picture in access unit with size 108083\n"}
+,{"stream_name":"stderr","time":508.905826149,"data":"[h264 @ 0x7e79c400e380] number of reference frames (0+3) exceeds max (2; probably corrupt input), discarding one\n"}
+,{"stream_name":"stderr","time":508.912668473,"data":"[h264 @ 0x7e79c400e380] Invalid NAL unit size (110121 \u003e 108073).\n"}
+,{"stream_name":"stderr","time":508.91270848,"data":"[h264 @ 0x7e79c400e380] Error splitting the input into NAL units.\n"}
+,{"stream_name":"stderr","time":508.964991928,"data":"[h264 @ 0x7e79c410be80] top block unavailable for requested intra mode\n"}
+,{"stream_name":"stderr","time":508.965060486,"data":"[h264 @ 0x7e79c410be80] error while decoding MB 50 0, bytestream 38086\n"}
+,{"stream_name":"stderr","time":511.047186019,"data":"[h264 @ 0x7e79c8111940] Invalid NAL unit size (268500994 \u003e 45793).\n"}
+,{"stream_name":"stderr","time":511.047224006,"data":"[h264 @ 0x7e79c8111940] missing picture in access unit with size 45797\n"}
+,{"stream_name":"stderr","time":511.642247644,"data":"[h264 @ 0x7e79c0115d00] left block unavailable for requested intra mode\n"}
+,{"stream_name":"stderr","time":511.642318287,"data":"[h264 @ 0x7e79c0115d00] error while decoding MB 0 10, bytestream 93327\n"}
+,{"stream_name":"stderr","time":512.451065925,"data":"[h264 @ 0x7e79c01b9600] Invalid NAL unit size (2097154 \u003e 106792).\n"}
+,{"stream_name":"stderr","time":512.451108359,"data":"[h264 @ 0x7e79c01b9600] missing picture in access unit with size 106796\n"}
+,{"stream_name":"stderr","time":512.4511298,"data":"[h264 @ 0x7e79c0115d00] Invalid NAL unit size (2097154 \u003e 106792).\n"}
+,{"stream_name":"stderr","time":512.451135407,"data":"[h264 @ 0x7e79c0115d00] Error splitting the input into NAL units.\n"}
+,{"stream_name":"stderr","time":512.535503362,"data":"[h264 @ 0x7e79c0017480] no frame!\n"}
+,{"stream_name":"stderr","time":514.952422261,"data":"[h264 @ 0x7e79b87ee700] left block unavailable for requested intra4x4 mode -1\n"}
+,{"stream_name":"stderr","time":514.952636385,"data":"[h264 @ 0x7e79b87ee700] error while decoding MB 0 34, bytestream 145413\n"}
+,{"stream_name":"stderr","time":516.093481154,"data":"[h264 @ 0x7e79d43c20c0] left block unavailable for requested intra mode\n"}
+,{"stream_name":"stderr","time":516.093528595,"data":"[h264 @ 0x7e79d43c20c0] error while decoding MB 0 64, bytestream 13161\n"}
+,{"stream_name":"stderr","time":516.261031213,"data":"[h264 @ 0x7e79d40cd1c0] Invalid NAL unit size (16779266 \u003e 42227).\n"}
+,{"stream_name":"stderr","time":516.261074004,"data":"[h264 @ 0x7e79d40cd1c0] missing picture in access unit with size 42231\n"}
+,{"stream_name":"stderr","time":516.261192446,"data":"[h264 @ 0x7e79d43c20c0] Invalid NAL unit size (16779266 \u003e 42227).\n"}
+,{"stream_name":"stderr","time":516.261226761,"data":"[h264 @ 0x7e79d43c20c0] Error splitting the input into NAL units.\n"}
+,{"stream_name":"stderr","time":519.473313306,"data":"[h264 @ 0x7e79d413dac0] top block unavailable for requested intra mode\n"}
+,{"stream_name":"stderr","time":519.47335198,"data":"[h264 @ 0x7e79d413dac0] error while decoding MB 92 0, bytestream 116485\n"}
+,{"stream_name":"stderr","time":519.735077876,"data":"[h264 @ 0x7e79d41b1f80] left block unavailable for requested intra4x4 mode -1\n"}
+,{"stream_name":"stderr","time":519.735139904,"data":"[h264 @ 0x7e79d41b1f80] error while decoding MB 0 7, bytestream 285137\n"}
+,{"stream_name":"stderr","time":519.741896842,"data":"[h264 @ 0x7e79dc442540] Invalid NAL unit size (524290 \u003e 46834).\n"}
+,{"stream_name":"stderr","time":519.741934067,"data":"[h264 @ 0x7e79dc442540] missing picture in access unit with size 46838\n"}
+,{"stream_name":"stderr","time":519.742054825,"data":"[h264 @ 0x7e79dc1a5f00] Invalid NAL unit size (524290 \u003e 46834).\n"}
+,{"stream_name":"stderr","time":519.742064329,"data":"[h264 @ 0x7e79dc1a5f00] Error splitting the input into NAL units.\n"}
+,{"stream_name":"stderr","time":519.816595083,"data":"[h264 @ 0x7e79d43b79c0] top block unavailable for requested intra mode -1\n"}
+,{"stream_name":"stderr","time":519.816635104,"data":"[h264 @ 0x7e79d43b79c0] error while decoding MB 62 0, bytestream 120985\n"}
+,{"stream_name":"stderr","time":521.421612587,"data":"[h264 @ 0x7e79c8004800] left block unavailable for requested intra mode\n"}
+,{"stream_name":"stderr","time":521.42165566,"data":"[h264 @ 0x7e79c8004800] error while decoding MB 0 19, bytestream 80823\n"}
+,{"stream_name":"stderr","time":522.217917193,"data":"[h264 @ 0x7e79dc0fb900] left block unavailable for requested intra mode\n"}
+,{"stream_name":"stderr","time":522.21795857,"data":"[h264 @ 0x7e79dc0fb900] error while decoding MB 0 8, bytestream 203821\n"}
+,{"stream_name":"stderr","time":522.430850487,"data":"[h264 @ 0x7e79c08e8400] Invalid NAL unit size (558254 \u003e 33966).\n"}
+,{"stream_name":"stderr","time":522.430902741,"data":"[h264 @ 0x7e79c08e8400] missing picture in access unit with size 33976\n"}
+,{"stream_name":"stderr","time":522.43103207,"data":"[h264 @ 0x7e79c010bb40] Invalid NAL unit size (558254 \u003e 33966).\n"}
+,{"stream_name":"stderr","time":522.43105172,"data":"[h264 @ 0x7e79c010bb40] Error splitting the input into NAL units.\n"}
+,{"stream_name":"stderr","time":522.880216206,"data":"[h264 @ 0x7e79dc0fb900] Invalid NAL unit size (2125559 \u003e 28407).\n"}
+,{"stream_name":"stderr","time":522.880286596,"data":"[h264 @ 0x7e79dc0fb900] missing picture in access unit with size 28417\n"}
+,{"stream_name":"stderr","time":522.880294348,"data":"[h264 @ 0x7e79dc0fb900] Invalid NAL unit size (2125559 \u003e 28407).\n"}
+,{"stream_name":"stderr","time":522.880299684,"data":"[h264 @ 0x7e79dc0fb900] Error splitting the input into NAL units.\n"}
+,{"stream_name":"stderr","time":523.369800074,"data":"[h264 @ 0x7e79dc1bf480] left block unavailable for requested intra mode\n"}
+,{"stream_name":"stderr","time":523.369872349,"data":"[h264 @ 0x7e79dc1bf480] error while decoding MB 0 8, bytestream 203821\n"}
+,{"stream_name":"stderr","time":524.382938773,"data":"[h264 @ 0x7e79d81119c0] left block unavailable for requested intra mode\n"}
+,{"stream_name":"stderr","time":524.382996266,"data":"[h264 @ 0x7e79d81119c0] error while decoding MB 0 40, bytestream 43760\n"}
+,{"stream_name":"stderr","time":524.632700451,"data":"[h264 @ 0x7e79d858b480] Invalid NAL unit size (47870 \u003e 45822).\n"}
+,{"stream_name":"stderr","time":524.632740722,"data":"[h264 @ 0x7e79d858b480] missing picture in access unit with size 45832\n"}
+,{"stream_name":"stderr","time":524.632810738,"data":"[h264 @ 0x7e79d81119c0] Invalid NAL unit size (47870 \u003e 45822).\n"}
+,{"stream_name":"stderr","time":524.632898257,"data":"[h264 @ 0x7e79d81119c0] Error splitting the input into NAL units.\n"}
+,{"stream_name":"stderr","time":524.773787228,"data":"[h264 @ 0x7e79d80edd80] left block unavailable for requested intra4x4 mode -1\n"}
+,{"stream_name":"stderr","time":524.773860625,"data":"[h264 @ 0x7e79d80edd80] error while decoding MB 0 11, bytestream 266056\n"}
+,{"stream_name":"stderr","time":525.279344908,"data":"[h264 @ 0x7e79cc0082c0] Invalid NAL unit size (658202014 \u003e 103677).\n"}
+,{"stream_name":"stderr","time":525.279412338,"data":"[h264 @ 0x7e79cc0082c0] missing picture in access unit with size 120071\n"}
+,{"stream_name":"stderr","time":525.282776176,"data":"[h264 @ 0x7e79cc1ae600] Invalid NAL unit size (658202014 \u003e 103677).\n"}
+,{"stream_name":"stderr","time":525.282813677,"data":"[h264 @ 0x7e79cc1ae600] Error splitting the input into NAL units.\n"}
+,{"stream_name":"stderr","time":525.360980002,"data":"[h264 @ 0x7e79c44384c0] Invalid NAL unit size (1100651954 \u003e 111287).\n"}
+,{"stream_name":"stderr","time":525.36106108,"data":"[h264 @ 0x7e79c44384c0] missing picture in access unit with size 111301\n"}
+,{"stream_name":"stderr","time":525.361088672,"data":"[h264 @ 0x7e79c41a9280] Invalid NAL unit size (1100651954 \u003e 111287).\n"}
+,{"stream_name":"stderr","time":525.361165261,"data":"[h264 @ 0x7e79c41a9280] Error splitting the input into NAL units.\n"}
+,{"stream_name":"stderr","time":526.528055531,"data":"[h264 @ 0x7e79dc678b80] Invalid NAL unit size (1048586 \u003e 30108).\n"}
+,{"stream_name":"stderr","time":526.52810827,"data":"[h264 @ 0x7e79dc678b80] missing picture in access unit with size 30112\n"}
+,{"stream_name":"stderr","time":526.529382296,"data":"[h264 @ 0x7e79dc1f0480] Invalid NAL unit size (1048586 \u003e 30108).\n"}
+,{"stream_name":"stderr","time":526.529720187,"data":"[h264 @ 0x7e79dc1f0480] Error splitting the input into NAL units.\n"}
+,{"stream_name":"stderr","time":526.960306887,"data":"[h264 @ 0x7e79d526a380] Invalid NAL unit size (1346080657 \u003e 315675).\n"}
+,{"stream_name":"stderr","time":526.960552827,"data":"[h264 @ 0x7e79d526a380] missing picture in access unit with size 315813\n"}
+,{"stream_name":"stderr","time":526.9609095,"data":"[h264 @ 0x7e79d401ce00] Invalid NAL unit size (1346080657 \u003e 315675).\n"}
+,{"stream_name":"stderr","time":526.96114893,"data":"[h264 @ 0x7e79d401ce00] Error splitting the input into NAL units.\n"}
+,{"stream_name":"stderr","time":526.968222146,"data":"[h264 @ 0x7e79d4198800] co located POCs unavailable\n"}
+,{"stream_name":"stderr","time":526.97350787,"data":"[h264 @ 0x7e79d417aec0] co located POCs unavailable\n"}
+,{"stream_name":"stderr","time":528.520286698,"data":"[h264 @ 0x7e79d526a380] missing picture in access unit with size 42121\n"}
+,{"stream_name":"stderr","time":528.52587399,"data":"[h264 @ 0x7e79d417aec0] no frame!\n"}
+,{"stream_name":"stderr","time":528.557173241,"data":"[h264 @ 0x7e79d41a3480] top block unavailable for requested intra mode -1\n"}
+,{"stream_name":"stderr","time":528.557388441,"data":"[h264 @ 0x7e79d41a3480] error while decoding MB 30 0, bytestream 111375\n"}
+,{"stream_name":"stderr","time":528.626764431,"data":"[h264 @ 0x7e79d526a380] Invalid NAL unit size (33598903 \u003e 42423).\n"}
+,{"stream_name":"stderr","time":528.626854675,"data":"[h264 @ 0x7e79d526a380] missing picture in access unit with size 42433\n"}
+,{"stream_name":"stderr","time":528.627259552,"data":"[h264 @ 0x7e79d526a380] Invalid NAL unit size (1346080657 \u003e 315675).\n"}
+,{"stream_name":"stderr","time":528.627292604,"data":"[h264 @ 0x7e79d526a380] missing picture in access unit with size 315813\n"}
+,{"stream_name":"stderr","time":528.62875315,"data":"[h264 @ 0x7e79d4198800] Invalid NAL unit size (33598903 \u003e 42423).\n"}
+,{"stream_name":"stderr","time":528.628778666,"data":"[h264 @ 0x7e79d4198800] Error splitting the input into NAL units.\n"}
+,{"stream_name":"stderr","time":528.628829409,"data":"[h264 @ 0x7e79d417aec0] Invalid NAL unit size (1346080657 \u003e 315675).\n"}
+,{"stream_name":"stderr","time":528.628921497,"data":"[h264 @ 0x7e79d417aec0] Error splitting the input into NAL units.\n"}
+,{"stream_name":"stdout","time":537.914270396,"data":"  700/786  (536s)\n"}
+,{"stream_name":"stdout","time":541.276772848,"data":"probe done in 539s\n"}
+,{"stream_name":"stdout","time":541.277029998,"data":"\n"}
+,{"stream_name":"stdout","time":541.277046795,"data":"[1] INTEGRITY: 786 files, unreadable=1\n"}
+,{"stream_name":"stdout","time":541.277052644,"data":"    unreadable: ['rimmajeed/examcheating-multiv-video-based-dataset/V5/V5/DSC_0163.MOV']\n"}
+,{"stream_name":"stdout","time":541.277056571,"data":"\n"}
+,{"stream_name":"stdout","time":541.277060126,"data":"[2] PER-PHASE PROPERTIES\n"}
+,{"stream_name":"stdout","time":541.319553526,"data":"  rimmajeed  n= 786  24.00GiB res={'1920x1080': 529, '224x224': 150, '1080x1920': 83} fps={0: 1, 25: 2, 29: 19, 30: 149, 50: 4, 59: 83, 60: 528}\n"}
+,{"stream_name":"stdout","time":541.319613243,"data":"             duration_s {'n': 785, 'min': 1.0, 'p05': 3.06, 'median': 7.46, 'p95': 19.25, 'max': 354.92, 'sum': 8363.4}\n"}
+,{"stream_name":"stdout","time":541.319618348,"data":"\n"}
+,{"stream_name":"stdout","time":541.319621051,"data":"[3] DURATION FEASIBILITY (V1-V5, the real videos)\n"}
+,{"stream_name":"stdout","time":541.319624187,"data":"    total corpus: 0.0 min over 0 videos\n"}
+,{"stream_name":"stdout","time":541.319627378,"data":"    videos \u003e= 10s :    0 / 0  (n/a)\n"}
+,{"stream_name":"stdout","time":541.319631538,"data":"    videos \u003e= 15s :    0 / 0  (n/a)\n"}
+,{"stream_name":"stdout","time":541.319634703,"data":"    videos \u003e= 20s :    0 / 0  (n/a)\n"}
+,{"stream_name":"stdout","time":541.319637531,"data":"    videos \u003e= 30s :    0 / 0  (n/a)\n"}
+,{"stream_name":"stdout","time":541.354659351,"data":"\n"}
+,{"stream_name":"stdout","time":541.356690819,"data":"[4] DISTINCT SCENES @cos\u003e=0.9: 231 over 785 videos\n"}
+,{"stream_name":"stdout","time":541.356704624,"data":"    scene   0:  130 vids  phases={'rimmajeed': 130}  e.g. ['DSC_0040.MOV', 'DSC_0041.MOV', 'DSC_0042.MOV']\n"}
+,{"stream_name":"stdout","time":541.356709374,"data":"    scene   1:  109 vids  phases={'rimmajeed': 109}  e.g. ['DSC_0031.MOV', 'DSC_0032.MOV', 'DSC_0033.MOV']\n"}
+,{"stream_name":"stdout","time":541.356713577,"data":"    scene   2:  103 vids  phases={'rimmajeed': 103}  e.g. ['DSC_0036.MOV', 'DSC_0037.MOV', 'DSC_0038.MOV']\n"}
+,{"stream_name":"stdout","time":541.356717736,"data":"    scene   3:   83 vids  phases={'rimmajeed': 83}  e.g. ['DSC_0178.MOV', 'DSC_0179.MOV', 'DSC_0180.MOV']\n"}
+,{"stream_name":"stdout","time":541.356741329,"data":"    scene   4:   36 vids  phases={'rimmajeed': 36}  e.g. ['DSC_0144.MOV', 'DSC_0145.MOV', 'DSC_0146.MOV']\n"}
+,{"stream_name":"stdout","time":541.356745411,"data":"    scene   5:   21 vids  phases={'rimmajeed': 21}  e.g. ['DSC_0185.MOV', 'DSC_0187.MOV', 'DSC_0188.MOV']\n"}
+,{"stream_name":"stdout","time":541.356749504,"data":"    scene   6:   13 vids  phases={'rimmajeed': 13}  e.g. ['c36.mp4', 'c37.mp4', 'g12.mp4']\n"}
+,{"stream_name":"stdout","time":541.356753929,"data":"    scene   7:   10 vids  phases={'rimmajeed': 10}  e.g. ['m16.mp4', 'm17.mp4', 'm18.mp4']\n"}
+,{"stream_name":"stdout","time":541.356758206,"data":"    scene   8:    9 vids  phases={'rimmajeed': 9}  e.g. ['n12.mp4', 'n14.mp4', 'n15.mp4']\n"}
+,{"stream_name":"stdout","time":541.356762248,"data":"    scene   9:    7 vids  phases={'rimmajeed': 7}  e.g. ['DSC_0264.MOV', 'DSC_0265.MOV', 'DSC_0266.MOV']\n"}
+,{"stream_name":"stdout","time":541.356766556,"data":"    scene  10:    4 vids  phases={'rimmajeed': 4}  e.g. ['c28.mp4', 'c29.mp4', 'c30.mp4']\n"}
+,{"stream_name":"stdout","time":541.356770565,"data":"    scene  11:    4 vids  phases={'rimmajeed': 4}  e.g. ['DSC_0140.MOV', 'DSC_0141.MOV', 'DSC_0142.MOV']\n"}
+,{"stream_name":"stdout","time":541.356774553,"data":"    scene  12:    3 vids  phases={'rimmajeed': 3}  e.g. ['m30.mp4', 'n24.mp4', 'n30.mp4']\n"}
+,{"stream_name":"stdout","time":541.356778519,"data":"    scene  13:    3 vids  phases={'rimmajeed': 3}  e.g. ['all_DSC_0037.MOV', 'copy.MOV', 'notes_DSC_0033.MOV']\n"}
+,{"stream_name":"stdout","time":541.356782595,"data":"    scene  14:    3 vids  phases={'rimmajeed': 3}  e.g. ['gesture_DSC_0034.MOV', 'mobile-2_DSC_0036.MOV', 'mobile_DSC_0035.MOV']\n"}
+,{"stream_name":"stdout","time":541.356786759,"data":"    scene  15:    3 vids  phases={'rimmajeed': 3}  e.g. ['DSC_0172.MOV', 'DSC_0173.MOV', 'DSC_0174.MOV']\n"}
+,{"stream_name":"stdout","time":541.356791086,"data":"    scene  16:    3 vids  phases={'rimmajeed': 3}  e.g. ['DSC_0175.MOV', 'DSC_0176.MOV', 'DSC_0177.MOV']\n"}
+,{"stream_name":"stdout","time":541.35679514,"data":"    scene  17:    3 vids  phases={'rimmajeed': 3}  e.g. ['c25.mp4', 'n51.mp4', 'nor42.mp4']\n"}
+,{"stream_name":"stdout","time":541.356799207,"data":"    scene  18:    3 vids  phases={'rimmajeed': 3}  e.g. ['g13.mp4', 'g16.mp4', 'g18.mp4']\n"}
+,{"stream_name":"stdout","time":541.356803204,"data":"    scene  19:    3 vids  phases={'rimmajeed': 3}  e.g. ['g22.mp4', 'g23.mp4', 'g24.mp4']\n"}
+,{"stream_name":"stdout","time":541.356807887,"data":"    scene  20:    3 vids  phases={'rimmajeed': 3}  e.g. ['n49.mp4', 'n62.mp4', 'nor40.mp4']\n"}
+,{"stream_name":"stdout","time":541.356812461,"data":"    scene  21:    3 vids  phases={'rimmajeed': 3}  e.g. ['n55.mp4', 'nor38.mp4', 'nor44.mp4']\n"}
+,{"stream_name":"stdout","time":541.356816505,"data":"    scene  22:    3 vids  phases={'rimmajeed': 3}  e.g. ['nor22.mp4', 'nor29.mp4', 'nor33.mp4']\n"}
+,{"stream_name":"stdout","time":541.356820586,"data":"    scene  23:    2 vids  phases={'rimmajeed': 2}  e.g. ['c18.mp4', 'nor10.mp4']\n"}
+,{"stream_name":"stdout","time":541.356824791,"data":"    scene  24:    2 vids  phases={'rimmajeed': 2}  e.g. ['c34.mp4', 'c35.mp4']\n"}
+,{"stream_name":"stdout","time":541.356828759,"data":"    clusters of size 1: 193\n"}
+,{"stream_name":"stdout","time":541.356832574,"data":"    clusters spanning \u003e1 phase: 0  -\u003e phase-held-out split is clean at the scene level\n"}
+,{"stream_name":"stdout","time":541.377357612,"data":"\n"}
+,{"stream_name":"stdout","time":541.377375726,"data":"wrote examcheat_verify.json  (total 539s)\n"}
+,{"stream_name":"stderr","time":544.74866906,"data":"/usr/local/lib/python3.12/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":544.748730583,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":545.254419392,"data":"/usr/local/lib/python3.12/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":545.254452162,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":547.623422796,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":549.554678431,"data":"[NbConvertApp] Writing 343017 bytes to __results__.html\n"}
+]

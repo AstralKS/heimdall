@@ -1,0 +1,26 @@
+windows (720, 50, 7) mask (720, 50)  bags 120 (train 80 / test 40)  params 6,841
+held-out group 2; test positive fraction (= chance AP) 0.350
+
+[1] does it learn the separable MIL task?
+  true labels            K=1 train AP 1.000 | test AP 1.000 AUC 1.000 | 52.6s
+  true labels            K=3 train AP 1.000 | test AP 1.000 AUC 1.000 | 35.1s
+  generalisation gap (train AP - test AP) at K=3: +0.000
+  WARNING: test AP is saturated at its ceiling, so this synthetic task can no longer detect a regression. It still validates the harness (leakage, attribution, mask, determinism). Real capability is measured on tier 2's 83 bags, not here.
+
+[2] NEGATIVE CONTROL - shuffled labels must collapse to chance
+  shuffle seed 7        K=3 test AP 0.412  34.9s
+  shuffle seed 8        K=3 test AP 0.546  31.7s
+  shuffle seed 9        K=3 test AP 0.456  36.3s
+  mean 0.471 spread 0.135  (chance 0.350, true-label AP 1.000)
+
+[3] instance attribution - is the top instance the injected window?
+  top-1 instance == injected window in 14/14 positive test bags = 100.00% (chance 1/6 = 16.7%)
+
+[4] is the mask actually used, or decorative?
+  identical x, different mask -> max |delta score| 0.6732
+
+[5] determinism - same seed, same numbers
+  repeat seed 0          K=3 train AP 1.000 | test AP 1.000 AUC 1.000 | 41.4s
+
+params 6,841 | K=1 test AP 1.000 AUC 1.000 | K=3 test AP 1.000 AUC 1.000 | chance 0.350
+all assertions passed

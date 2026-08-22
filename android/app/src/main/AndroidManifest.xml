@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Runtime-requested in MainActivity; the app degrades to a message screen
+         rather than crashing if the user declines. -->
+    <uses-permission android:name="android.permission.CAMERA" />
+
+    <!-- `camera.any` rather than `camera` so a device with only a front camera
+         still qualifies. The front camera is in fact the more useful one for the
+         "watch the person using the phone" demo framing. -->
+    <uses-feature
+        android:name="android.hardware.camera.any"
+        android:required="true" />
+    <!-- Autofocus is not needed and declaring it required would exclude devices
+         unnecessarily. -->
+    <uses-feature
+        android:name="android.hardware.camera.autofocus"
+        android:required="false" />
+
+    <application
+        android:allowBackup="false"
+        android:icon="@drawable/ic_launcher"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.DristiExamWatch">
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:configChanges="orientation|screenSize|screenLayout|keyboardHidden"
+            android:screenOrientation="portrait">
+            <!-- Locked to portrait deliberately. The coordinate transform in
+                 CoordTransform.kt handles arbitrary rotation, but pinning the
+                 activity removes a whole class of demo-day surprises where the
+                 preview and the analysis frame disagree mid-rotation. -->
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>

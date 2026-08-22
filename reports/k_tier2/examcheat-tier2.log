@@ -1,0 +1,122 @@
+[{"stream_name":"stderr","time":2.358149856,"data":"/kaggle/src/script.py:122: UserWarning: ByteTrack needs the 'lap' solver and it is not installed: pip install lap\n"}
+,{"stream_name":"stderr","time":2.358211324,"data":"  warnings.warn(\"ByteTrack needs the 'lap' solver and it is not installed: pip install lap\")\n"}
+,{"stream_name":"stdout","time":2.363995809,"data":"installing ultralytics ...\n"}
+,{"stream_name":"stdout","time":5.9764504160000005,"data":"     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 45.7/45.7 kB 1.8 MB/s eta 0:00:00\n"}
+,{"stream_name":"stdout","time":6.485339243,"data":"   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.4/1.4 MB 30.8 MB/s eta 0:00:00\n"}
+,{"stream_name":"stdout","time":6.513296661,"data":"   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 53.2/53.2 kB 3.0 MB/s eta 0:00:00\n"}
+,{"stream_name":"stdout","time":6.545306543,"data":"   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 64.2/64.2 kB 3.6 MB/s eta 0:00:00\n"}
+,{"stream_name":"stdout","time":10.079003153,"data":"installing lap ...\n"}
+,{"stream_name":"stdout","time":11.607037409,"data":"   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.7/1.7 MB 25.8 MB/s eta 0:00:00\n"}
+,{"stream_name":"stdout","time":27.254865804,"data":"root=/kaggle/input  crops found=150 unreadable=0  tier-2 selected=83 (fps\u003e=45.0)\n"}
+,{"stream_name":"stdout","time":27.255072715,"data":"labels from filename prefix: {'c': 4, 'g': 9, 'm': 15, 'n': 28, 'nor': 27} -\u003e cheat=28 normal=55\n"}
+,{"stream_name":"stdout","time":27.258455754,"data":"resolutions={(224, 224): 83}  groups@0.9=38 (size-\u003ecount {1: 29, 2: 3, 3: 2, 4: 3, 30: 1})\n"}
+,{"stream_name":"stdout","time":27.258499581,"data":"  group threshold sweep: {'0.9': {'n_groups': 38, 'largest_group': 30, 'singletons': 29}, '0.95': {'n_groups': 76, 'largest_group': 4, 'singletons': 72}, '0.98': {'n_groups': 82, 'largest_group': 2, 'singletons': 81}}\n"}
+,{"stream_name":"stdout","time":27.258596585,"data":"\n"}
+,{"stream_name":"stdout","time":27.258696682,"data":"[B] detector on 224x224, imgsz sweep (224, 640, 1280) on ['c25.mp4', 'm45.mp4', 'n62.mp4', 'nor44.mp4']\n"}
+,{"stream_name":"stdout","time":30.601689732,"data":"Creating new Ultralytics Settings v0.0.7 file ✅ \n"}
+,{"stream_name":"stdout","time":30.601721298,"data":"View Ultralytics Settings with 'yolo settings' or at '/root/.config/Ultralytics/settings.json'\n"}
+,{"stream_name":"stdout","time":30.601727897,"data":"Update Settings with 'yolo settings key=value', i.e. 'yolo settings runs_dir=path/to/dir'. For help see https://docs.ultralytics.com/quickstart#ultralytics-settings.\n"}
+,{"stream_name":"stdout","time":31.417143911,"data":"\r\u001b[KDownloading https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo11n.pt to 'yolo11n.pt': 100% ━━━━━━━━━━━━ 5.4MB 82.8MB/s 0.1s\n"}
+,{"stream_name":"stdout","time":49.494537502,"data":"  imgsz  224: persons/frame 1.010 frames_with_person 0.940 zero_det_crops 0/4 0.032s/frame stab_off p95/max 19.3/26.9px\n"}
+,{"stream_name":"stdout","time":102.830673029,"data":"  imgsz  640: persons/frame 0.993 frames_with_person 0.970 zero_det_crops 0/4 0.175s/frame stab_off p95/max 19.3/26.9px\n"}
+,{"stream_name":"stdout","time":282.68999453,"data":"  imgsz 1280: persons/frame 0.604 frames_with_person 0.483 zero_det_crops 1/4 0.595s/frame stab_off p95/max 19.3/26.9px\n"}
+,{"stream_name":"stdout","time":282.690063248,"data":"  -\u003e running the full pass at imgsz=640\n"}
+,{"stream_name":"stdout","time":293.683201049,"data":"  c25.mp4     y=1 g0    8.03s ppf=1.01 seen=1.00 tracks=2 seats=2 win=2 cov=0.41 11s\n"}
+,{"stream_name":"stdout","time":305.150954629,"data":"  c26.mp4     y=1 g1    8.03s ppf=1.00 seen=1.00 tracks=1 seats=1(collapsed from 1) win=1 cov=0.80 11s\n"}
+,{"stream_name":"stdout","time":314.835875704,"data":"  c27.mp4     y=1 g2    6.71s ppf=1.01 seen=1.00 tracks=2 seats=2 win=2 cov=0.35 10s\n"}
+,{"stream_name":"stdout","time":324.55114753,"data":"  c28.mp4     y=1 g3    6.71s ppf=1.01 seen=0.98 tracks=2 seats=2 win=2 cov=0.36 10s\n"}
+,{"stream_name":"stdout","time":330.070585068,"data":"  g33.mp4     y=1 g4    3.71s ppf=1.16 seen=1.00 tracks=3 seats=3 win=3 cov=0.17 6s\n"}
+,{"stream_name":"stdout","time":334.757173087,"data":"  g34.mp4     y=1 g1    3.34s ppf=1.30 seen=1.00 tracks=2 seats=2 win=2 cov=0.23 5s\n"}
+,{"stream_name":"stdout","time":342.379581479,"data":"  g35.mp4     y=1 g5    5.25s ppf=1.00 seen=1.00 tracks=1 seats=1(collapsed from 1) win=1 cov=0.52 8s\n"}
+,{"stream_name":"stdout","time":350.399806159,"data":"  g36.mp4     y=1 g6    5.44s ppf=1.00 seen=1.00 tracks=1 seats=1(collapsed from 1) win=1 cov=0.54 8s\n"}
+,{"stream_name":"stdout","time":352.297566483,"data":"  g37.mp4     y=1 g7    1.15s ppf=1.00 seen=1.00 tracks=1 seats=1(collapsed from 1) win=1 cov=0.12 2s\n"}
+,{"stream_name":"stdout","time":360.397457366,"data":"  g38.mp4     y=1 g8    5.59s ppf=1.00 seen=1.00 tracks=1 seats=1(collapsed from 1) win=1 cov=0.56 8s\n"}
+,{"stream_name":"stdout","time":368.188556376,"data":"  g39.mp4     y=1 g2    5.59s ppf=1.00 seen=1.00 tracks=1 seats=1(collapsed from 1) win=1 cov=0.56 8s\n"}
+,{"stream_name":"stdout","time":376.116055706,"data":"  g40.mp4     y=1 g9    5.58s ppf=1.18 seen=1.00 tracks=4 seats=3 win=3 cov=0.24 8s\n"}
+,{"stream_name":"stdout","time":384.317506953,"data":"  g41.mp4     y=1 g10   5.58s ppf=1.04 seen=1.00 tracks=2 seats=2 win=2 cov=0.30 8s\n"}
+,{"stream_name":"stdout","time":394.099180668,"data":"  m31.mp4     y=1 g11   6.81s ppf=1.04 seen=1.00 tracks=2 seats=2 win=2 cov=0.37 10s\n"}
+,{"stream_name":"stdout","time":402.521436434,"data":"  m32.mp4     y=1 g1    5.75s ppf=1.00 seen=1.00 tracks=1 seats=1(collapsed from 1) win=1 cov=0.58 8s\n"}
+,{"stream_name":"stdout","time":411.387800613,"data":"  m33.mp4     y=1 g12   6.05s ppf=1.00 seen=1.00 tracks=1 seats=1(collapsed from 1) win=1 cov=0.62 9s\n"}
+,{"stream_name":"stdout","time":420.157699371,"data":"  m34.mp4     y=1 g13   6.05s ppf=1.12 seen=1.00 tracks=3 seats=2 win=2 cov=0.36 9s\n"}
+,{"stream_name":"stdout","time":428.744778753,"data":"  m35.mp4     y=1 g1    6.05s ppf=1.00 seen=1.00 tracks=1 seats=1(collapsed from 1) win=1 cov=0.62 9s\n"}
+,{"stream_name":"stdout","time":437.537963487,"data":"  m36.mp4     y=1 g14   6.05s ppf=1.18 seen=1.00 tracks=4 seats=2 win=2 cov=0.39 9s\n"}
+,{"stream_name":"stdout","time":446.396115194,"data":"  m37.mp4     y=1 g1    6.05s ppf=1.00 seen=1.00 tracks=1 seats=1(collapsed from 1) win=1 cov=0.62 9s\n"}
+,{"stream_name":"stdout","time":455.068206648,"data":"  m38.mp4     y=1 g5    6.05s ppf=0.95 seen=0.93 tracks=2 seats=2 win=2 cov=0.31 9s\n"}
+,{"stream_name":"stdout","time":464.703712365,"data":"  m39.mp4     y=1 g15   6.86s ppf=1.01 seen=0.96 tracks=2 seats=2 win=2 cov=0.38 10s\n"}
+,{"stream_name":"stdout","time":474.246074661,"data":"  m40.mp4     y=1 g5    6.86s ppf=1.03 seen=1.00 tracks=3 seats=3 win=3 cov=0.25 10s\n"}
+,{"stream_name":"stdout","time":484.149233862,"data":"  m41.mp4     y=1 g16   6.86s ppf=1.24 seen=1.00 tracks=5 seats=4 win=4 cov=0.23 10s\n"}
+,{"stream_name":"stdout","time":494.237891337,"data":"  m42.mp4     y=1 g13   6.86s ppf=1.00 seen=1.00 tracks=1 seats=1(collapsed from 1) win=1 cov=0.70 10s\n"}
+,{"stream_name":"stdout","time":504.208999086,"data":"  m43.mp4     y=1 g1    6.86s ppf=1.00 seen=1.00 tracks=1 seats=1(collapsed from 1) win=1 cov=0.70 10s\n"}
+,{"stream_name":"stdout","time":513.312087033,"data":"  m44.mp4     y=1 g17   6.19s ppf=1.00 seen=1.00 tracks=1 seats=1(collapsed from 1) win=1 cov=0.62 9s\n"}
+,{"stream_name":"stdout","time":522.348429534,"data":"  m45.mp4     y=1 g1    6.20s ppf=1.00 seen=1.00 tracks=1 seats=1(collapsed from 1) win=1 cov=0.62 9s\n"}
+,{"stream_name":"stdout","time":530.213777777,"data":"  n31.mp4     y=0 g18   5.34s ppf=1.00 seen=1.00 tracks=1 seats=1(collapsed from 1) win=1 cov=0.54 8s\n"}
+,{"stream_name":"stdout","time":547.57272481,"data":"  n32.mp4     y=0 g1   11.95s ppf=1.08 seen=1.00 tracks=2 seats=2 win=2 cov=0.56 17s\n"}
+,{"stream_name":"stdout","time":560.708278475,"data":"  n34.mp4     y=0 g1    9.36s ppf=0.83 seen=0.83 tracks=1 seats=1(collapsed from 1) win=1 cov=0.86 13s\n"}
+,{"stream_name":"stdout","time":567.655962542,"data":"  n35.mp4     y=0 g19   4.98s ppf=1.35 seen=1.00 tracks=5 seats=5 win=5 cov=0.15 7s\n"}
+,{"stream_name":"stdout","time":577.900588853,"data":"  n40.mp4     y=0 g1    7.22s ppf=1.38 seen=1.00 tracks=4 seats=4 win=4 cov=0.27 10s\n"}
+,{"stream_name":"stdout","time":587.976422653,"data":"  n41.mp4     y=0 g2    7.22s ppf=1.00 seen=1.00 tracks=1 seats=1(collapsed from 1) win=1 cov=0.72 10s\n"}
+,{"stream_name":"stdout","time":592.404757462,"data":"  n42.mp4     y=0 g18   3.15s ppf=1.00 seen=1.00 tracks=1 seats=1(collapsed from 1) win=1 cov=0.32 4s\n"}
+,{"stream_name":"stdout","time":605.781716307,"data":"  n43.mp4     y=0 g20   9.36s ppf=0.98 seen=0.98 tracks=1 seats=1(collapsed from 1) win=1 cov=0.94 13s\n"}
+,{"stream_name":"stdout","time":610.392759178,"data":"  n44.mp4     y=0 g21   3.15s ppf=1.06 seen=1.00 tracks=2 seats=2 win=2 cov=0.18 5s\n"}
+,{"stream_name":"stdout","time":626.007710371,"data":"  n45.mp4     y=0 g22  10.83s ppf=1.46 seen=1.00 tracks=4 seats=3 win=3 cov=0.53 16s\n"}
+,{"stream_name":"stdout","time":641.491338193,"data":"  n46.mp4     y=0 g1   10.83s ppf=1.00 seen=1.00 tracks=1 seats=1(collapsed from 1) win=1 cov=1.00 15s\n"}
+,{"stream_name":"stdout","time":656.902422759,"data":"  n47.mp4     y=0 g1   10.83s ppf=1.00 seen=1.00 tracks=1 seats=1(collapsed from 1) win=1 cov=1.00 15s\n"}
+,{"stream_name":"stdout","time":672.332049405,"data":"  n48.mp4     y=0 g1   10.83s ppf=0.82 seen=0.76 tracks=2 seats=2 win=2 cov=0.44 15s\n"}
+,{"stream_name":"stdout","time":687.776559306,"data":"  n49.mp4     y=0 g20  10.83s ppf=0.64 seen=0.64 tracks=2 seats=1(collapsed from 2) win=1 cov=0.68 15s\n"}
+,{"stream_name":"stdout","time":700.255859198,"data":"  n50.mp4     y=0 g1    9.05s ppf=1.09 seen=1.00 tracks=2 seats=2 win=2 cov=0.52 12s\n"}
+,{"stream_name":"stdout","time":712.783624149,"data":"  n51.mp4     y=0 g23   9.05s ppf=1.20 seen=1.00 tracks=3 seats=3 win=3 cov=0.39 13s\n"}
+,{"stream_name":"stdout","time":725.414505128,"data":"  n52.mp4     y=0 g1    9.05s ppf=1.00 seen=1.00 tracks=1 seats=1(collapsed from 1) win=1 cov=0.90 13s\n"}
+,{"stream_name":"stdout","time":738.117238773,"data":"  n53.mp4     y=0 g1    9.05s ppf=0.97 seen=0.97 tracks=1 seats=1(collapsed from 1) win=1 cov=0.90 13s\n"}
+,{"stream_name":"stdout","time":750.593344973,"data":"  n54.mp4     y=0 g1    9.05s ppf=0.82 seen=0.82 tracks=1 seats=1(collapsed from 1) win=1 cov=0.84 12s\n"}
+,{"stream_name":"stdout","time":763.673363481,"data":"  n55.mp4     y=0 g24   8.85s ppf=1.07 seen=1.00 tracks=2 seats=2 win=2 cov=0.48 13s\n"}
+,{"stream_name":"stdout","time":776.511879058,"data":"  n56.mp4     y=0 g1    8.85s ppf=0.81 seen=0.81 tracks=1 seats=1(collapsed from 1) win=1 cov=0.76 13s\n"}
+,{"stream_name":"stdout","time":787.75008978,"data":"  n57.mp4     y=0 g24   7.73s ppf=1.00 seen=1.00 tracks=1 seats=1(collapsed from 1) win=1 cov=0.78 11s\n"}
+,{"stream_name":"stdout","time":798.943069765,"data":"  n58.mp4     y=0 g1    7.73s ppf=0.88 seen=0.84 tracks=2 seats=2 win=2 cov=0.39 11s\n"}
+,{"stream_name":"stdout","time":809.653752921,"data":"  n59.mp4     y=0 g25   7.73s ppf=0.99 seen=0.99 tracks=1 seats=1(collapsed from 1) win=1 cov=0.78 11s\n"}
+,{"stream_name":"stdout","time":821.272177969,"data":"  n60.mp4     y=0 g1    8.03s ppf=0.75 seen=0.75 tracks=1 seats=1(collapsed from 1) win=1 cov=0.62 12s\n"}
+,{"stream_name":"stdout","time":832.316819776,"data":"  n61.mp4     y=0 g25   8.03s ppf=1.00 seen=1.00 tracks=1 seats=1(collapsed from 1) win=1 cov=0.80 11s\n"}
+,{"stream_name":"stdout","time":843.427346376,"data":"  n62.mp4     y=0 g20   8.03s ppf=1.00 seen=0.94 tracks=3 seats=2 win=2 cov=0.42 11s\n"}
+,{"stream_name":"stdout","time":854.589183769,"data":"  n63.mp4     y=0 g0    7.71s ppf=1.04 seen=1.00 tracks=2 seats=2 win=2 cov=0.41 11s\n"}
+,{"stream_name":"stdout","time":862.345859798,"data":"  nor17.mp4   y=0 g1    5.34s ppf=1.00 seen=1.00 tracks=1 seats=1(collapsed from 1) win=1 cov=0.54 8s\n"}
+,{"stream_name":"stdout","time":871.891952447,"data":"  nor18.mp4   y=0 g1    6.81s ppf=1.01 seen=1.00 tracks=2 seats=2 win=2 cov=0.35 10s\n"}
+,{"stream_name":"stdout","time":879.609622265,"data":"  nor20.mp4   y=0 g1    5.44s ppf=1.02 seen=1.00 tracks=2 seats=2 win=2 cov=0.28 8s\n"}
+,{"stream_name":"stdout","time":887.640654931,"data":"  nor21.mp4   y=0 g26   5.44s ppf=2.00 seen=1.00 tracks=2 seats=2 win=2 cov=0.54 8s\n"}
+,{"stream_name":"stdout","time":897.030449803,"data":"  nor22.mp4   y=0 g27   6.58s ppf=1.00 seen=1.00 tracks=1 seats=1(collapsed from 1) win=1 cov=0.66 9s\n"}
+,{"stream_name":"stdout","time":904.789146377,"data":"  nor23.mp4   y=0 g28   5.47s ppf=1.00 seen=1.00 tracks=1 seats=1(collapsed from 1) win=1 cov=0.54 8s\n"}
+,{"stream_name":"stdout","time":909.584161446,"data":"  nor24.mp4   y=0 g29   3.24s ppf=1.28 seen=1.00 tracks=2 seats=2 win=2 cov=0.23 5s\n"}
+,{"stream_name":"stdout","time":919.580821613,"data":"  nor25.mp4   y=0 g1    7.22s ppf=1.00 seen=1.00 tracks=1 seats=1(collapsed from 1) win=1 cov=0.72 10s\n"}
+,{"stream_name":"stdout","time":929.272209477,"data":"  nor26.mp4   y=0 g30   6.71s ppf=1.00 seen=1.00 tracks=1 seats=1(collapsed from 1) win=1 cov=0.68 10s\n"}
+,{"stream_name":"stdout","time":938.54694694,"data":"  nor27.mp4   y=0 g1    6.71s ppf=1.08 seen=1.00 tracks=3 seats=2 win=2 cov=0.38 9s\n"}
+,{"stream_name":"stdout","time":948.838334569,"data":"  nor28.mp4   y=0 g31   7.22s ppf=1.03 seen=1.00 tracks=2 seats=2 win=2 cov=0.37 10s\n"}
+,{"stream_name":"stdout","time":959.289929999,"data":"  nor29.mp4   y=0 g32   7.22s ppf=1.07 seen=1.00 tracks=3 seats=2 win=2 cov=0.40 10s\n"}
+,{"stream_name":"stdout","time":963.707732177,"data":"  nor30.mp4   y=0 g1    3.15s ppf=1.00 seen=1.00 tracks=1 seats=1(collapsed from 1) win=1 cov=0.32 4s\n"}
+,{"stream_name":"stdout","time":968.250774982,"data":"  nor31.mp4   y=0 g33   3.15s ppf=1.00 seen=1.00 tracks=1 seats=1(collapsed from 1) win=1 cov=0.32 5s\n"}
+,{"stream_name":"stdout","time":976.726102217,"data":"  nor32.mp4   y=0 g1    6.05s ppf=1.33 seen=1.00 tracks=4 seats=2 win=2 cov=0.44 8s\n"}
+,{"stream_name":"stdout","time":985.344210914,"data":"  nor33.mp4   y=0 g34   6.05s ppf=1.05 seen=1.00 tracks=3 seats=3 win=3 cov=0.22 9s\n"}
+,{"stream_name":"stdout","time":995.346858769,"data":"  nor34.mp4   y=0 g35   6.86s ppf=1.26 seen=1.00 tracks=3 seats=2 win=2 cov=0.48 10s\n"}
+,{"stream_name":"stdout","time":1004.395416562,"data":"  nor35.mp4   y=0 g36   6.19s ppf=1.00 seen=1.00 tracks=1 seats=1(collapsed from 1) win=1 cov=0.62 9s\n"}
+,{"stream_name":"stdout","time":1020.066556741,"data":"  nor36.mp4   y=0 g1   10.83s ppf=1.05 seen=1.00 tracks=2 seats=2 win=2 cov=0.52 16s\n"}
+,{"stream_name":"stdout","time":1035.500087832,"data":"  nor37.mp4   y=0 g25  10.83s ppf=1.45 seen=1.00 tracks=4 seats=3 win=3 cov=0.49 15s\n"}
+,{"stream_name":"stdout","time":1050.884582736,"data":"  nor38.mp4   y=0 g24  10.83s ppf=1.07 seen=1.00 tracks=3 seats=3 win=3 cov=0.37 15s\n"}
+,{"stream_name":"stdout","time":1063.90032485,"data":"  nor39.mp4   y=0 g25   9.05s ppf=1.36 seen=1.00 tracks=2 seats=2 win=2 cov=0.66 13s\n"}
+,{"stream_name":"stdout","time":1076.489703487,"data":"  nor40.mp4   y=0 g20   9.05s ppf=0.92 seen=0.92 tracks=1 seats=1(collapsed from 1) win=1 cov=0.84 13s\n"}
+,{"stream_name":"stdout","time":1089.054528431,"data":"  nor41.mp4   y=0 g1    8.85s ppf=0.42 seen=0.42 tracks=1 seats=1(collapsed from 1) win=1 cov=0.58 13s\n"}
+,{"stream_name":"stdout","time":1102.143283679,"data":"  nor42.mp4   y=0 g37   8.85s ppf=1.00 seen=1.00 tracks=1 seats=1(collapsed from 1) win=1 cov=0.88 13s\n"}
+,{"stream_name":"stdout","time":1113.329945087,"data":"  nor43.mp4   y=0 g1    7.73s ppf=1.00 seen=1.00 tracks=1 seats=1(collapsed from 1) win=1 cov=0.78 11s\n"}
+,{"stream_name":"stdout","time":1125.041695037,"data":"  nor44.mp4   y=0 g24   8.00s ppf=0.96 seen=0.95 tracks=2 seats=2 win=2 cov=0.40 12s\n"}
+,{"stream_name":"stdout","time":1125.052287862,"data":"\n"}
+,{"stream_name":"stdout","time":1125.052322808,"data":"[HEADLINE] detector on 224x224 crops at imgsz=640: persons/frame mean 1.047 (min 0.425, max 2.0), frames containing a person 0.97, crops with ZERO detections 0/83\n"}
+,{"stream_name":"stdout","time":1125.052329991,"data":"  n_crops_seats_collapsed: 42\n"}
+,{"stream_name":"stdout","time":1125.052334982,"data":"  n_crops_multi_seat: 41\n"}
+,{"stream_name":"stdout","time":1125.052340229,"data":"  seats_raw_gt_1: 42\n"}
+,{"stream_name":"stdout","time":1125.052345361,"data":"  win_s=5.0: {'windows_total': 184, 'windows_per_crop': 2.22, 'crops_with_zero_windows': 0, 'coverage_mean': 0.767, 'coverage_min': 0.24}\n"}
+,{"stream_name":"stdout","time":1125.052350768,"data":"  win_s=10.0: {'windows_total': 139, 'windows_per_crop': 1.67, 'crops_with_zero_windows': 0, 'coverage_mean': 0.522, 'coverage_min': 0.12}\n"}
+,{"stream_name":"stdout","time":1125.052356197,"data":"  tensor [139, 50, 7] labels {'cheat': 47, 'normal': 92} npz=83 cleanliness_available=False\n"}
+,{"stream_name":"stdout","time":1125.052361274,"data":"done 83/83 crops in 1122.7s\n"}
+,{"stream_name":"stderr","time":1128.477043041,"data":"/usr/local/lib/python3.12/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":1128.47708359,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":1128.807740721,"data":"/usr/local/lib/python3.12/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":1128.807775571,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":1129.559864696,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":1131.341549793,"data":"[NbConvertApp] Writing 529449 bytes to __results__.html\n"}
+]

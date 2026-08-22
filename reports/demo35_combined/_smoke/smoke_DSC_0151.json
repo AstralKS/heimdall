@@ -1,0 +1,187 @@
+{
+ "video": "samples/examcheat_probe/DSC_0151.MOV",
+ "size": [
+  1920,
+  1080
+ ],
+ "src_fps": 59.94,
+ "src_frames": 60,
+ "start_frame": 0,
+ "stride": 2,
+ "n_frames_drawn": 2,
+ "out_fps": 29.97,
+ "models": {
+  "L1_students": {
+   "weights": "yolo11n-pose.pt",
+   "bytes": 6255593,
+   "imgsz": 1280,
+   "conf": 0.25,
+   "tracker": "bytetrack.yaml"
+  },
+  "L2_heads": {
+   "size": "clamp(max(1.35*head-kpt span, 0.52*shoulder span), [0.55,1.25] x min(0.42h,0.55w))",
+   "centre": "mean of confident nose/eyes/ears, lifted 0.14*size",
+   "drawn": "tight box (side == head_px)",
+   "fed_to_6DRepNet": "expand(box, 0.25)"
+  },
+  "L3_headpose": {
+   "arch": "SixDRepNet RepVGG-B1g2 deploy",
+   "source": "hf:osanseviero/6DRepNet_300W_LP_AFLW2000/model.pth",
+   "bytes": 157315191,
+   "bytes_match": true
+  },
+  "L4_pose": {
+   "rtm_mode": "lightweight",
+   "model": "rtmpose-s_simcc-body7_pt-body7_420e-256x192-acd4a1ef_20230504",
+   "input_size": [
+    192,
+    256
+   ],
+   "backend": "onnxruntime cpu",
+   "onnx_bytes": 21890172
+  }
+ },
+ "n_instances": 16,
+ "n_with_angle": 16,
+ "track_ids": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "n_track_ids": 8,
+ "head_box_source": {
+  "kp": 16,
+  "geom": 0
+ },
+ "head_px": {
+  "median": 79.95,
+  "p05": 58.025,
+  "p95": 124.55,
+  "min": 57.5,
+  "n_lt_40": 0
+ },
+ "dir_counts": {
+  "FWD": 6,
+  "DOWN": 7,
+  "RIGHT": 2,
+  "LEFT": 1
+ },
+ "reliability": {
+  "mirror": true,
+  "flip_yaw_err_median": 23.85,
+  "flip_yaw_err_p90": 111.2,
+  "frac_flip_err_gt15": 0.75,
+  "lateral_agree": 3,
+  "lateral_disagree": 0,
+  "lateral_agree_pct": 100.0,
+  "yolo_vs_rtmpose_px": {
+   "median": 6.26,
+   "p90": 15.679,
+   "n": 41
+  }
+ },
+ "latency_s": {
+  "yolo_median": 0.93,
+  "rtm_median": 1.056,
+  "hp_median": 0.333,
+  "frame_median": 4.703,
+  "yolo_p95": 1.239,
+  "rtm_p95": 1.29,
+  "hp_p95": 0.347,
+  "frame_p95": 4.733,
+  "draw_ms_median": 27.572,
+  "draw_ms_p95": 43.461,
+  "yolo_warmup_first": 1.273,
+  "note": "hp_* is PER HEAD (batched); yolo/rtm/frame are per FRAME"
+ },
+ "wall_s": 9.8,
+ "hero_frame": 0,
+ "hero_png": "reports\\demo35_combined\\_smoke\\smoke_DSC_0151_HERO_f00000.png",
+ "hero_jpg": "reports\\demo35_combined\\_smoke\\smoke_DSC_0151_HERO_f00000.jpg",
+ "head_strip": "reports\\demo35_combined\\_smoke\\smoke_DSC_0151_HEADS_f00000.jpg",
+ "mp4": "reports\\demo35_combined\\_smoke\\smoke_DSC_0151.mp4",
+ "jpgs": [
+  "reports\\demo35_combined\\_smoke\\smoke_DSC_0151_f00000.jpg"
+ ],
+ "per_frame": [
+  {
+   "f": 0,
+   "t_s": 0.0,
+   "n": 8,
+   "n_hp": 8,
+   "ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "dirs": [
+    "1:FWD",
+    "2:DOWN",
+    "3:DOWN",
+    "4:DOWN",
+    "5:FWD",
+    "6:FWD",
+    "7:FWD",
+    "8:RIGHT"
+   ],
+   "yaw6d": [
+    8.5,
+    -16.3,
+    69.7,
+    34.8,
+    28.1,
+    79.0,
+    41.2,
+    -63.7
+   ],
+   "turns": []
+  },
+  {
+   "f": 2,
+   "t_s": 0.033,
+   "n": 8,
+   "n_hp": 8,
+   "ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "dirs": [
+    "1:DOWN",
+    "2:DOWN",
+    "3:DOWN",
+    "4:DOWN",
+    "5:FWD",
+    "6:LEFT",
+    "7:FWD",
+    "8:RIGHT"
+   ],
+   "yaw6d": [
+    9.0,
+    -7.3,
+    50.8,
+    17.9,
+    7.4,
+    79.2,
+    -8.1,
+    -52.6
+   ],
+   "turns": []
+  }
+ ]
+}

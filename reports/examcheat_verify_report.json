@@ -1,0 +1,2917 @@
+{
+ "n_files": 786,
+ "source": "kaggle probe, re-grouped locally",
+ "unreadable": [
+  "rimmajeed/examcheating-multiv-video-based-dataset/V5/V5/DSC_0163.MOV"
+ ],
+ "per_phase": {
+  "V1": {
+   "n": 83,
+   "gib": 0.95,
+   "resolutions": {
+    "1080x1920": 83
+   },
+   "fps": {
+    "30": 83
+   },
+   "duration_s": {
+    "n": 83,
+    "min": 2.3,
+    "p05": 2.74,
+    "median": 5.16,
+    "p95": 8.46,
+    "max": 11.19,
+    "total_min": 7.6
+   },
+   "portrait": 83,
+   "unreadable": 0
+  },
+  "V2": {
+   "n": 30,
+   "gib": 3.36,
+   "resolutions": {
+    "478x850": 10,
+    "1920x1080": 7,
+    "360x640": 4,
+    "1280x720": 4,
+    "848x478": 1,
+    "640x360": 1,
+    "480x368": 1,
+    "848x700": 1,
+    "848x680": 1
+   },
+   "fps": {
+    "30": 20,
+    "50": 4,
+    "60": 6
+   },
+   "duration_s": {
+    "n": 30,
+    "min": 6.86,
+    "p05": 7.43,
+    "median": 36.8,
+    "p95": 206.52,
+    "max": 354.92,
+    "total_min": 34.3
+   },
+   "portrait": 14,
+   "unreadable": 0
+  },
+  "V3": {
+   "n": 239,
+   "gib": 6.25,
+   "resolutions": {
+    "1920x1080": 239
+   },
+   "fps": {
+    "60": 239
+   },
+   "duration_s": {
+    "n": 239,
+    "min": 1.0,
+    "p05": 1.38,
+    "median": 6.11,
+    "p95": 9.92,
+    "max": 13.46,
+    "total_min": 24.0
+   },
+   "portrait": 0,
+   "unreadable": 0
+  },
+  "V4": {
+   "n": 107,
+   "gib": 5.24,
+   "resolutions": {
+    "1920x1080": 107
+   },
+   "fps": {
+    "60": 107
+   },
+   "duration_s": {
+    "n": 107,
+    "min": 6.76,
+    "p05": 8.79,
+    "median": 11.11,
+    "p95": 14.06,
+    "max": 19.67,
+    "total_min": 20.2
+   },
+   "portrait": 0,
+   "unreadable": 0
+  },
+  "V5": {
+   "n": 177,
+   "gib": 8.12,
+   "resolutions": {
+    "1920x1080": 176,
+    "NonexNone": 1
+   },
+   "fps": {
+    "0": 1,
+    "60": 176
+   },
+   "duration_s": {
+    "n": 176,
+    "min": 3.6,
+    "p05": 5.79,
+    "median": 9.66,
+    "p95": 15.53,
+    "max": 80.58,
+    "total_min": 30.8
+   },
+   "portrait": 0,
+   "unreadable": 1
+  },
+  "crops224": {
+   "n": 150,
+   "gib": 0.08,
+   "resolutions": {
+    "224x224": 150
+   },
+   "fps": {
+    "25": 2,
+    "29": 19,
+    "30": 46,
+    "59": 83
+   },
+   "duration_s": {
+    "n": 150,
+    "min": 1.15,
+    "p05": 3.15,
+    "median": 6.4,
+    "p95": 25.48,
+    "max": 62.83,
+    "total_min": 22.6
+   },
+   "portrait": 0,
+   "unreadable": 0
+  }
+ },
+ "duration_feasibility": {
+  "V1-V5 all": {
+   ">=10s": {
+    "n": 212,
+    "pct": 33.4
+   },
+   ">=15s": {
+    "n": 42,
+    "pct": 6.6
+   },
+   ">=20s": {
+    "n": 29,
+    "pct": 4.6
+   },
+   ">=30s": {
+    "n": 18,
+    "pct": 2.8
+   },
+   "total_min": 116.8
+  },
+  "V3-V5 real hall": {
+   ">=10s": {
+    "n": 183,
+    "pct": 35.1
+   },
+   ">=15s": {
+    "n": 15,
+    "pct": 2.9
+   },
+   ">=20s": {
+    "n": 4,
+    "pct": 0.8
+   },
+   ">=30s": {
+    "n": 1,
+    "pct": 0.2
+   },
+   "total_min": 74.9
+  }
+ },
+ "n_scenes": 231,
+ "scenes": [
+  {
+   "scene": 0,
+   "n": 130,
+   "phases": {
+    "V3": 130
+   },
+   "examples": [
+    "DSC_0040.MOV",
+    "DSC_0041.MOV",
+    "DSC_0042.MOV",
+    "DSC_0043.MOV"
+   ]
+  },
+  {
+   "scene": 1,
+   "n": 109,
+   "phases": {
+    "V5": 109
+   },
+   "examples": [
+    "DSC_0031.MOV",
+    "DSC_0032.MOV",
+    "DSC_0033.MOV",
+    "DSC_0034.MOV"
+   ]
+  },
+  {
+   "scene": 2,
+   "n": 103,
+   "phases": {
+    "V4": 103
+   },
+   "examples": [
+    "DSC_0036.MOV",
+    "DSC_0037.MOV",
+    "DSC_0038.MOV",
+    "DSC_0039.MOV"
+   ]
+  },
+  {
+   "scene": 3,
+   "n": 83,
+   "phases": {
+    "V3": 83
+   },
+   "examples": [
+    "DSC_0178.MOV",
+    "DSC_0179.MOV",
+    "DSC_0180.MOV",
+    "DSC_0181.MOV"
+   ]
+  },
+  {
+   "scene": 4,
+   "n": 36,
+   "phases": {
+    "V5": 36
+   },
+   "examples": [
+    "DSC_0144.MOV",
+    "DSC_0145.MOV",
+    "DSC_0146.MOV",
+    "DSC_0147.MOV"
+   ]
+  },
+  {
+   "scene": 5,
+   "n": 21,
+   "phases": {
+    "V5": 21
+   },
+   "examples": [
+    "DSC_0185.MOV",
+    "DSC_0187.MOV",
+    "DSC_0188.MOV",
+    "DSC_0189.MOV"
+   ]
+  },
+  {
+   "scene": 6,
+   "n": 13,
+   "phases": {
+    "V1": 13
+   },
+   "examples": [
+    "c36.mp4",
+    "c37.mp4",
+    "g12.mp4",
+    "g13.mp4"
+   ]
+  },
+  {
+   "scene": 7,
+   "n": 10,
+   "phases": {
+    "V1": 10
+   },
+   "examples": [
+    "m16.mp4",
+    "m17.mp4",
+    "m18.mp4",
+    "m19.mp4"
+   ]
+  },
+  {
+   "scene": 8,
+   "n": 9,
+   "phases": {
+    "V1": 9
+   },
+   "examples": [
+    "n12.mp4",
+    "n14.mp4",
+    "n15.mp4",
+    "n16.mp4"
+   ]
+  },
+  {
+   "scene": 9,
+   "n": 7,
+   "phases": {
+    "V3": 7
+   },
+   "examples": [
+    "DSC_0264.MOV",
+    "DSC_0265.MOV",
+    "DSC_0266.MOV",
+    "DSC_0267.MOV"
+   ]
+  },
+  {
+   "scene": 10,
+   "n": 4,
+   "phases": {
+    "V1": 4
+   },
+   "examples": [
+    "c28.mp4",
+    "c29.mp4",
+    "c30.mp4",
+    "c31.mp4"
+   ]
+  },
+  {
+   "scene": 11,
+   "n": 4,
+   "phases": {
+    "V5": 4
+   },
+   "examples": [
+    "DSC_0140.MOV",
+    "DSC_0141.MOV",
+    "DSC_0142.MOV",
+    "DSC_0143.MOV"
+   ]
+  },
+  {
+   "scene": 12,
+   "n": 3,
+   "phases": {
+    "V1": 3
+   },
+   "examples": [
+    "m30.mp4",
+    "n24.mp4",
+    "n30.mp4"
+   ]
+  },
+  {
+   "scene": 13,
+   "n": 3,
+   "phases": {
+    "V2": 3
+   },
+   "examples": [
+    "all_DSC_0037.MOV",
+    "copy.MOV",
+    "notes_DSC_0033.MOV"
+   ]
+  },
+  {
+   "scene": 14,
+   "n": 3,
+   "phases": {
+    "V2": 3
+   },
+   "examples": [
+    "gesture_DSC_0034.MOV",
+    "mobile-2_DSC_0036.MOV",
+    "mobile_DSC_0035.MOV"
+   ]
+  },
+  {
+   "scene": 15,
+   "n": 3,
+   "phases": {
+    "V3": 3
+   },
+   "examples": [
+    "DSC_0172.MOV",
+    "DSC_0173.MOV",
+    "DSC_0174.MOV"
+   ]
+  },
+  {
+   "scene": 16,
+   "n": 3,
+   "phases": {
+    "V3": 3
+   },
+   "examples": [
+    "DSC_0175.MOV",
+    "DSC_0176.MOV",
+    "DSC_0177.MOV"
+   ]
+  },
+  {
+   "scene": 17,
+   "n": 3,
+   "phases": {
+    "crops224": 3
+   },
+   "examples": [
+    "c25.mp4",
+    "n51.mp4",
+    "nor42.mp4"
+   ]
+  },
+  {
+   "scene": 18,
+   "n": 3,
+   "phases": {
+    "crops224": 3
+   },
+   "examples": [
+    "g13.mp4",
+    "g16.mp4",
+    "g18.mp4"
+   ]
+  },
+  {
+   "scene": 19,
+   "n": 3,
+   "phases": {
+    "crops224": 3
+   },
+   "examples": [
+    "g22.mp4",
+    "g23.mp4",
+    "g24.mp4"
+   ]
+  },
+  {
+   "scene": 20,
+   "n": 3,
+   "phases": {
+    "crops224": 3
+   },
+   "examples": [
+    "n49.mp4",
+    "n62.mp4",
+    "nor40.mp4"
+   ]
+  },
+  {
+   "scene": 21,
+   "n": 3,
+   "phases": {
+    "crops224": 3
+   },
+   "examples": [
+    "n55.mp4",
+    "nor38.mp4",
+    "nor44.mp4"
+   ]
+  },
+  {
+   "scene": 22,
+   "n": 3,
+   "phases": {
+    "crops224": 3
+   },
+   "examples": [
+    "nor22.mp4",
+    "nor29.mp4",
+    "nor33.mp4"
+   ]
+  },
+  {
+   "scene": 23,
+   "n": 2,
+   "phases": {
+    "V1": 2
+   },
+   "examples": [
+    "c18.mp4",
+    "nor10.mp4"
+   ]
+  },
+  {
+   "scene": 24,
+   "n": 2,
+   "phases": {
+    "V1": 2
+   },
+   "examples": [
+    "c34.mp4",
+    "c35.mp4"
+   ]
+  },
+  {
+   "scene": 25,
+   "n": 2,
+   "phases": {
+    "V1": 2
+   },
+   "examples": [
+    "g16.mp4",
+    "g17.mp4"
+   ]
+  },
+  {
+   "scene": 26,
+   "n": 2,
+   "phases": {
+    "V2": 2
+   },
+   "examples": [
+    "DSC_0205.MOV",
+    "DSC_0206.MOV"
+   ]
+  },
+  {
+   "scene": 27,
+   "n": 2,
+   "phases": {
+    "V3": 2
+   },
+   "examples": [
+    "DSC_0170.MOV",
+    "DSC_0171.MOV"
+   ]
+  },
+  {
+   "scene": 28,
+   "n": 2,
+   "phases": {
+    "V5": 2
+   },
+   "examples": [
+    "DSC_0181.MOV",
+    "DSC_0182.MOV"
+   ]
+  },
+  {
+   "scene": 29,
+   "n": 2,
+   "phases": {
+    "crops224": 2
+   },
+   "examples": [
+    "c11.mp4",
+    "c5.mp4"
+   ]
+  },
+  {
+   "scene": 30,
+   "n": 2,
+   "phases": {
+    "crops224": 2
+   },
+   "examples": [
+    "c13.mp4",
+    "c3.mp4"
+   ]
+  },
+  {
+   "scene": 31,
+   "n": 2,
+   "phases": {
+    "crops224": 2
+   },
+   "examples": [
+    "g12.mp4",
+    "g21.mp4"
+   ]
+  },
+  {
+   "scene": 32,
+   "n": 2,
+   "phases": {
+    "crops224": 2
+   },
+   "examples": [
+    "g19.mp4",
+    "g20.mp4"
+   ]
+  },
+  {
+   "scene": 33,
+   "n": 2,
+   "phases": {
+    "crops224": 2
+   },
+   "examples": [
+    "m37.mp4",
+    "m43.mp4"
+   ]
+  },
+  {
+   "scene": 34,
+   "n": 2,
+   "phases": {
+    "crops224": 2
+   },
+   "examples": [
+    "m38.mp4",
+    "m40.mp4"
+   ]
+  },
+  {
+   "scene": 35,
+   "n": 2,
+   "phases": {
+    "crops224": 2
+   },
+   "examples": [
+    "n31.mp4",
+    "n42.mp4"
+   ]
+  },
+  {
+   "scene": 36,
+   "n": 2,
+   "phases": {
+    "crops224": 2
+   },
+   "examples": [
+    "nor25.mp4",
+    "nor30.mp4"
+   ]
+  },
+  {
+   "scene": 37,
+   "n": 2,
+   "phases": {
+    "crops224": 2
+   },
+   "examples": [
+    "nor37.mp4",
+    "nor39.mp4"
+   ]
+  },
+  {
+   "scene": 38,
+   "n": 1,
+   "phases": {
+    "V1": 1
+   },
+   "examples": [
+    "c17.mp4"
+   ]
+  },
+  {
+   "scene": 39,
+   "n": 1,
+   "phases": {
+    "V1": 1
+   },
+   "examples": [
+    "c19.mp4"
+   ]
+  },
+  {
+   "scene": 40,
+   "n": 1,
+   "phases": {
+    "V1": 1
+   },
+   "examples": [
+    "c20.mp4"
+   ]
+  },
+  {
+   "scene": 41,
+   "n": 1,
+   "phases": {
+    "V1": 1
+   },
+   "examples": [
+    "c21.mp4"
+   ]
+  },
+  {
+   "scene": 42,
+   "n": 1,
+   "phases": {
+    "V1": 1
+   },
+   "examples": [
+    "c22.mp4"
+   ]
+  },
+  {
+   "scene": 43,
+   "n": 1,
+   "phases": {
+    "V1": 1
+   },
+   "examples": [
+    "c23.mp4"
+   ]
+  },
+  {
+   "scene": 44,
+   "n": 1,
+   "phases": {
+    "V1": 1
+   },
+   "examples": [
+    "c24.mp4"
+   ]
+  },
+  {
+   "scene": 45,
+   "n": 1,
+   "phases": {
+    "V1": 1
+   },
+   "examples": [
+    "c25.mp4"
+   ]
+  },
+  {
+   "scene": 46,
+   "n": 1,
+   "phases": {
+    "V1": 1
+   },
+   "examples": [
+    "c26.mp4"
+   ]
+  },
+  {
+   "scene": 47,
+   "n": 1,
+   "phases": {
+    "V1": 1
+   },
+   "examples": [
+    "c27.mp4"
+   ]
+  },
+  {
+   "scene": 48,
+   "n": 1,
+   "phases": {
+    "V1": 1
+   },
+   "examples": [
+    "c32.mp4"
+   ]
+  },
+  {
+   "scene": 49,
+   "n": 1,
+   "phases": {
+    "V1": 1
+   },
+   "examples": [
+    "c33.mp4"
+   ]
+  },
+  {
+   "scene": 50,
+   "n": 1,
+   "phases": {
+    "V1": 1
+   },
+   "examples": [
+    "c38.mp4"
+   ]
+  },
+  {
+   "scene": 51,
+   "n": 1,
+   "phases": {
+    "V1": 1
+   },
+   "examples": [
+    "c39.mp4"
+   ]
+  },
+  {
+   "scene": 52,
+   "n": 1,
+   "phases": {
+    "V1": 1
+   },
+   "examples": [
+    "g18.mp4"
+   ]
+  },
+  {
+   "scene": 53,
+   "n": 1,
+   "phases": {
+    "V1": 1
+   },
+   "examples": [
+    "g22.mp4"
+   ]
+  },
+  {
+   "scene": 54,
+   "n": 1,
+   "phases": {
+    "V1": 1
+   },
+   "examples": [
+    "g25.mp4"
+   ]
+  },
+  {
+   "scene": 55,
+   "n": 1,
+   "phases": {
+    "V1": 1
+   },
+   "examples": [
+    "g26.mp4"
+   ]
+  },
+  {
+   "scene": 56,
+   "n": 1,
+   "phases": {
+    "V1": 1
+   },
+   "examples": [
+    "g27.mp4"
+   ]
+  },
+  {
+   "scene": 57,
+   "n": 1,
+   "phases": {
+    "V1": 1
+   },
+   "examples": [
+    "g28.mp4"
+   ]
+  },
+  {
+   "scene": 58,
+   "n": 1,
+   "phases": {
+    "V1": 1
+   },
+   "examples": [
+    "g29.mp4"
+   ]
+  },
+  {
+   "scene": 59,
+   "n": 1,
+   "phases": {
+    "V1": 1
+   },
+   "examples": [
+    "m20.mp4"
+   ]
+  },
+  {
+   "scene": 60,
+   "n": 1,
+   "phases": {
+    "V1": 1
+   },
+   "examples": [
+    "m24.mp4"
+   ]
+  },
+  {
+   "scene": 61,
+   "n": 1,
+   "phases": {
+    "V1": 1
+   },
+   "examples": [
+    "m27.mp4"
+   ]
+  },
+  {
+   "scene": 62,
+   "n": 1,
+   "phases": {
+    "V1": 1
+   },
+   "examples": [
+    "m28.mp4"
+   ]
+  },
+  {
+   "scene": 63,
+   "n": 1,
+   "phases": {
+    "V1": 1
+   },
+   "examples": [
+    "m29.mp4"
+   ]
+  },
+  {
+   "scene": 64,
+   "n": 1,
+   "phases": {
+    "V1": 1
+   },
+   "examples": [
+    "n13.mp4"
+   ]
+  },
+  {
+   "scene": 65,
+   "n": 1,
+   "phases": {
+    "V1": 1
+   },
+   "examples": [
+    "n20.mp4"
+   ]
+  },
+  {
+   "scene": 66,
+   "n": 1,
+   "phases": {
+    "V1": 1
+   },
+   "examples": [
+    "n23.mp4"
+   ]
+  },
+  {
+   "scene": 67,
+   "n": 1,
+   "phases": {
+    "V1": 1
+   },
+   "examples": [
+    "n25.mp4"
+   ]
+  },
+  {
+   "scene": 68,
+   "n": 1,
+   "phases": {
+    "V1": 1
+   },
+   "examples": [
+    "n26.mp4"
+   ]
+  },
+  {
+   "scene": 69,
+   "n": 1,
+   "phases": {
+    "V1": 1
+   },
+   "examples": [
+    "n27.mp4"
+   ]
+  },
+  {
+   "scene": 70,
+   "n": 1,
+   "phases": {
+    "V1": 1
+   },
+   "examples": [
+    "n28.mp4"
+   ]
+  },
+  {
+   "scene": 71,
+   "n": 1,
+   "phases": {
+    "V1": 1
+   },
+   "examples": [
+    "n29.mp4"
+   ]
+  },
+  {
+   "scene": 72,
+   "n": 1,
+   "phases": {
+    "V1": 1
+   },
+   "examples": [
+    "nor11.mp4"
+   ]
+  },
+  {
+   "scene": 73,
+   "n": 1,
+   "phases": {
+    "V1": 1
+   },
+   "examples": [
+    "nor12.mp4"
+   ]
+  },
+  {
+   "scene": 74,
+   "n": 1,
+   "phases": {
+    "V1": 1
+   },
+   "examples": [
+    "nor13.mp4"
+   ]
+  },
+  {
+   "scene": 75,
+   "n": 1,
+   "phases": {
+    "V1": 1
+   },
+   "examples": [
+    "nor16.mp4"
+   ]
+  },
+  {
+   "scene": 76,
+   "n": 1,
+   "phases": {
+    "V2": 1
+   },
+   "examples": [
+    "1.mp4"
+   ]
+  },
+  {
+   "scene": 77,
+   "n": 1,
+   "phases": {
+    "V2": 1
+   },
+   "examples": [
+    "2.mp4"
+   ]
+  },
+  {
+   "scene": 78,
+   "n": 1,
+   "phases": {
+    "V2": 1
+   },
+   "examples": [
+    "3.mp4"
+   ]
+  },
+  {
+   "scene": 79,
+   "n": 1,
+   "phases": {
+    "V2": 1
+   },
+   "examples": [
+    "4.mp4"
+   ]
+  },
+  {
+   "scene": 80,
+   "n": 1,
+   "phases": {
+    "V2": 1
+   },
+   "examples": [
+    "5.mp4"
+   ]
+  },
+  {
+   "scene": 81,
+   "n": 1,
+   "phases": {
+    "V2": 1
+   },
+   "examples": [
+    "6.mp4"
+   ]
+  },
+  {
+   "scene": 82,
+   "n": 1,
+   "phases": {
+    "V2": 1
+   },
+   "examples": [
+    "7.mp4"
+   ]
+  },
+  {
+   "scene": 83,
+   "n": 1,
+   "phases": {
+    "V2": 1
+   },
+   "examples": [
+    "8.mp4"
+   ]
+  },
+  {
+   "scene": 84,
+   "n": 1,
+   "phases": {
+    "V2": 1
+   },
+   "examples": [
+    "DSC_0207.MOV"
+   ]
+  },
+  {
+   "scene": 85,
+   "n": 1,
+   "phases": {
+    "V2": 1
+   },
+   "examples": [
+    "DSC_0208.MOV"
+   ]
+  },
+  {
+   "scene": 86,
+   "n": 1,
+   "phases": {
+    "V2": 1
+   },
+   "examples": [
+    "WhatsApp Video 2026-02-25 at 3.00.16 AM.mp4"
+   ]
+  },
+  {
+   "scene": 87,
+   "n": 1,
+   "phases": {
+    "V2": 1
+   },
+   "examples": [
+    "crop40s.mp4"
+   ]
+  },
+  {
+   "scene": 88,
+   "n": 1,
+   "phases": {
+    "V2": 1
+   },
+   "examples": [
+    "d_1_0.mp4"
+   ]
+  },
+  {
+   "scene": 89,
+   "n": 1,
+   "phases": {
+    "V2": 1
+   },
+   "examples": [
+    "d_1_1.mp4"
+   ]
+  },
+  {
+   "scene": 90,
+   "n": 1,
+   "phases": {
+    "V2": 1
+   },
+   "examples": [
+    "k1.mp4"
+   ]
+  },
+  {
+   "scene": 91,
+   "n": 1,
+   "phases": {
+    "V2": 1
+   },
+   "examples": [
+    "k2.mp4"
+   ]
+  },
+  {
+   "scene": 92,
+   "n": 1,
+   "phases": {
+    "V2": 1
+   },
+   "examples": [
+    "s3.mp4"
+   ]
+  },
+  {
+   "scene": 93,
+   "n": 1,
+   "phases": {
+    "V2": 1
+   },
+   "examples": [
+    "s4.mp4"
+   ]
+  },
+  {
+   "scene": 94,
+   "n": 1,
+   "phases": {
+    "V2": 1
+   },
+   "examples": [
+    "s5.mp4"
+   ]
+  },
+  {
+   "scene": 95,
+   "n": 1,
+   "phases": {
+    "V2": 1
+   },
+   "examples": [
+    "s6.mp4"
+   ]
+  },
+  {
+   "scene": 96,
+   "n": 1,
+   "phases": {
+    "V2": 1
+   },
+   "examples": [
+    "s7.mp4"
+   ]
+  },
+  {
+   "scene": 97,
+   "n": 1,
+   "phases": {
+    "V2": 1
+   },
+   "examples": [
+    "s8.mp4"
+   ]
+  },
+  {
+   "scene": 98,
+   "n": 1,
+   "phases": {
+    "V3": 1
+   },
+   "examples": [
+    "DSC_0032.MOV"
+   ]
+  },
+  {
+   "scene": 99,
+   "n": 1,
+   "phases": {
+    "V3": 1
+   },
+   "examples": [
+    "DSC_0033.MOV"
+   ]
+  },
+  {
+   "scene": 100,
+   "n": 1,
+   "phases": {
+    "V3": 1
+   },
+   "examples": [
+    "DSC_0034.MOV"
+   ]
+  },
+  {
+   "scene": 101,
+   "n": 1,
+   "phases": {
+    "V3": 1
+   },
+   "examples": [
+    "DSC_0035.MOV"
+   ]
+  },
+  {
+   "scene": 102,
+   "n": 1,
+   "phases": {
+    "V3": 1
+   },
+   "examples": [
+    "DSC_0036.MOV"
+   ]
+  },
+  {
+   "scene": 103,
+   "n": 1,
+   "phases": {
+    "V3": 1
+   },
+   "examples": [
+    "DSC_0037.MOV"
+   ]
+  },
+  {
+   "scene": 104,
+   "n": 1,
+   "phases": {
+    "V3": 1
+   },
+   "examples": [
+    "DSC_0038.MOV"
+   ]
+  },
+  {
+   "scene": 105,
+   "n": 1,
+   "phases": {
+    "V3": 1
+   },
+   "examples": [
+    "DSC_0039.MOV"
+   ]
+  },
+  {
+   "scene": 106,
+   "n": 1,
+   "phases": {
+    "V3": 1
+   },
+   "examples": [
+    "DSC_0261.MOV"
+   ]
+  },
+  {
+   "scene": 107,
+   "n": 1,
+   "phases": {
+    "V3": 1
+   },
+   "examples": [
+    "DSC_0262.MOV"
+   ]
+  },
+  {
+   "scene": 108,
+   "n": 1,
+   "phases": {
+    "V3": 1
+   },
+   "examples": [
+    "DSC_0263.MOV"
+   ]
+  },
+  {
+   "scene": 109,
+   "n": 1,
+   "phases": {
+    "V4": 1
+   },
+   "examples": [
+    "DSC_0032.MOV"
+   ]
+  },
+  {
+   "scene": 110,
+   "n": 1,
+   "phases": {
+    "V4": 1
+   },
+   "examples": [
+    "DSC_0033.MOV"
+   ]
+  },
+  {
+   "scene": 111,
+   "n": 1,
+   "phases": {
+    "V4": 1
+   },
+   "examples": [
+    "DSC_0034.MOV"
+   ]
+  },
+  {
+   "scene": 112,
+   "n": 1,
+   "phases": {
+    "V4": 1
+   },
+   "examples": [
+    "DSC_0035.MOV"
+   ]
+  },
+  {
+   "scene": 113,
+   "n": 1,
+   "phases": {
+    "V5": 1
+   },
+   "examples": [
+    "DSC_0030.MOV"
+   ]
+  },
+  {
+   "scene": 114,
+   "n": 1,
+   "phases": {
+    "V5": 1
+   },
+   "examples": [
+    "DSC_0183.MOV"
+   ]
+  },
+  {
+   "scene": 115,
+   "n": 1,
+   "phases": {
+    "V5": 1
+   },
+   "examples": [
+    "DSC_0184.MOV"
+   ]
+  },
+  {
+   "scene": 116,
+   "n": 1,
+   "phases": {
+    "V5": 1
+   },
+   "examples": [
+    "DSC_0186.MOV"
+   ]
+  },
+  {
+   "scene": 117,
+   "n": 1,
+   "phases": {
+    "crops224": 1
+   },
+   "examples": [
+    "c1.mp4"
+   ]
+  },
+  {
+   "scene": 118,
+   "n": 1,
+   "phases": {
+    "crops224": 1
+   },
+   "examples": [
+    "c10.mp4"
+   ]
+  },
+  {
+   "scene": 119,
+   "n": 1,
+   "phases": {
+    "crops224": 1
+   },
+   "examples": [
+    "c12.mp4"
+   ]
+  },
+  {
+   "scene": 120,
+   "n": 1,
+   "phases": {
+    "crops224": 1
+   },
+   "examples": [
+    "c14.mp4"
+   ]
+  },
+  {
+   "scene": 121,
+   "n": 1,
+   "phases": {
+    "crops224": 1
+   },
+   "examples": [
+    "c15.mp4"
+   ]
+  },
+  {
+   "scene": 122,
+   "n": 1,
+   "phases": {
+    "crops224": 1
+   },
+   "examples": [
+    "c16.mp4"
+   ]
+  },
+  {
+   "scene": 123,
+   "n": 1,
+   "phases": {
+    "crops224": 1
+   },
+   "examples": [
+    "c17.mp4"
+   ]
+  },
+  {
+   "scene": 124,
+   "n": 1,
+   "phases": {
+    "crops224": 1
+   },
+   "examples": [
+    "c18.mp4"
+   ]
+  },
+  {
+   "scene": 125,
+   "n": 1,
+   "phases": {
+    "crops224": 1
+   },
+   "examples": [
+    "c19.mp4"
+   ]
+  },
+  {
+   "scene": 126,
+   "n": 1,
+   "phases": {
+    "crops224": 1
+   },
+   "examples": [
+    "c2.mp4"
+   ]
+  },
+  {
+   "scene": 127,
+   "n": 1,
+   "phases": {
+    "crops224": 1
+   },
+   "examples": [
+    "c20.mp4"
+   ]
+  },
+  {
+   "scene": 128,
+   "n": 1,
+   "phases": {
+    "crops224": 1
+   },
+   "examples": [
+    "c21.mp4"
+   ]
+  },
+  {
+   "scene": 129,
+   "n": 1,
+   "phases": {
+    "crops224": 1
+   },
+   "examples": [
+    "c22.mp4"
+   ]
+  },
+  {
+   "scene": 130,
+   "n": 1,
+   "phases": {
+    "crops224": 1
+   },
+   "examples": [
+    "c23.mp4"
+   ]
+  },
+  {
+   "scene": 131,
+   "n": 1,
+   "phases": {
+    "crops224": 1
+   },
+   "examples": [
+    "c24.mp4"
+   ]
+  },
+  {
+   "scene": 132,
+   "n": 1,
+   "phases": {
+    "crops224": 1
+   },
+   "examples": [
+    "c26.mp4"
+   ]
+  },
+  {
+   "scene": 133,
+   "n": 1,
+   "phases": {
+    "crops224": 1
+   },
+   "examples": [
+    "c27.mp4"
+   ]
+  },
+  {
+   "scene": 134,
+   "n": 1,
+   "phases": {
+    "crops224": 1
+   },
+   "examples": [
+    "c28.mp4"
+   ]
+  },
+  {
+   "scene": 135,
+   "n": 1,
+   "phases": {
+    "crops224": 1
+   },
+   "examples": [
+    "c4.mp4"
+   ]
+  },
+  {
+   "scene": 136,
+   "n": 1,
+   "phases": {
+    "crops224": 1
+   },
+   "examples": [
+    "c6.mp4"
+   ]
+  },
+  {
+   "scene": 137,
+   "n": 1,
+   "phases": {
+    "crops224": 1
+   },
+   "examples": [
+    "c7.mp4"
+   ]
+  },
+  {
+   "scene": 138,
+   "n": 1,
+   "phases": {
+    "crops224": 1
+   },
+   "examples": [
+    "c8.mp4"
+   ]
+  },
+  {
+   "scene": 139,
+   "n": 1,
+   "phases": {
+    "crops224": 1
+   },
+   "examples": [
+    "c9.mp4"
+   ]
+  },
+  {
+   "scene": 140,
+   "n": 1,
+   "phases": {
+    "crops224": 1
+   },
+   "examples": [
+    "g14.mp4"
+   ]
+  },
+  {
+   "scene": 141,
+   "n": 1,
+   "phases": {
+    "crops224": 1
+   },
+   "examples": [
+    "g15.mp4"
+   ]
+  },
+  {
+   "scene": 142,
+   "n": 1,
+   "phases": {
+    "crops224": 1
+   },
+   "examples": [
+    "g17.mp4"
+   ]
+  },
+  {
+   "scene": 143,
+   "n": 1,
+   "phases": {
+    "crops224": 1
+   },
+   "examples": [
+    "g25.mp4"
+   ]
+  },
+  {
+   "scene": 144,
+   "n": 1,
+   "phases": {
+    "crops224": 1
+   },
+   "examples": [
+    "g26.mp4"
+   ]
+  },
+  {
+   "scene": 145,
+   "n": 1,
+   "phases": {
+    "crops224": 1
+   },
+   "examples": [
+    "g27.mp4"
+   ]
+  },
+  {
+   "scene": 146,
+   "n": 1,
+   "phases": {
+    "crops224": 1
+   },
+   "examples": [
+    "g28.mp4"
+   ]
+  },
+  {
+   "scene": 147,
+   "n": 1,
+   "phases": {
+    "crops224": 1
+   },
+   "examples": [
+    "g29.mp4"
+   ]
+  },
+  {
+   "scene": 148,
+   "n": 1,
+   "phases": {
+    "crops224": 1
+   },
+   "examples": [
+    "g33.mp4"
+   ]
+  },
+  {
+   "scene": 149,
+   "n": 1,
+   "phases": {
+    "crops224": 1
+   },
+   "examples": [
+    "g34.mp4"
+   ]
+  },
+  {
+   "scene": 150,
+   "n": 1,
+   "phases": {
+    "crops224": 1
+   },
+   "examples": [
+    "g35.mp4"
+   ]
+  },
+  {
+   "scene": 151,
+   "n": 1,
+   "phases": {
+    "crops224": 1
+   },
+   "examples": [
+    "g36.mp4"
+   ]
+  },
+  {
+   "scene": 152,
+   "n": 1,
+   "phases": {
+    "crops224": 1
+   },
+   "examples": [
+    "g37.mp4"
+   ]
+  },
+  {
+   "scene": 153,
+   "n": 1,
+   "phases": {
+    "crops224": 1
+   },
+   "examples": [
+    "g38.mp4"
+   ]
+  },
+  {
+   "scene": 154,
+   "n": 1,
+   "phases": {
+    "crops224": 1
+   },
+   "examples": [
+    "g39.mp4"
+   ]
+  },
+  {
+   "scene": 155,
+   "n": 1,
+   "phases": {
+    "crops224": 1
+   },
+   "examples": [
+    "g40.mp4"
+   ]
+  },
+  {
+   "scene": 156,
+   "n": 1,
+   "phases": {
+    "crops224": 1
+   },
+   "examples": [
+    "g41.mp4"
+   ]
+  },
+  {
+   "scene": 157,
+   "n": 1,
+   "phases": {
+    "crops224": 1
+   },
+   "examples": [
+    "m16.mp4"
+   ]
+  },
+  {
+   "scene": 158,
+   "n": 1,
+   "phases": {
+    "crops224": 1
+   },
+   "examples": [
+    "m17.mp4"
+   ]
+  },
+  {
+   "scene": 159,
+   "n": 1,
+   "phases": {
+    "crops224": 1
+   },
+   "examples": [
+    "m18.mp4"
+   ]
+  },
+  {
+   "scene": 160,
+   "n": 1,
+   "phases": {
+    "crops224": 1
+   },
+   "examples": [
+    "m19.mp4"
+   ]
+  },
+  {
+   "scene": 161,
+   "n": 1,
+   "phases": {
+    "crops224": 1
+   },
+   "examples": [
+    "m20.mp4"
+   ]
+  },
+  {
+   "scene": 162,
+   "n": 1,
+   "phases": {
+    "crops224": 1
+   },
+   "examples": [
+    "m21.mp4"
+   ]
+  },
+  {
+   "scene": 163,
+   "n": 1,
+   "phases": {
+    "crops224": 1
+   },
+   "examples": [
+    "m22.mp4"
+   ]
+  },
+  {
+   "scene": 164,
+   "n": 1,
+   "phases": {
+    "crops224": 1
+   },
+   "examples": [
+    "m23.mp4"
+   ]
+  },
+  {
+   "scene": 165,
+   "n": 1,
+   "phases": {
+    "crops224": 1
+   },
+   "examples": [
+    "m24.mp4"
+   ]
+  },
+  {
+   "scene": 166,
+   "n": 1,
+   "phases": {
+    "crops224": 1
+   },
+   "examples": [
+    "m25.mp4"
+   ]
+  },
+  {
+   "scene": 167,
+   "n": 1,
+   "phases": {
+    "crops224": 1
+   },
+   "examples": [
+    "m26.mp4"
+   ]
+  },
+  {
+   "scene": 168,
+   "n": 1,
+   "phases": {
+    "crops224": 1
+   },
+   "examples": [
+    "m27.mp4"
+   ]
+  },
+  {
+   "scene": 169,
+   "n": 1,
+   "phases": {
+    "crops224": 1
+   },
+   "examples": [
+    "m28.mp4"
+   ]
+  },
+  {
+   "scene": 170,
+   "n": 1,
+   "phases": {
+    "crops224": 1
+   },
+   "examples": [
+    "m31.mp4"
+   ]
+  },
+  {
+   "scene": 171,
+   "n": 1,
+   "phases": {
+    "crops224": 1
+   },
+   "examples": [
+    "m32.mp4"
+   ]
+  },
+  {
+   "scene": 172,
+   "n": 1,
+   "phases": {
+    "crops224": 1
+   },
+   "examples": [
+    "m33.mp4"
+   ]
+  },
+  {
+   "scene": 173,
+   "n": 1,
+   "phases": {
+    "crops224": 1
+   },
+   "examples": [
+    "m34.mp4"
+   ]
+  },
+  {
+   "scene": 174,
+   "n": 1,
+   "phases": {
+    "crops224": 1
+   },
+   "examples": [
+    "m35.mp4"
+   ]
+  },
+  {
+   "scene": 175,
+   "n": 1,
+   "phases": {
+    "crops224": 1
+   },
+   "examples": [
+    "m36.mp4"
+   ]
+  },
+  {
+   "scene": 176,
+   "n": 1,
+   "phases": {
+    "crops224": 1
+   },
+   "examples": [
+    "m39.mp4"
+   ]
+  },
+  {
+   "scene": 177,
+   "n": 1,
+   "phases": {
+    "crops224": 1
+   },
+   "examples": [
+    "m41.mp4"
+   ]
+  },
+  {
+   "scene": 178,
+   "n": 1,
+   "phases": {
+    "crops224": 1
+   },
+   "examples": [
+    "m42.mp4"
+   ]
+  },
+  {
+   "scene": 179,
+   "n": 1,
+   "phases": {
+    "crops224": 1
+   },
+   "examples": [
+    "m44.mp4"
+   ]
+  },
+  {
+   "scene": 180,
+   "n": 1,
+   "phases": {
+    "crops224": 1
+   },
+   "examples": [
+    "m45.mp4"
+   ]
+  },
+  {
+   "scene": 181,
+   "n": 1,
+   "phases": {
+    "crops224": 1
+   },
+   "examples": [
+    "n32.mp4"
+   ]
+  },
+  {
+   "scene": 182,
+   "n": 1,
+   "phases": {
+    "crops224": 1
+   },
+   "examples": [
+    "n34.mp4"
+   ]
+  },
+  {
+   "scene": 183,
+   "n": 1,
+   "phases": {
+    "crops224": 1
+   },
+   "examples": [
+    "n35.mp4"
+   ]
+  },
+  {
+   "scene": 184,
+   "n": 1,
+   "phases": {
+    "crops224": 1
+   },
+   "examples": [
+    "n40.mp4"
+   ]
+  },
+  {
+   "scene": 185,
+   "n": 1,
+   "phases": {
+    "crops224": 1
+   },
+   "examples": [
+    "n41.mp4"
+   ]
+  },
+  {
+   "scene": 186,
+   "n": 1,
+   "phases": {
+    "crops224": 1
+   },
+   "examples": [
+    "n43.mp4"
+   ]
+  },
+  {
+   "scene": 187,
+   "n": 1,
+   "phases": {
+    "crops224": 1
+   },
+   "examples": [
+    "n44.mp4"
+   ]
+  },
+  {
+   "scene": 188,
+   "n": 1,
+   "phases": {
+    "crops224": 1
+   },
+   "examples": [
+    "n45.mp4"
+   ]
+  },
+  {
+   "scene": 189,
+   "n": 1,
+   "phases": {
+    "crops224": 1
+   },
+   "examples": [
+    "n46.mp4"
+   ]
+  },
+  {
+   "scene": 190,
+   "n": 1,
+   "phases": {
+    "crops224": 1
+   },
+   "examples": [
+    "n47.mp4"
+   ]
+  },
+  {
+   "scene": 191,
+   "n": 1,
+   "phases": {
+    "crops224": 1
+   },
+   "examples": [
+    "n48.mp4"
+   ]
+  },
+  {
+   "scene": 192,
+   "n": 1,
+   "phases": {
+    "crops224": 1
+   },
+   "examples": [
+    "n50.mp4"
+   ]
+  },
+  {
+   "scene": 193,
+   "n": 1,
+   "phases": {
+    "crops224": 1
+   },
+   "examples": [
+    "n52.mp4"
+   ]
+  },
+  {
+   "scene": 194,
+   "n": 1,
+   "phases": {
+    "crops224": 1
+   },
+   "examples": [
+    "n53.mp4"
+   ]
+  },
+  {
+   "scene": 195,
+   "n": 1,
+   "phases": {
+    "crops224": 1
+   },
+   "examples": [
+    "n54.mp4"
+   ]
+  },
+  {
+   "scene": 196,
+   "n": 1,
+   "phases": {
+    "crops224": 1
+   },
+   "examples": [
+    "n56.mp4"
+   ]
+  },
+  {
+   "scene": 197,
+   "n": 1,
+   "phases": {
+    "crops224": 1
+   },
+   "examples": [
+    "n57.mp4"
+   ]
+  },
+  {
+   "scene": 198,
+   "n": 1,
+   "phases": {
+    "crops224": 1
+   },
+   "examples": [
+    "n58.mp4"
+   ]
+  },
+  {
+   "scene": 199,
+   "n": 1,
+   "phases": {
+    "crops224": 1
+   },
+   "examples": [
+    "n59.mp4"
+   ]
+  },
+  {
+   "scene": 200,
+   "n": 1,
+   "phases": {
+    "crops224": 1
+   },
+   "examples": [
+    "n60.mp4"
+   ]
+  },
+  {
+   "scene": 201,
+   "n": 1,
+   "phases": {
+    "crops224": 1
+   },
+   "examples": [
+    "n61.mp4"
+   ]
+  },
+  {
+   "scene": 202,
+   "n": 1,
+   "phases": {
+    "crops224": 1
+   },
+   "examples": [
+    "n63.mp4"
+   ]
+  },
+  {
+   "scene": 203,
+   "n": 1,
+   "phases": {
+    "crops224": 1
+   },
+   "examples": [
+    "nor17.mp4"
+   ]
+  },
+  {
+   "scene": 204,
+   "n": 1,
+   "phases": {
+    "crops224": 1
+   },
+   "examples": [
+    "nor18.mp4"
+   ]
+  },
+  {
+   "scene": 205,
+   "n": 1,
+   "phases": {
+    "crops224": 1
+   },
+   "examples": [
+    "nor20.mp4"
+   ]
+  },
+  {
+   "scene": 206,
+   "n": 1,
+   "phases": {
+    "crops224": 1
+   },
+   "examples": [
+    "nor21.mp4"
+   ]
+  },
+  {
+   "scene": 207,
+   "n": 1,
+   "phases": {
+    "crops224": 1
+   },
+   "examples": [
+    "nor23.mp4"
+   ]
+  },
+  {
+   "scene": 208,
+   "n": 1,
+   "phases": {
+    "crops224": 1
+   },
+   "examples": [
+    "nor24.mp4"
+   ]
+  },
+  {
+   "scene": 209,
+   "n": 1,
+   "phases": {
+    "crops224": 1
+   },
+   "examples": [
+    "nor26.mp4"
+   ]
+  },
+  {
+   "scene": 210,
+   "n": 1,
+   "phases": {
+    "crops224": 1
+   },
+   "examples": [
+    "nor27.mp4"
+   ]
+  },
+  {
+   "scene": 211,
+   "n": 1,
+   "phases": {
+    "crops224": 1
+   },
+   "examples": [
+    "nor28.mp4"
+   ]
+  },
+  {
+   "scene": 212,
+   "n": 1,
+   "phases": {
+    "crops224": 1
+   },
+   "examples": [
+    "nor31.mp4"
+   ]
+  },
+  {
+   "scene": 213,
+   "n": 1,
+   "phases": {
+    "crops224": 1
+   },
+   "examples": [
+    "nor32.mp4"
+   ]
+  },
+  {
+   "scene": 214,
+   "n": 1,
+   "phases": {
+    "crops224": 1
+   },
+   "examples": [
+    "nor34.mp4"
+   ]
+  },
+  {
+   "scene": 215,
+   "n": 1,
+   "phases": {
+    "crops224": 1
+   },
+   "examples": [
+    "nor35.mp4"
+   ]
+  },
+  {
+   "scene": 216,
+   "n": 1,
+   "phases": {
+    "crops224": 1
+   },
+   "examples": [
+    "nor36.mp4"
+   ]
+  },
+  {
+   "scene": 217,
+   "n": 1,
+   "phases": {
+    "crops224": 1
+   },
+   "examples": [
+    "nor41.mp4"
+   ]
+  },
+  {
+   "scene": 218,
+   "n": 1,
+   "phases": {
+    "crops224": 1
+   },
+   "examples": [
+    "nor43.mp4"
+   ]
+  },
+  {
+   "scene": 219,
+   "n": 1,
+   "phases": {
+    "crops224": 1
+   },
+   "examples": [
+    "s1.mp4"
+   ]
+  },
+  {
+   "scene": 220,
+   "n": 1,
+   "phases": {
+    "crops224": 1
+   },
+   "examples": [
+    "s10.mp4"
+   ]
+  },
+  {
+   "scene": 221,
+   "n": 1,
+   "phases": {
+    "crops224": 1
+   },
+   "examples": [
+    "s11.mp4"
+   ]
+  },
+  {
+   "scene": 222,
+   "n": 1,
+   "phases": {
+    "crops224": 1
+   },
+   "examples": [
+    "s12.mp4"
+   ]
+  },
+  {
+   "scene": 223,
+   "n": 1,
+   "phases": {
+    "crops224": 1
+   },
+   "examples": [
+    "s2.mp4"
+   ]
+  },
+  {
+   "scene": 224,
+   "n": 1,
+   "phases": {
+    "crops224": 1
+   },
+   "examples": [
+    "s3.mp4"
+   ]
+  },
+  {
+   "scene": 225,
+   "n": 1,
+   "phases": {
+    "crops224": 1
+   },
+   "examples": [
+    "s4.mp4"
+   ]
+  },
+  {
+   "scene": 226,
+   "n": 1,
+   "phases": {
+    "crops224": 1
+   },
+   "examples": [
+    "s5.mp4"
+   ]
+  },
+  {
+   "scene": 227,
+   "n": 1,
+   "phases": {
+    "crops224": 1
+   },
+   "examples": [
+    "s6.mp4"
+   ]
+  },
+  {
+   "scene": 228,
+   "n": 1,
+   "phases": {
+    "crops224": 1
+   },
+   "examples": [
+    "s7.mp4"
+   ]
+  },
+  {
+   "scene": 229,
+   "n": 1,
+   "phases": {
+    "crops224": 1
+   },
+   "examples": [
+    "s8.mp4"
+   ]
+  },
+  {
+   "scene": 230,
+   "n": 1,
+   "phases": {
+    "crops224": 1
+   },
+   "examples": [
+    "s9.mp4"
+   ]
+  }
+ ],
+ "scenes_per_phase": {
+  "V1": {
+   "n_scenes": 46,
+   "sizes": [
+    13,
+    10,
+    9,
+    4,
+    3,
+    2,
+    2,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  "V2": {
+   "n_scenes": 25,
+   "sizes": [
+    3,
+    3,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  "V3": {
+   "n_scenes": 17,
+   "sizes": [
+    130,
+    83,
+    7,
+    3,
+    3,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  "V4": {
+   "n_scenes": 5,
+   "sizes": [
+    103,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  "V5": {
+   "n_scenes": 9,
+   "sizes": [
+    109,
+    36,
+    21,
+    4,
+    2,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  "crops224": {
+   "n_scenes": 129,
+   "sizes": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  }
+ },
+ "mixed_phase_scenes": [],
+ "labelled_clip_sources": [
+  {
+   "clip": "V2/DSC_0205.MOV",
+   "dur": 27.3,
+   "source": [
+    "V3/DSC_0205.MOV",
+    "V5/DSC_0205.MOV"
+   ]
+  },
+  {
+   "clip": "V2/DSC_0206.MOV",
+   "dur": 172.02,
+   "source": [
+    "V3/DSC_0206.MOV",
+    "V5/DSC_0206.MOV"
+   ]
+  },
+  {
+   "clip": "V2/DSC_0207.MOV",
+   "dur": 128.04,
+   "source": [
+    "V3/DSC_0207.MOV"
+   ]
+  },
+  {
+   "clip": "V2/DSC_0208.MOV",
+   "dur": 123.24,
+   "source": [
+    "V3/DSC_0208.MOV"
+   ]
+  },
+  {
+   "clip": "V2/all_DSC_0037.MOV",
+   "dur": 116.266,
+   "source": [
+    "V3/DSC_0037.MOV",
+    "V4/DSC_0037.MOV",
+    "V5/DSC_0037.MOV"
+   ]
+  },
+  {
+   "clip": "V2/gesture_DSC_0034.MOV",
+   "dur": 67.818,
+   "source": [
+    "V3/DSC_0034.MOV",
+    "V4/DSC_0034.MOV",
+    "V5/DSC_0034.MOV"
+   ]
+  },
+  {
+   "clip": "V2/mobile-2_DSC_0036.MOV",
+   "dur": 65.015,
+   "source": [
+    "V3/DSC_0036.MOV",
+    "V4/DSC_0036.MOV",
+    "V5/DSC_0036.MOV"
+   ]
+  },
+  {
+   "clip": "V2/mobile_DSC_0035.MOV",
+   "dur": 62.562,
+   "source": [
+    "V3/DSC_0035.MOV",
+    "V4/DSC_0035.MOV",
+    "V5/DSC_0035.MOV"
+   ]
+  },
+  {
+   "clip": "V2/notes_DSC_0033.MOV",
+   "dur": 75.425,
+   "source": [
+    "V3/DSC_0033.MOV",
+    "V4/DSC_0033.MOV",
+    "V5/DSC_0033.MOV"
+   ]
+  }
+ ]
+}

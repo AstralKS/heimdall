@@ -1,0 +1,12 @@
+# scene-disjoint fold B -- built by data/scene_split.py
+# test = the OTHER SCENE entirely: the only honest metric here.
+# val  = LEAKED same-scene block (a duplicate-free same-scene val does not exist
+#        in this data -- median frame has 444/527 twins at cos>=0.95). Use it to
+#        watch curves ONLY. Do NOT report it. Do NOT early-stop or select
+#        checkpoints on it -- that picks the most memorised weights. Fixed epochs.
+path: D:/Signal2
+train: splits/foldB/train.txt
+val: splits/foldB/val_leaked_monitor.txt
+test: splits/foldB/test_scene_disjoint.txt
+nc: 6
+names: ['BackwardMove', 'ForwardMove', 'LeftSideMove', 'RightSideMove', 'Stand', 'correct posture']

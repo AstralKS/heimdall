@@ -1,0 +1,46 @@
+[{"stream_name":"stdout","time":1.042198936,"data":"installing ultralytics ...\n"}
+,{"stream_name":"stdout","time":5.064281003,"data":"     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 45.7/45.7 kB 1.7 MB/s eta 0:00:00\n"}
+,{"stream_name":"stdout","time":5.596376934,"data":"   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.4/1.4 MB 24.0 MB/s eta 0:00:00\n"}
+,{"stream_name":"stdout","time":5.625981072,"data":"   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 64.2/64.2 kB 4.6 MB/s eta 0:00:00\n"}
+,{"stream_name":"stdout","time":9.610080736,"data":"nvidia-smi: Tesla P100-PCIE-16GB, 6.0, 16384 MiB, 580.159.04\n"}
+,{"stream_name":"stderr","time":15.019443899,"data":"/usr/local/lib/python3.12/dist-packages/torch/cuda/__init__.py:435: UserWarning: \n"}
+,{"stream_name":"stderr","time":15.019523968,"data":"    Found GPU0 Tesla P100-PCIE-16GB which is of cuda capability 6.0.\n"}
+,{"stream_name":"stderr","time":15.01953446,"data":"    Minimum and Maximum cuda capability supported by this version of PyTorch is\n"}
+,{"stream_name":"stderr","time":15.019539701,"data":"    (7.0) - (12.0)\n"}
+,{"stream_name":"stderr","time":15.019544322,"data":"    \n"}
+,{"stream_name":"stderr","time":15.019548871,"data":"  queued_call()\n"}
+,{"stream_name":"stderr","time":15.019553409,"data":"/usr/local/lib/python3.12/dist-packages/torch/cuda/__init__.py:435: UserWarning: \n"}
+,{"stream_name":"stderr","time":15.019558473,"data":"    Please install PyTorch with a following CUDA\n"}
+,{"stream_name":"stderr","time":15.019562615,"data":"    configurations:  12.6 following instructions at\n"}
+,{"stream_name":"stderr","time":15.019566643,"data":"    https://pytorch.org/get-started/locally/\n"}
+,{"stream_name":"stderr","time":15.019570456,"data":"    \n"}
+,{"stream_name":"stderr","time":15.019574614,"data":"  queued_call()\n"}
+,{"stream_name":"stderr","time":15.01958251,"data":"/usr/local/lib/python3.12/dist-packages/torch/cuda/__init__.py:435: UserWarning: \n"}
+,{"stream_name":"stderr","time":15.019587859,"data":"Tesla P100-PCIE-16GB with CUDA capability sm_60 is not compatible with the current PyTorch installation.\n"}
+,{"stream_name":"stderr","time":15.019592251,"data":"The current PyTorch install supports CUDA capabilities sm_70 sm_75 sm_80 sm_86 sm_90 sm_100 sm_120.\n"}
+,{"stream_name":"stderr","time":15.019597039,"data":"If you want to use the Tesla P100-PCIE-16GB GPU with PyTorch, please check the instructions at https://pytorch.org/get-started/locally/\n"}
+,{"stream_name":"stderr","time":15.019602026,"data":"\n"}
+,{"stream_name":"stderr","time":15.019606405,"data":"  queued_call()\n"}
+,{"stream_name":"stdout","time":15.021180779,"data":"torch 2.10.0+cu128 cuda_build=12.8 available=True name=Tesla P100-PCIE-16GB cap=[6, 0]\n"}
+,{"stream_name":"stdout","time":15.021201273,"data":"  arch_list=['sm_70', 'sm_75', 'sm_80', 'sm_86', 'sm_90', 'sm_100', 'sm_120']\n"}
+,{"stream_name":"stdout","time":15.282585956,"data":"bare matmul: {'launched': None, 'synced': False, 'exception': \"AcceleratorError: CUDA error: no kernel image is available for execution on the device\\nSearch for `cudaErrorNoKernelImageForDevice' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.\\nCUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.\\nFor debugging consider passing CUDA_LAUNCH_BLOCKING=1\\nCompile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.\\n\", 'value': None}\n"}
+,{"stream_name":"stdout","time":15.282647082,"data":"pick_device() -\u003e cpu [capability_too_low] sm_60 \u003c sm_70\n"}
+,{"stream_name":"stdout","time":16.83192558,"data":"video DSC_0032.MOV [1080, 1920, 3] n=12\n"}
+,{"stream_name":"stdout","time":16.973590232,"data":"Creating new Ultralytics Settings v0.0.7 file ✅ \n"}
+,{"stream_name":"stdout","time":16.973617766,"data":"View Ultralytics Settings with 'yolo settings' or at '/root/.config/Ultralytics/settings.json'\n"}
+,{"stream_name":"stdout","time":16.973623924,"data":"Update Settings with 'yolo settings key=value', i.e. 'yolo settings runs_dir=path/to/dir'. For help see https://docs.ultralytics.com/quickstart#ultralytics-settings.\n"}
+,{"stream_name":"stdout","time":17.829563316,"data":"\r\u001b[KDownloading https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo11n.pt to 'yolo11n.pt': 100% ━━━━━━━━━━━━ 5.4MB 63.5MB/s 0.1s\n"}
+,{"stream_name":"stdout","time":28.857557745,"data":"  gpu: {'skipped': True, 'why': 'capability_too_low'}\n"}
+,{"stream_name":"stdout","time":28.857633932,"data":"  gpu_forced_anyway: {'device': 'cuda:0', 'per_frame_s': [], 'n_boxes': [], 'error': \"AcceleratorError: CUDA error: no kernel image is available for execution on the device\\nSearch for `cudaErrorNoKernelImageForDevice' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.\\nCUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.\\nFor debugging consider passing CUDA_LAUNCH_BLOCKING=1\\nCompile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.\\n\"}\n"}
+,{"stream_name":"stdout","time":28.857641406,"data":"  cpu: median 0.2999s/frame  mean 0.3112  warmup 7.2766s  n=11  boxes=[7, 8, 7, 7, 8, 7, 8, 9, 9, 9, 9, 8]\n"}
+,{"stream_name":"stdout","time":28.857645785,"data":"SPEEDUP: {'measured': False, 'why': 'capability_too_low'}\n"}
+,{"stream_name":"stdout","time":28.857649515,"data":"gate_check: {'expected_from_independent_facts': 'cpu', 'device_py_returned': 'cpu', 'agrees': True, 'yolo_gpu_worked': False, 'gate_was_right_end_to_end': True}\n"}
+,{"stream_name":"stdout","time":28.858030478,"data":"\n"}
+,{"stream_name":"stdout","time":28.858077283,"data":"wrote /kaggle/working/gpu_probe.json -- done in 27.8s\n"}
+,{"stream_name":"stderr","time":33.778560539,"data":"/usr/local/lib/python3.12/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":33.778598409,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":34.078811035,"data":"/usr/local/lib/python3.12/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":34.07884636,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":34.816296441,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":36.308827713,"data":"[NbConvertApp] Writing 342625 bytes to __results__.html\n"}
+]

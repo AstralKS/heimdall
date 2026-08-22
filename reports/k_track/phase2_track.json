@@ -1,0 +1,1537 @@
+{
+ "config": {
+  "max_frames": 600,
+  "stride": 2,
+  "merge_fracs": [
+   0.4,
+   0.5,
+   0.6,
+   0.75,
+   0.9
+  ],
+  "merge_frac_rule": "largest merge_frac with sid_collisions == 0",
+  "drift_case": "DSC_0030.MOV",
+  "root": "/kaggle/input/datasets/rimmajeed/examcheating-multiv-video-based-dataset"
+ },
+ "videos": [
+  {
+   "phase": "V3",
+   "file": "DSC_0071.MOV",
+   "is_drift_case": false,
+   "stab": {
+    "n_frames_read": 302,
+    "fps": 59.94005994005994,
+    "size": [
+     1920,
+     1080
+    ],
+    "n_dets": 2427,
+    "n_track_ids": 9,
+    "n_seats": 8,
+    "seat_pitch_px": 263.3473978638129,
+    "latency_s": {
+     "median": 0.32553820149985313,
+     "p95": 0.34534606490014996
+    },
+    "metrics": {
+     "n_seats": 8,
+     "n_tracks": 9,
+     "track_id_breaks": 1,
+     "student_id_switches": 0,
+     "switch_rate": 0.0,
+     "sid_collisions": 11,
+     "collision_frame_frac": 0.03642384105960265,
+     "occupancy_frac_median": 1.0,
+     "occupancy_frac_min": 1.0,
+     "max_gap_frames": 0,
+     "n_frames_with_dets": 302,
+     "n_frames": 302
+    },
+    "merge_sweep": [
+     {
+      "merge_frac": 0.4,
+      "n_seats": 8,
+      "sid_collisions": 11,
+      "student_id_switches": 0,
+      "switch_rate": 0.0
+     },
+     {
+      "merge_frac": 0.5,
+      "n_seats": 8,
+      "sid_collisions": 11,
+      "student_id_switches": 0,
+      "switch_rate": 0.0
+     },
+     {
+      "merge_frac": 0.6,
+      "n_seats": 7,
+      "sid_collisions": 302,
+      "student_id_switches": 0,
+      "switch_rate": 0.0
+     },
+     {
+      "merge_frac": 0.75,
+      "n_seats": 7,
+      "sid_collisions": 302,
+      "student_id_switches": 0,
+      "switch_rate": 0.0
+     },
+     {
+      "merge_frac": 0.9,
+      "n_seats": 7,
+      "sid_collisions": 302,
+      "student_id_switches": 0,
+      "switch_rate": 0.0
+     }
+    ],
+    "merge_frac_selected": null
+   },
+   "nostab": {
+    "n_frames_read": 302,
+    "fps": 59.94005994005994,
+    "size": [
+     1920,
+     1080
+    ],
+    "n_dets": 2427,
+    "n_track_ids": 9,
+    "n_seats": 8,
+    "seat_pitch_px": 264.45524503506977,
+    "latency_s": {
+     "median": 0.31184348649992444,
+     "p95": 0.33166850714995916
+    },
+    "metrics": {
+     "n_seats": 8,
+     "n_tracks": 9,
+     "track_id_breaks": 1,
+     "student_id_switches": 0,
+     "switch_rate": 0.0,
+     "sid_collisions": 11,
+     "collision_frame_frac": 0.03642384105960265,
+     "occupancy_frac_median": 1.0,
+     "occupancy_frac_min": 1.0,
+     "max_gap_frames": 0,
+     "n_frames_with_dets": 302,
+     "n_frames": 302
+    },
+    "merge_sweep": [
+     {
+      "merge_frac": 0.4,
+      "n_seats": 8,
+      "sid_collisions": 11,
+      "student_id_switches": 0,
+      "switch_rate": 0.0
+     },
+     {
+      "merge_frac": 0.5,
+      "n_seats": 8,
+      "sid_collisions": 11,
+      "student_id_switches": 0,
+      "switch_rate": 0.0
+     },
+     {
+      "merge_frac": 0.6,
+      "n_seats": 7,
+      "sid_collisions": 302,
+      "student_id_switches": 0,
+      "switch_rate": 0.0
+     },
+     {
+      "merge_frac": 0.75,
+      "n_seats": 7,
+      "sid_collisions": 302,
+      "student_id_switches": 0,
+      "switch_rate": 0.0
+     },
+     {
+      "merge_frac": 0.9,
+      "n_seats": 7,
+      "sid_collisions": 302,
+      "student_id_switches": 0,
+      "switch_rate": 0.0
+     }
+    ],
+    "merge_frac_selected": null
+   },
+   "merge_frac_selected": null
+  },
+  {
+   "phase": "V3",
+   "file": "DSC_0151.MOV",
+   "is_drift_case": false,
+   "stab": {
+    "n_frames_read": 30,
+    "fps": 59.94005994005994,
+    "size": [
+     1920,
+     1080
+    ],
+    "n_dets": 258,
+    "n_track_ids": 9,
+    "n_seats": 9,
+    "seat_pitch_px": 292.3453561000997,
+    "latency_s": {
+     "median": 0.3094593435000661,
+     "p95": 0.33454156324991113
+    },
+    "metrics": {
+     "n_seats": 9,
+     "n_tracks": 9,
+     "track_id_breaks": 0,
+     "student_id_switches": 0,
+     "switch_rate": 0.0,
+     "sid_collisions": 0,
+     "collision_frame_frac": 0.0,
+     "occupancy_frac_median": 1.0,
+     "occupancy_frac_min": 0.6,
+     "max_gap_frames": 4,
+     "n_frames_with_dets": 30,
+     "n_frames": 30
+    },
+    "merge_sweep": [
+     {
+      "merge_frac": 0.4,
+      "n_seats": 9,
+      "sid_collisions": 0,
+      "student_id_switches": 0,
+      "switch_rate": 0.0
+     },
+     {
+      "merge_frac": 0.5,
+      "n_seats": 9,
+      "sid_collisions": 0,
+      "student_id_switches": 0,
+      "switch_rate": 0.0
+     },
+     {
+      "merge_frac": 0.6,
+      "n_seats": 9,
+      "sid_collisions": 0,
+      "student_id_switches": 0,
+      "switch_rate": 0.0
+     },
+     {
+      "merge_frac": 0.75,
+      "n_seats": 8,
+      "sid_collisions": 30,
+      "student_id_switches": 0,
+      "switch_rate": 0.0
+     },
+     {
+      "merge_frac": 0.9,
+      "n_seats": 8,
+      "sid_collisions": 30,
+      "student_id_switches": 0,
+      "switch_rate": 0.0
+     }
+    ],
+    "merge_frac_selected": 0.6
+   },
+   "nostab": {
+    "n_frames_read": 30,
+    "fps": 59.94005994005994,
+    "size": [
+     1920,
+     1080
+    ],
+    "n_dets": 258,
+    "n_track_ids": 9,
+    "n_seats": 9,
+    "seat_pitch_px": 292.7568433853317,
+    "latency_s": {
+     "median": 0.31173835800007055,
+     "p95": 0.3275574080500519
+    },
+    "metrics": {
+     "n_seats": 9,
+     "n_tracks": 9,
+     "track_id_breaks": 0,
+     "student_id_switches": 0,
+     "switch_rate": 0.0,
+     "sid_collisions": 0,
+     "collision_frame_frac": 0.0,
+     "occupancy_frac_median": 1.0,
+     "occupancy_frac_min": 0.6,
+     "max_gap_frames": 4,
+     "n_frames_with_dets": 30,
+     "n_frames": 30
+    },
+    "merge_sweep": [
+     {
+      "merge_frac": 0.4,
+      "n_seats": 9,
+      "sid_collisions": 0,
+      "student_id_switches": 0,
+      "switch_rate": 0.0
+     },
+     {
+      "merge_frac": 0.5,
+      "n_seats": 9,
+      "sid_collisions": 0,
+      "student_id_switches": 0,
+      "switch_rate": 0.0
+     },
+     {
+      "merge_frac": 0.6,
+      "n_seats": 9,
+      "sid_collisions": 0,
+      "student_id_switches": 0,
+      "switch_rate": 0.0
+     },
+     {
+      "merge_frac": 0.75,
+      "n_seats": 8,
+      "sid_collisions": 30,
+      "student_id_switches": 0,
+      "switch_rate": 0.0
+     },
+     {
+      "merge_frac": 0.9,
+      "n_seats": 8,
+      "sid_collisions": 30,
+      "student_id_switches": 0,
+      "switch_rate": 0.0
+     }
+    ],
+    "merge_frac_selected": 0.6
+   },
+   "merge_frac_selected": 0.6
+  },
+  {
+   "phase": "V3",
+   "file": "DSC_0231.MOV",
+   "is_drift_case": false,
+   "stab": {
+    "n_frames_read": 252,
+    "fps": 59.94005994005994,
+    "size": [
+     1920,
+     1080
+    ],
+    "n_dets": 2230,
+    "n_track_ids": 10,
+    "n_seats": 9,
+    "seat_pitch_px": 232.97025262504047,
+    "latency_s": {
+     "median": 0.2986928315001478,
+     "p95": 0.32274175075000355
+    },
+    "metrics": {
+     "n_seats": 9,
+     "n_tracks": 10,
+     "track_id_breaks": 1,
+     "student_id_switches": 0,
+     "switch_rate": 0.0,
+     "sid_collisions": 58,
+     "collision_frame_frac": 0.23015873015873015,
+     "occupancy_frac_median": 1.0,
+     "occupancy_frac_min": 0.623015873015873,
+     "max_gap_frames": 14,
+     "n_frames_with_dets": 252,
+     "n_frames": 252
+    },
+    "merge_sweep": [
+     {
+      "merge_frac": 0.4,
+      "n_seats": 10,
+      "sid_collisions": 0,
+      "student_id_switches": 0,
+      "switch_rate": 0.0
+     },
+     {
+      "merge_frac": 0.5,
+      "n_seats": 9,
+      "sid_collisions": 58,
+      "student_id_switches": 0,
+      "switch_rate": 0.0
+     },
+     {
+      "merge_frac": 0.6,
+      "n_seats": 8,
+      "sid_collisions": 169,
+      "student_id_switches": 0,
+      "switch_rate": 0.0
+     },
+     {
+      "merge_frac": 0.75,
+      "n_seats": 8,
+      "sid_collisions": 169,
+      "student_id_switches": 0,
+      "switch_rate": 0.0
+     },
+     {
+      "merge_frac": 0.9,
+      "n_seats": 8,
+      "sid_collisions": 169,
+      "student_id_switches": 0,
+      "switch_rate": 0.0
+     }
+    ],
+    "merge_frac_selected": 0.4
+   },
+   "nostab": {
+    "n_frames_read": 252,
+    "fps": 59.94005994005994,
+    "size": [
+     1920,
+     1080
+    ],
+    "n_dets": 2230,
+    "n_track_ids": 10,
+    "n_seats": 9,
+    "seat_pitch_px": 232.86298446513595,
+    "latency_s": {
+     "median": 0.32534313500002554,
+     "p95": 0.34626427029999146
+    },
+    "metrics": {
+     "n_seats": 9,
+     "n_tracks": 10,
+     "track_id_breaks": 1,
+     "student_id_switches": 0,
+     "switch_rate": 0.0,
+     "sid_collisions": 58,
+     "collision_frame_frac": 0.23015873015873015,
+     "occupancy_frac_median": 1.0,
+     "occupancy_frac_min": 0.623015873015873,
+     "max_gap_frames": 14,
+     "n_frames_with_dets": 252,
+     "n_frames": 252
+    },
+    "merge_sweep": [
+     {
+      "merge_frac": 0.4,
+      "n_seats": 10,
+      "sid_collisions": 0,
+      "student_id_switches": 0,
+      "switch_rate": 0.0
+     },
+     {
+      "merge_frac": 0.5,
+      "n_seats": 9,
+      "sid_collisions": 58,
+      "student_id_switches": 0,
+      "switch_rate": 0.0
+     },
+     {
+      "merge_frac": 0.6,
+      "n_seats": 8,
+      "sid_collisions": 169,
+      "student_id_switches": 0,
+      "switch_rate": 0.0
+     },
+     {
+      "merge_frac": 0.75,
+      "n_seats": 8,
+      "sid_collisions": 169,
+      "student_id_switches": 0,
+      "switch_rate": 0.0
+     },
+     {
+      "merge_frac": 0.9,
+      "n_seats": 8,
+      "sid_collisions": 169,
+      "student_id_switches": 0,
+      "switch_rate": 0.0
+     }
+    ],
+    "merge_frac_selected": 0.4
+   },
+   "merge_frac_selected": 0.4
+  },
+  {
+   "phase": "V4",
+   "file": "DSC_0049.MOV",
+   "is_drift_case": false,
+   "stab": {
+    "n_frames_read": 377,
+    "fps": 59.94005994005994,
+    "size": [
+     1920,
+     1080
+    ],
+    "n_dets": 4332,
+    "n_track_ids": 14,
+    "n_seats": 12,
+    "seat_pitch_px": 105.81245764481187,
+    "latency_s": {
+     "median": 0.30420950400002766,
+     "p95": 0.3170720869999513
+    },
+    "metrics": {
+     "n_seats": 12,
+     "n_tracks": 14,
+     "track_id_breaks": 2,
+     "student_id_switches": 0,
+     "switch_rate": 0.0,
+     "sid_collisions": 77,
+     "collision_frame_frac": 0.20424403183023873,
+     "occupancy_frac_median": 1.0,
+     "occupancy_frac_min": 0.29708222811671087,
+     "max_gap_frames": 28,
+     "n_frames_with_dets": 377,
+     "n_frames": 377
+    },
+    "merge_sweep": [
+     {
+      "merge_frac": 0.4,
+      "n_seats": 12,
+      "sid_collisions": 77,
+      "student_id_switches": 0,
+      "switch_rate": 0.0
+     },
+     {
+      "merge_frac": 0.5,
+      "n_seats": 12,
+      "sid_collisions": 77,
+      "student_id_switches": 0,
+      "switch_rate": 0.0
+     },
+     {
+      "merge_frac": 0.6,
+      "n_seats": 11,
+      "sid_collisions": 377,
+      "student_id_switches": 0,
+      "switch_rate": 0.0
+     },
+     {
+      "merge_frac": 0.75,
+      "n_seats": 10,
+      "sid_collisions": 377,
+      "student_id_switches": 0,
+      "switch_rate": 0.0
+     },
+     {
+      "merge_frac": 0.9,
+      "n_seats": 10,
+      "sid_collisions": 377,
+      "student_id_switches": 0,
+      "switch_rate": 0.0
+     }
+    ],
+    "merge_frac_selected": null
+   },
+   "nostab": {
+    "n_frames_read": 377,
+    "fps": 59.94005994005994,
+    "size": [
+     1920,
+     1080
+    ],
+    "n_dets": 4332,
+    "n_track_ids": 14,
+    "n_seats": 12,
+    "seat_pitch_px": 105.70514657243336,
+    "latency_s": {
+     "median": 0.30870361400002366,
+     "p95": 0.32405095119997895
+    },
+    "metrics": {
+     "n_seats": 12,
+     "n_tracks": 14,
+     "track_id_breaks": 2,
+     "student_id_switches": 0,
+     "switch_rate": 0.0,
+     "sid_collisions": 77,
+     "collision_frame_frac": 0.20424403183023873,
+     "occupancy_frac_median": 1.0,
+     "occupancy_frac_min": 0.29708222811671087,
+     "max_gap_frames": 28,
+     "n_frames_with_dets": 377,
+     "n_frames": 377
+    },
+    "merge_sweep": [
+     {
+      "merge_frac": 0.4,
+      "n_seats": 12,
+      "sid_collisions": 77,
+      "student_id_switches": 0,
+      "switch_rate": 0.0
+     },
+     {
+      "merge_frac": 0.5,
+      "n_seats": 12,
+      "sid_collisions": 77,
+      "student_id_switches": 0,
+      "switch_rate": 0.0
+     },
+     {
+      "merge_frac": 0.6,
+      "n_seats": 11,
+      "sid_collisions": 377,
+      "student_id_switches": 0,
+      "switch_rate": 0.0
+     },
+     {
+      "merge_frac": 0.75,
+      "n_seats": 10,
+      "sid_collisions": 377,
+      "student_id_switches": 0,
+      "switch_rate": 0.0
+     },
+     {
+      "merge_frac": 0.9,
+      "n_seats": 10,
+      "sid_collisions": 377,
+      "student_id_switches": 0,
+      "switch_rate": 0.0
+     }
+    ],
+    "merge_frac_selected": null
+   },
+   "merge_frac_selected": null
+  },
+  {
+   "phase": "V4",
+   "file": "DSC_0085.MOV",
+   "is_drift_case": false,
+   "stab": {
+    "n_frames_read": 315,
+    "fps": 59.94005994005994,
+    "size": [
+     1920,
+     1080
+    ],
+    "n_dets": 2960,
+    "n_track_ids": 12,
+    "n_seats": 10,
+    "seat_pitch_px": 105.48497622435848,
+    "latency_s": {
+     "median": 0.30849878400022135,
+     "p95": 0.3215486993000468
+    },
+    "metrics": {
+     "n_seats": 10,
+     "n_tracks": 12,
+     "track_id_breaks": 2,
+     "student_id_switches": 13,
+     "switch_rate": 0.004391891891891892,
+     "sid_collisions": 18,
+     "collision_frame_frac": 0.05714285714285714,
+     "occupancy_frac_median": 1.0,
+     "occupancy_frac_min": 0.4793650793650794,
+     "max_gap_frames": 72,
+     "n_frames_with_dets": 315,
+     "n_frames": 315
+    },
+    "merge_sweep": [
+     {
+      "merge_frac": 0.4,
+      "n_seats": 11,
+      "sid_collisions": 0,
+      "student_id_switches": 29,
+      "switch_rate": 0.0098
+     },
+     {
+      "merge_frac": 0.5,
+      "n_seats": 10,
+      "sid_collisions": 18,
+      "student_id_switches": 13,
+      "switch_rate": 0.0044
+     },
+     {
+      "merge_frac": 0.6,
+      "n_seats": 10,
+      "sid_collisions": 18,
+      "student_id_switches": 13,
+      "switch_rate": 0.0044
+     },
+     {
+      "merge_frac": 0.75,
+      "n_seats": 10,
+      "sid_collisions": 18,
+      "student_id_switches": 13,
+      "switch_rate": 0.0044
+     },
+     {
+      "merge_frac": 0.9,
+      "n_seats": 9,
+      "sid_collisions": 308,
+      "student_id_switches": 0,
+      "switch_rate": 0.0
+     }
+    ],
+    "merge_frac_selected": 0.4
+   },
+   "nostab": {
+    "n_frames_read": 315,
+    "fps": 59.94005994005994,
+    "size": [
+     1920,
+     1080
+    ],
+    "n_dets": 2960,
+    "n_track_ids": 12,
+    "n_seats": 10,
+    "seat_pitch_px": 105.48497622435848,
+    "latency_s": {
+     "median": 0.31400489399993603,
+     "p95": 0.3296604899000613
+    },
+    "metrics": {
+     "n_seats": 10,
+     "n_tracks": 12,
+     "track_id_breaks": 2,
+     "student_id_switches": 13,
+     "switch_rate": 0.004391891891891892,
+     "sid_collisions": 18,
+     "collision_frame_frac": 0.05714285714285714,
+     "occupancy_frac_median": 1.0,
+     "occupancy_frac_min": 0.4793650793650794,
+     "max_gap_frames": 72,
+     "n_frames_with_dets": 315,
+     "n_frames": 315
+    },
+    "merge_sweep": [
+     {
+      "merge_frac": 0.4,
+      "n_seats": 11,
+      "sid_collisions": 0,
+      "student_id_switches": 29,
+      "switch_rate": 0.0098
+     },
+     {
+      "merge_frac": 0.5,
+      "n_seats": 10,
+      "sid_collisions": 18,
+      "student_id_switches": 13,
+      "switch_rate": 0.0044
+     },
+     {
+      "merge_frac": 0.6,
+      "n_seats": 10,
+      "sid_collisions": 18,
+      "student_id_switches": 13,
+      "switch_rate": 0.0044
+     },
+     {
+      "merge_frac": 0.75,
+      "n_seats": 10,
+      "sid_collisions": 18,
+      "student_id_switches": 13,
+      "switch_rate": 0.0044
+     },
+     {
+      "merge_frac": 0.9,
+      "n_seats": 9,
+      "sid_collisions": 308,
+      "student_id_switches": 0,
+      "switch_rate": 0.0
+     }
+    ],
+    "merge_frac_selected": 0.4
+   },
+   "merge_frac_selected": 0.4
+  },
+  {
+   "phase": "V4",
+   "file": "DSC_0121.MOV",
+   "is_drift_case": false,
+   "stab": {
+    "n_frames_read": 320,
+    "fps": 59.94005994005994,
+    "size": [
+     1920,
+     1080
+    ],
+    "n_dets": 3013,
+    "n_track_ids": 11,
+    "n_seats": 10,
+    "seat_pitch_px": 131.64029254985408,
+    "latency_s": {
+     "median": 0.30965175099981934,
+     "p95": 0.32812773960035885
+    },
+    "metrics": {
+     "n_seats": 10,
+     "n_tracks": 11,
+     "track_id_breaks": 1,
+     "student_id_switches": 40,
+     "switch_rate": 0.013275804845668768,
+     "sid_collisions": 0,
+     "collision_frame_frac": 0.0,
+     "occupancy_frac_median": 1.0,
+     "occupancy_frac_min": 0.415625,
+     "max_gap_frames": 37,
+     "n_frames_with_dets": 320,
+     "n_frames": 320
+    },
+    "merge_sweep": [
+     {
+      "merge_frac": 0.4,
+      "n_seats": 10,
+      "sid_collisions": 0,
+      "student_id_switches": 40,
+      "switch_rate": 0.0133
+     },
+     {
+      "merge_frac": 0.5,
+      "n_seats": 10,
+      "sid_collisions": 0,
+      "student_id_switches": 40,
+      "switch_rate": 0.0133
+     },
+     {
+      "merge_frac": 0.6,
+      "n_seats": 10,
+      "sid_collisions": 0,
+      "student_id_switches": 40,
+      "switch_rate": 0.0133
+     },
+     {
+      "merge_frac": 0.75,
+      "n_seats": 9,
+      "sid_collisions": 320,
+      "student_id_switches": 40,
+      "switch_rate": 0.0133
+     },
+     {
+      "merge_frac": 0.9,
+      "n_seats": 9,
+      "sid_collisions": 320,
+      "student_id_switches": 40,
+      "switch_rate": 0.0133
+     }
+    ],
+    "merge_frac_selected": 0.6
+   },
+   "nostab": {
+    "n_frames_read": 320,
+    "fps": 59.94005994005994,
+    "size": [
+     1920,
+     1080
+    ],
+    "n_dets": 3013,
+    "n_track_ids": 11,
+    "n_seats": 10,
+    "seat_pitch_px": 131.824138784088,
+    "latency_s": {
+     "median": 0.3141941564999797,
+     "p95": 0.33151840810000976
+    },
+    "metrics": {
+     "n_seats": 10,
+     "n_tracks": 11,
+     "track_id_breaks": 1,
+     "student_id_switches": 0,
+     "switch_rate": 0.0,
+     "sid_collisions": 0,
+     "collision_frame_frac": 0.0,
+     "occupancy_frac_median": 1.0,
+     "occupancy_frac_min": 0.415625,
+     "max_gap_frames": 37,
+     "n_frames_with_dets": 320,
+     "n_frames": 320
+    },
+    "merge_sweep": [
+     {
+      "merge_frac": 0.4,
+      "n_seats": 10,
+      "sid_collisions": 0,
+      "student_id_switches": 0,
+      "switch_rate": 0.0
+     },
+     {
+      "merge_frac": 0.5,
+      "n_seats": 10,
+      "sid_collisions": 0,
+      "student_id_switches": 0,
+      "switch_rate": 0.0
+     },
+     {
+      "merge_frac": 0.6,
+      "n_seats": 10,
+      "sid_collisions": 0,
+      "student_id_switches": 0,
+      "switch_rate": 0.0
+     },
+     {
+      "merge_frac": 0.75,
+      "n_seats": 9,
+      "sid_collisions": 320,
+      "student_id_switches": 0,
+      "switch_rate": 0.0
+     },
+     {
+      "merge_frac": 0.9,
+      "n_seats": 9,
+      "sid_collisions": 320,
+      "student_id_switches": 0,
+      "switch_rate": 0.0
+     }
+    ],
+    "merge_frac_selected": 0.6
+   },
+   "merge_frac_selected": 0.6
+  },
+  {
+   "phase": "V5",
+   "file": "DSC_0059.MOV",
+   "is_drift_case": false,
+   "stab": {
+    "n_frames_read": 374,
+    "fps": 59.94005994005994,
+    "size": [
+     1920,
+     1080
+    ],
+    "n_dets": 5856,
+    "n_track_ids": 31,
+    "n_seats": 25,
+    "seat_pitch_px": 28.34806212493686,
+    "latency_s": {
+     "median": 0.3028442825000184,
+     "p95": 0.3279159775998323
+    },
+    "metrics": {
+     "n_seats": 25,
+     "n_tracks": 31,
+     "track_id_breaks": 6,
+     "student_id_switches": 291,
+     "switch_rate": 0.04969262295081967,
+     "sid_collisions": 92,
+     "collision_frame_frac": 0.24598930481283424,
+     "occupancy_frac_median": 0.7406417112299465,
+     "occupancy_frac_min": 0.008021390374331552,
+     "max_gap_frames": 87,
+     "n_frames_with_dets": 374,
+     "n_frames": 374
+    },
+    "merge_sweep": [
+     {
+      "merge_frac": 0.4,
+      "n_seats": 27,
+      "sid_collisions": 17,
+      "student_id_switches": 514,
+      "switch_rate": 0.0878
+     },
+     {
+      "merge_frac": 0.5,
+      "n_seats": 25,
+      "sid_collisions": 92,
+      "student_id_switches": 291,
+      "switch_rate": 0.0497
+     },
+     {
+      "merge_frac": 0.6,
+      "n_seats": 24,
+      "sid_collisions": 93,
+      "student_id_switches": 226,
+      "switch_rate": 0.0386
+     },
+     {
+      "merge_frac": 0.75,
+      "n_seats": 23,
+      "sid_collisions": 119,
+      "student_id_switches": 74,
+      "switch_rate": 0.0126
+     },
+     {
+      "merge_frac": 0.9,
+      "n_seats": 23,
+      "sid_collisions": 119,
+      "student_id_switches": 74,
+      "switch_rate": 0.0126
+     }
+    ],
+    "merge_frac_selected": null
+   },
+   "nostab": {
+    "n_frames_read": 374,
+    "fps": 59.94005994005994,
+    "size": [
+     1920,
+     1080
+    ],
+    "n_dets": 5856,
+    "n_track_ids": 31,
+    "n_seats": 25,
+    "seat_pitch_px": 28.269561672458753,
+    "latency_s": {
+     "median": 0.3055387179999798,
+     "p95": 0.32383149804979894
+    },
+    "metrics": {
+     "n_seats": 25,
+     "n_tracks": 31,
+     "track_id_breaks": 6,
+     "student_id_switches": 307,
+     "switch_rate": 0.052424863387978145,
+     "sid_collisions": 43,
+     "collision_frame_frac": 0.11497326203208556,
+     "occupancy_frac_median": 0.7406417112299465,
+     "occupancy_frac_min": 0.008021390374331552,
+     "max_gap_frames": 87,
+     "n_frames_with_dets": 374,
+     "n_frames": 374
+    },
+    "merge_sweep": [
+     {
+      "merge_frac": 0.4,
+      "n_seats": 27,
+      "sid_collisions": 17,
+      "student_id_switches": 513,
+      "switch_rate": 0.0876
+     },
+     {
+      "merge_frac": 0.5,
+      "n_seats": 25,
+      "sid_collisions": 43,
+      "student_id_switches": 307,
+      "switch_rate": 0.0524
+     },
+     {
+      "merge_frac": 0.6,
+      "n_seats": 25,
+      "sid_collisions": 43,
+      "student_id_switches": 307,
+      "switch_rate": 0.0524
+     },
+     {
+      "merge_frac": 0.75,
+      "n_seats": 23,
+      "sid_collisions": 119,
+      "student_id_switches": 73,
+      "switch_rate": 0.0125
+     },
+     {
+      "merge_frac": 0.9,
+      "n_seats": 23,
+      "sid_collisions": 119,
+      "student_id_switches": 73,
+      "switch_rate": 0.0125
+     }
+    ],
+    "merge_frac_selected": null
+   },
+   "merge_frac_selected": null
+  },
+  {
+   "phase": "V5",
+   "file": "DSC_0118.MOV",
+   "is_drift_case": false,
+   "stab": {
+    "n_frames_read": 365,
+    "fps": 59.94005994005994,
+    "size": [
+     1920,
+     1080
+    ],
+    "n_dets": 4995,
+    "n_track_ids": 26,
+    "n_seats": 21,
+    "seat_pitch_px": 47.12389575908395,
+    "latency_s": {
+     "median": 0.2997125260003486,
+     "p95": 0.31430189620014065
+    },
+    "metrics": {
+     "n_seats": 21,
+     "n_tracks": 26,
+     "track_id_breaks": 5,
+     "student_id_switches": 84,
+     "switch_rate": 0.016816816816816817,
+     "sid_collisions": 10,
+     "collision_frame_frac": 0.0273972602739726,
+     "occupancy_frac_median": 0.989041095890411,
+     "occupancy_frac_min": 0.005479452054794521,
+     "max_gap_frames": 45,
+     "n_frames_with_dets": 365,
+     "n_frames": 365
+    },
+    "merge_sweep": [
+     {
+      "merge_frac": 0.4,
+      "n_seats": 21,
+      "sid_collisions": 10,
+      "student_id_switches": 84,
+      "switch_rate": 0.0168
+     },
+     {
+      "merge_frac": 0.5,
+      "n_seats": 21,
+      "sid_collisions": 10,
+      "student_id_switches": 84,
+      "switch_rate": 0.0168
+     },
+     {
+      "merge_frac": 0.6,
+      "n_seats": 21,
+      "sid_collisions": 10,
+      "student_id_switches": 84,
+      "switch_rate": 0.0168
+     },
+     {
+      "merge_frac": 0.75,
+      "n_seats": 20,
+      "sid_collisions": 49,
+      "student_id_switches": 64,
+      "switch_rate": 0.0128
+     },
+     {
+      "merge_frac": 0.9,
+      "n_seats": 19,
+      "sid_collisions": 71,
+      "student_id_switches": 64,
+      "switch_rate": 0.0128
+     }
+    ],
+    "merge_frac_selected": null
+   },
+   "nostab": {
+    "n_frames_read": 365,
+    "fps": 59.94005994005994,
+    "size": [
+     1920,
+     1080
+    ],
+    "n_dets": 4995,
+    "n_track_ids": 26,
+    "n_seats": 21,
+    "seat_pitch_px": 47.12314772959001,
+    "latency_s": {
+     "median": 0.318648112000119,
+     "p95": 0.3372559769998588
+    },
+    "metrics": {
+     "n_seats": 21,
+     "n_tracks": 26,
+     "track_id_breaks": 5,
+     "student_id_switches": 64,
+     "switch_rate": 0.012812812812812813,
+     "sid_collisions": 10,
+     "collision_frame_frac": 0.0273972602739726,
+     "occupancy_frac_median": 0.989041095890411,
+     "occupancy_frac_min": 0.005479452054794521,
+     "max_gap_frames": 45,
+     "n_frames_with_dets": 365,
+     "n_frames": 365
+    },
+    "merge_sweep": [
+     {
+      "merge_frac": 0.4,
+      "n_seats": 21,
+      "sid_collisions": 10,
+      "student_id_switches": 64,
+      "switch_rate": 0.0128
+     },
+     {
+      "merge_frac": 0.5,
+      "n_seats": 21,
+      "sid_collisions": 10,
+      "student_id_switches": 64,
+      "switch_rate": 0.0128
+     },
+     {
+      "merge_frac": 0.6,
+      "n_seats": 21,
+      "sid_collisions": 10,
+      "student_id_switches": 64,
+      "switch_rate": 0.0128
+     },
+     {
+      "merge_frac": 0.75,
+      "n_seats": 20,
+      "sid_collisions": 49,
+      "student_id_switches": 46,
+      "switch_rate": 0.0092
+     },
+     {
+      "merge_frac": 0.9,
+      "n_seats": 19,
+      "sid_collisions": 71,
+      "student_id_switches": 46,
+      "switch_rate": 0.0092
+     }
+    ],
+    "merge_frac_selected": null
+   },
+   "merge_frac_selected": null
+  },
+  {
+   "phase": "V5",
+   "file": "DSC_0177.MOV",
+   "is_drift_case": false,
+   "stab": {
+    "n_frames_read": 5,
+    "fps": 59.94005994005994,
+    "size": [
+     1920,
+     1080
+    ],
+    "n_dets": 86,
+    "n_track_ids": 18,
+    "n_seats": 16,
+    "seat_pitch_px": 69.34861329615426,
+    "latency_s": {
+     "median": 0.2932170839999344,
+     "p95": 0.3270807513999898
+    },
+    "metrics": {
+     "n_seats": 16,
+     "n_tracks": 18,
+     "track_id_breaks": 2,
+     "student_id_switches": 0,
+     "switch_rate": 0.0,
+     "sid_collisions": 5,
+     "collision_frame_frac": 1.0,
+     "occupancy_frac_median": 1.0,
+     "occupancy_frac_min": 0.6,
+     "max_gap_frames": 0,
+     "n_frames_with_dets": 5,
+     "n_frames": 5
+    },
+    "merge_sweep": [
+     {
+      "merge_frac": 0.4,
+      "n_seats": 17,
+      "sid_collisions": 5,
+      "student_id_switches": 0,
+      "switch_rate": 0.0
+     },
+     {
+      "merge_frac": 0.5,
+      "n_seats": 16,
+      "sid_collisions": 5,
+      "student_id_switches": 0,
+      "switch_rate": 0.0
+     },
+     {
+      "merge_frac": 0.6,
+      "n_seats": 15,
+      "sid_collisions": 5,
+      "student_id_switches": 0,
+      "switch_rate": 0.0
+     },
+     {
+      "merge_frac": 0.75,
+      "n_seats": 15,
+      "sid_collisions": 5,
+      "student_id_switches": 0,
+      "switch_rate": 0.0
+     },
+     {
+      "merge_frac": 0.9,
+      "n_seats": 14,
+      "sid_collisions": 5,
+      "student_id_switches": 0,
+      "switch_rate": 0.0
+     }
+    ],
+    "merge_frac_selected": null
+   },
+   "nostab": {
+    "n_frames_read": 5,
+    "fps": 59.94005994005994,
+    "size": [
+     1920,
+     1080
+    ],
+    "n_dets": 86,
+    "n_track_ids": 18,
+    "n_seats": 16,
+    "seat_pitch_px": 69.4369518190702,
+    "latency_s": {
+     "median": 0.2898457960000087,
+     "p95": 0.3168359563997001
+    },
+    "metrics": {
+     "n_seats": 16,
+     "n_tracks": 18,
+     "track_id_breaks": 2,
+     "student_id_switches": 0,
+     "switch_rate": 0.0,
+     "sid_collisions": 5,
+     "collision_frame_frac": 1.0,
+     "occupancy_frac_median": 1.0,
+     "occupancy_frac_min": 0.6,
+     "max_gap_frames": 0,
+     "n_frames_with_dets": 5,
+     "n_frames": 5
+    },
+    "merge_sweep": [
+     {
+      "merge_frac": 0.4,
+      "n_seats": 17,
+      "sid_collisions": 5,
+      "student_id_switches": 0,
+      "switch_rate": 0.0
+     },
+     {
+      "merge_frac": 0.5,
+      "n_seats": 16,
+      "sid_collisions": 5,
+      "student_id_switches": 0,
+      "switch_rate": 0.0
+     },
+     {
+      "merge_frac": 0.6,
+      "n_seats": 15,
+      "sid_collisions": 5,
+      "student_id_switches": 0,
+      "switch_rate": 0.0
+     },
+     {
+      "merge_frac": 0.75,
+      "n_seats": 15,
+      "sid_collisions": 5,
+      "student_id_switches": 0,
+      "switch_rate": 0.0
+     },
+     {
+      "merge_frac": 0.9,
+      "n_seats": 14,
+      "sid_collisions": 5,
+      "student_id_switches": 0,
+      "switch_rate": 0.0
+     }
+    ],
+    "merge_frac_selected": null
+   },
+   "merge_frac_selected": null
+  },
+  {
+   "phase": "V5",
+   "file": "DSC_0030.MOV",
+   "is_drift_case": true,
+   "stab": {
+    "n_frames_read": 453,
+    "fps": 59.94005994005994,
+    "size": [
+     1920,
+     1080
+    ],
+    "n_dets": 5847,
+    "n_track_ids": 57,
+    "n_seats": 49,
+    "seat_pitch_px": 37.608373506229746,
+    "latency_s": {
+     "median": 0.3187426270001197,
+     "p95": 0.34325833359980606
+    },
+    "metrics": {
+     "n_seats": 49,
+     "n_tracks": 57,
+     "track_id_breaks": 8,
+     "student_id_switches": 2023,
+     "switch_rate": 0.34598939627159225,
+     "sid_collisions": 26,
+     "collision_frame_frac": 0.05739514348785872,
+     "occupancy_frac_median": 0.10154525386313466,
+     "occupancy_frac_min": 0.002207505518763797,
+     "max_gap_frames": 452,
+     "n_frames_with_dets": 453,
+     "n_frames": 453
+    },
+    "merge_sweep": [
+     {
+      "merge_frac": 0.4,
+      "n_seats": 51,
+      "sid_collisions": 26,
+      "student_id_switches": 2028,
+      "switch_rate": 0.3468
+     },
+     {
+      "merge_frac": 0.5,
+      "n_seats": 49,
+      "sid_collisions": 26,
+      "student_id_switches": 2023,
+      "switch_rate": 0.346
+     },
+     {
+      "merge_frac": 0.6,
+      "n_seats": 48,
+      "sid_collisions": 44,
+      "student_id_switches": 1898,
+      "switch_rate": 0.3246
+     },
+     {
+      "merge_frac": 0.75,
+      "n_seats": 45,
+      "sid_collisions": 53,
+      "student_id_switches": 1852,
+      "switch_rate": 0.3167
+     },
+     {
+      "merge_frac": 0.9,
+      "n_seats": 42,
+      "sid_collisions": 73,
+      "student_id_switches": 1796,
+      "switch_rate": 0.3072
+     }
+    ],
+    "merge_frac_selected": null
+   },
+   "nostab": {
+    "n_frames_read": 453,
+    "fps": 59.94005994005994,
+    "size": [
+     1920,
+     1080
+    ],
+    "n_dets": 5847,
+    "n_track_ids": 57,
+    "n_seats": 49,
+    "seat_pitch_px": 37.608373506229746,
+    "latency_s": {
+     "median": 0.30697431799990227,
+     "p95": 0.3358074623999528
+    },
+    "metrics": {
+     "n_seats": 49,
+     "n_tracks": 57,
+     "track_id_breaks": 8,
+     "student_id_switches": 2024,
+     "switch_rate": 0.34616042414913634,
+     "sid_collisions": 26,
+     "collision_frame_frac": 0.05739514348785872,
+     "occupancy_frac_median": 0.10154525386313466,
+     "occupancy_frac_min": 0.002207505518763797,
+     "max_gap_frames": 452,
+     "n_frames_with_dets": 453,
+     "n_frames": 453
+    },
+    "merge_sweep": [
+     {
+      "merge_frac": 0.4,
+      "n_seats": 51,
+      "sid_collisions": 26,
+      "student_id_switches": 2034,
+      "switch_rate": 0.3479
+     },
+     {
+      "merge_frac": 0.5,
+      "n_seats": 49,
+      "sid_collisions": 26,
+      "student_id_switches": 2024,
+      "switch_rate": 0.3462
+     },
+     {
+      "merge_frac": 0.6,
+      "n_seats": 48,
+      "sid_collisions": 44,
+      "student_id_switches": 1906,
+      "switch_rate": 0.326
+     },
+     {
+      "merge_frac": 0.75,
+      "n_seats": 45,
+      "sid_collisions": 48,
+      "student_id_switches": 1814,
+      "switch_rate": 0.3102
+     },
+     {
+      "merge_frac": 0.9,
+      "n_seats": 42,
+      "sid_collisions": 68,
+      "student_id_switches": 1745,
+      "switch_rate": 0.2984
+     }
+    ],
+    "merge_frac_selected": null
+   },
+   "merge_frac_selected": null
+  }
+ ],
+ "overlays": [
+  {
+   "out": "/kaggle/working/ovl_V3_DSC_0071.mp4",
+   "n_frames": 300,
+   "jpgs": [
+    "/kaggle/working/ovl_V3_DSC_0071_00000.jpg",
+    "/kaggle/working/ovl_V3_DSC_0071_00198.jpg",
+    "/kaggle/working/ovl_V3_DSC_0071_00398.jpg",
+    "/kaggle/working/ovl_V3_DSC_0071_00598.jpg"
+   ],
+   "fps": 29.97,
+   "size": [
+    1920,
+    1080
+   ],
+   "file": "DSC_0071.MOV"
+  },
+  {
+   "out": "/kaggle/working/ovl_V3_DSC_0151.mp4",
+   "n_frames": 30,
+   "jpgs": [
+    "/kaggle/working/ovl_V3_DSC_0151_00000.jpg",
+    "/kaggle/working/ovl_V3_DSC_0151_00018.jpg",
+    "/kaggle/working/ovl_V3_DSC_0151_00038.jpg",
+    "/kaggle/working/ovl_V3_DSC_0151_00058.jpg"
+   ],
+   "fps": 29.97,
+   "size": [
+    1920,
+    1080
+   ],
+   "file": "DSC_0151.MOV"
+  }
+ ],
+ "ab_summary": {
+  "collision_frame_frac": {
+   "stab_mean": 0.186,
+   "nostab_mean": 0.173,
+   "delta_stab_minus_nostab": 0.013
+  },
+  "max_gap_frames": {
+   "stab_mean": 73.9,
+   "nostab_mean": 73.9,
+   "delta_stab_minus_nostab": 0.0
+  },
+  "n_frames": {
+   "stab_mean": 279.3,
+   "nostab_mean": 279.3,
+   "delta_stab_minus_nostab": 0.0
+  },
+  "n_frames_with_dets": {
+   "stab_mean": 279.3,
+   "nostab_mean": 279.3,
+   "delta_stab_minus_nostab": 0.0
+  },
+  "n_seats": {
+   "stab_mean": 16.9,
+   "nostab_mean": 16.9,
+   "delta_stab_minus_nostab": 0.0
+  },
+  "n_tracks": {
+   "stab_mean": 19.7,
+   "nostab_mean": 19.7,
+   "delta_stab_minus_nostab": 0.0
+  },
+  "occupancy_frac_median": {
+   "stab_mean": 0.883,
+   "nostab_mean": 0.883,
+   "delta_stab_minus_nostab": 0.0
+  },
+  "occupancy_frac_min": {
+   "stab_mean": 0.403,
+   "nostab_mean": 0.403,
+   "delta_stab_minus_nostab": 0.0
+  },
+  "sid_collisions": {
+   "stab_mean": 29.7,
+   "nostab_mean": 24.8,
+   "delta_stab_minus_nostab": 4.9
+  },
+  "student_id_switches": {
+   "stab_mean": 245.1,
+   "nostab_mean": 240.8,
+   "delta_stab_minus_nostab": 4.3
+  },
+  "switch_rate": {
+   "stab_mean": 0.043,
+   "nostab_mean": 0.042,
+   "delta_stab_minus_nostab": 0.001
+  },
+  "track_id_breaks": {
+   "stab_mean": 2.8,
+   "nostab_mean": 2.8,
+   "delta_stab_minus_nostab": 0.0
+  }
+ },
+ "verdict": "stabilisation INCREASES track_id_breaks+sid_collisions by 4.90 per video (hurts)",
+ "n_ok": 10,
+ "elapsed_s": 1831.6
+}

@@ -1,0 +1,19 @@
+# Gradle / AGP
+.gradle/
+build/
+app/build/
+
+# Machine-specific SDK path. Committed for this PoC (see BUILD.md), listed here so
+# it is obvious that it normally should not be.
+# local.properties
+
+# Android Studio
+.idea/
+*.iml
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Models are large binaries harvested by android/scripts/01_harvest_rtmlib.py.
+# Uncomment if this ever goes into a real repo.
+# app/src/main/assets/*.onnx

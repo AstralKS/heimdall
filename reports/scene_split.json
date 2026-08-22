@@ -1,0 +1,79 @@
+{
+  "n_images": 1100,
+  "n_scenes": 2,
+  "scene_sizes": [
+    569,
+    531
+  ],
+  "val_frac": 0.15,
+  "folds": {
+    "A": {
+      "train_scene": 0,
+      "test_scene": 1,
+      "n_train": 484,
+      "n_val_leaked_monitor": 85,
+      "n_test": 531,
+      "dir": "D:/Signal2/splits/foldA",
+      "class_counts": {
+        "train": {
+          "correct posture": 1862,
+          "LeftSideMove": 501,
+          "RightSideMove": 302,
+          "BackwardMove": 189,
+          "Stand": 70,
+          "ForwardMove": 38
+        },
+        "val_leaked_monitor": {
+          "correct posture": 448,
+          "RightSideMove": 51,
+          "LeftSideMove": 38,
+          "BackwardMove": 10,
+          "Stand": 9,
+          "ForwardMove": 4
+        },
+        "test": {
+          "correct posture": 2348,
+          "RightSideMove": 386,
+          "LeftSideMove": 297,
+          "Stand": 294,
+          "BackwardMove": 198,
+          "ForwardMove": 147
+        }
+      }
+    },
+    "B": {
+      "train_scene": 1,
+      "test_scene": 0,
+      "n_train": 451,
+      "n_val_leaked_monitor": 80,
+      "n_test": 569,
+      "dir": "D:/Signal2/splits/foldB",
+      "class_counts": {
+        "train": {
+          "correct posture": 2109,
+          "Stand": 283,
+          "RightSideMove": 277,
+          "LeftSideMove": 227,
+          "BackwardMove": 162,
+          "ForwardMove": 125
+        },
+        "val_leaked_monitor": {
+          "correct posture": 239,
+          "RightSideMove": 109,
+          "LeftSideMove": 70,
+          "BackwardMove": 36,
+          "ForwardMove": 22,
+          "Stand": 11
+        },
+        "test": {
+          "correct posture": 2310,
+          "LeftSideMove": 539,
+          "RightSideMove": 353,
+          "BackwardMove": 199,
+          "Stand": 79,
+          "ForwardMove": 42
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "astralks/examcheat-headpose",
+  "title": "examcheat-headpose",
+  "code_file": "headpose.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "dataset_sources": [
+    "rimmajeed/examcheating-multiv-video-based-dataset"
+  ],
+  "competition_sources": [],
+  "kernel_sources": [],
+  "model_sources": []
+}
