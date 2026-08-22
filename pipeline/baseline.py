@@ -42,6 +42,12 @@ SIGNALS: tuple[str, ...] = (
 
 MIN_N = 8               # 8 samples at 5 Hz = 1.6 s of history. Below this a median is not robust,
                         # and a rule that fires on a 3-sample baseline fires on noise.
+MIN_CAL = 30            # samples the CALIBRATION window must hold before its pooled scale is
+                        # trusted. Measured: c02_phone's occupancy is 0.18 and its candidates arrive
+                        # late, so only 16 of 2485 rows fall inside warmup_s = 20 s. Sixteen samples
+                        # of `down` were all exactly 0, the pooled scale came out 0.00000, the floor
+                        # fell to EPS and |z| reached 56600. The old guard (len(v) <= 2) only caught
+                        # an EMPTY window, not a present-but-unrepresentative one.
 FLOOR_FRAC = 0.15       # MAD floor as a fraction of the signal's POOLED cross-student scale
 REL_FRAC = 0.05         # ...and as a fraction of its typical MAGNITUDE, for when the pooled scale
                         # is also ~0 (one student, or a signal nobody varied). Both terms are needed:
@@ -51,6 +57,8 @@ REL_FRAC = 0.05         # ...and as a fraction of its typical MAGNITUDE, for whe
                         # pooled term governs -- which is the correct behaviour for a signed offset.
 EPS = 1e-4              # absolute floor, so an all-constant clip cannot divide by zero
 SCALE = 1.4826          # MAD -> sigma for a normal distribution
+P90_SIGMA = 1.6449      # p90 of |N(0,1)| -> the p90 spread term below is in sigma units too, so the
+                        # two estimators are directly comparable and agree on a normal sample
 
 
 def _num(v) -> float:
@@ -65,11 +73,43 @@ def _num(v) -> float:
 
 
 def _robust(v: np.ndarray) -> tuple[float, float]:
-    m = float(np.median(v))
-    return m, SCALE * float(np.median(np.abs(v - m)))
+    """-> (median, robust sigma). The sigma is max(MAD-based, p90-based), both normalised to sigma.
+
+    WHY TWO ESTIMATORS. MAD is exactly 0 whenever more than half a window sits on one value, and
+    several signals here do that by construction: `down` is a head-pitch cue that is 0 unless a cue
+    fires, and it is exactly 0 on 22-47% of rows (c01_phone: 47%). Median 0, MAD 0, and REL_FRAC's
+    term is 0 too because the median it scales is 0 -- so every floor term vanished for precisely the
+    signals that needed one, and |z| reached 56600 on c02_phone and 753 on c01_phone. Those are not
+    events; they are a divisor collapsing.
+
+    p90(|v - med|) / 1.6449 is the same quantity as MAD/0.6745 for a normal sample -- measured on
+    N(0,1): 1.006 vs 1.003, a 0.3% disagreement -- so taking the larger costs nothing on a
+    well-behaved signal and rescues one with a mass point at its median: on a series that is 0 for
+    75% of samples and ~1.0 for the rest, MAD-sigma is 0.000 while p90-sigma is 0.640.
+
+    Like the floor, this only ever RAISES the denominator, so it can suppress an event but never
+    invent one.
+
+    Written against a sorted deviation array rather than np.median + np.percentile because this runs
+    once per (row, signal) -- 87k times on the hero clip. The two-library-call version cost 10 s per
+    clip, which contradicts the whole reason pass A and pass B are split. Values are identical:
+    np.percentile's default interpolation is linear, reproduced here.
+    """
+    n = v.size
+    s = np.sort(v)
+    m = float(s[n // 2]) if n % 2 else float(0.5 * (s[n // 2 - 1] + s[n // 2]))
+    dev = np.abs(v - m)
+    dev.sort()
+    mad = SCALE * (float(dev[n // 2]) if n % 2 else float(0.5 * (dev[n // 2 - 1] + dev[n // 2])))
+    idx = 0.9 * (n - 1)
+    lo = int(idx)
+    hi = min(lo + 1, n - 1)
+    p90 = (float(dev[lo]) + (float(dev[hi]) - float(dev[lo])) * (idx - lo)) / P90_SIGMA
+    return m, max(mad, p90)
 
 
-def pooled_floors(rows: list[dict], signals, upto: float | None = None) -> dict[str, float]:
+def pooled_floors(rows: list[dict], signals, upto: float | None = None,
+                  notes: dict | None = None) -> dict[str, float]:
     """Per-signal MAD floor from the cross-student spread during the CALIBRATION window.
 
     A student who sat perfectly still has MAD ~ 0, and dividing by that manufactures a 500-sigma
@@ -86,21 +126,47 @@ def pooled_floors(rows: list[dict], signals, upto: float | None = None) -> dict[
 
     Note this is the only place a cross-student quantity is touched, and it only ever RAISES the
     denominator, i.e. it can suppress an event but never invent one.
+
+    `notes`, if given, is filled per signal with the calibration count and whether the warm-up window
+    was too thin to trust -- a fallback leaks the future, so it must be reportable, not silent.
     """
     out: dict[str, float] = {}
     for s in signals:
         cal = [r for r in rows if upto is None or float(r["t"]) < upto]
         v = np.array([_num(r.get(s)) for r in cal], float)
         v = v[~np.isnan(v)]
-        if len(v) <= 2:                    # sparse warm-up (few students, or a late-starting clip):
+        n_cal, fell_back = len(v), False
+        if len(v) < MIN_CAL:               # thin warm-up (few students, or a late-starting clip):
             v = np.array([_num(r.get(s)) for r in rows], float)   # fall back to the whole clip and
             v = v[~np.isnan(v)]                                   # accept the leak over a zero floor
+            fell_back = True
         if len(v) <= 2:
             out[s] = EPS
+            if notes is not None:
+                notes[s] = {"n_cal": n_cal, "n_used": len(v), "fell_back": fell_back,
+                            "pooled_scale": None, "floor": EPS}
             continue
         med, mad = _robust(v)
         out[s] = max(FLOOR_FRAC * mad, REL_FRAC * abs(med), EPS)
+        if notes is not None:
+            notes[s] = {"n_cal": n_cal, "n_used": len(v), "fell_back": fell_back,
+                        "pooled_scale": round(mad, 5), "floor": round(out[s], 5)}
     return out
+
+
+def floor_report(rows: list[dict], meta: dict, signals: tuple[str, ...] = ()) -> dict:
+    """The floors and their calibration provenance, for SUMMARY reporting. Separate from zscores()
+    so the frozen per-row record schema (BEHAVIOUR_CONTRACT.md section 3) does not have to carry it.
+    """
+    sigs = signals or SIGNALS
+    warmup = float(meta.get("warmup_s")
+                   or min(20.0, 0.25 * float(meta.get("duration_s", 80.0))))
+    present = [s for s in sigs if any(r.get(s) is not None for r in rows)]
+    notes: dict = {}
+    pooled_floors(rows, present, upto=warmup, notes=notes)
+    n_fb = sum(1 for d in notes.values() if d["fell_back"])
+    return {"warmup_s": warmup, "min_cal": MIN_CAL, "n_signals": len(present),
+            "n_fell_back": n_fb, "signals": notes}
 
 
 def zscores(rows: list[dict], meta: dict, signals: tuple[str, ...] = SIGNALS,
@@ -315,5 +381,42 @@ if __name__ == "__main__":
               f"mad {d['mad_median']} |z| p50/p95/p99/max "
               f"{d['abs_z'].get('p50')}/{d['abs_z'].get('p95')}/{d['abs_z'].get('p99')}/"
               f"{d['abs_z'].get('max')} frac>3 {d['frac_abs_z_over_3']}")
+
+    # (i) A MASS POINT AT THE MEDIAN -- the divisor collapse case (e) does not catch, found on real
+    # footage rather than in synthesis. `down` is a head-pitch cue that is exactly 0 unless a cue
+    # fires, which is 22% of rows on c02_phone and 47% on c01_phone. More than half the window on one
+    # value means MAD is exactly 0, and REL_FRAC's term is 0 too because the median it scales IS 0.
+    # Measured before this fix: |z| max 56600 (c02_phone), 753 (c01_phone). Not events -- arithmetic.
+    rng2 = np.random.default_rng(7)
+    mass = [{"t": i / HZ, "sid": 0,
+             "down": 0.0 if rng2.random() < 0.75 else float(abs(rng2.normal(1.0, 0.2)))}
+            for i in range(600)]
+    mv = np.array([r["down"] for r in mass], float)
+    mad_only = SCALE * float(np.median(np.abs(mv - np.median(mv))))
+    _, dual = _robust(mv)
+    zi = zscores(mass, {"duration_s": 120.0, "warmup_s": 24.0}, signals=("down",))
+    zmax_i = max(abs(q["z"]["down"] or 0) for q in zi)
+    print(f"\n(i) mass point (75% of samples exactly 0, the shape of real `down`):")
+    print(f"    MAD-only sigma {mad_only:.3f}  <- blind, and it is what divided before")
+    print(f"    dual  sigma    {dual:.3f}  <- p90 term sees the range -> max |z| {zmax_i:.1f}")
+    assert mad_only == 0.0, "the case is only meaningful if MAD really is 0 here"
+    assert dual > 0.3, "the p90 term must recover a usable scale"
+    assert zmax_i < 20, f"a mass-point signal still explodes: max |z| {zmax_i}"
+
+    # (j) A WARM-UP TOO THIN TO CALIBRATE ON. c02_phone's candidates arrive late (occupancy 0.18), so
+    # only 16 of its 2485 rows precede warmup_s = 20 s. The old guard (len(v) <= 2) accepted those 16
+    # samples, all of them exactly 0, and handed back a floor of EPS.
+    thin = [{"t": 16.8 + i / HZ, "sid": 0, "down": 0.0} for i in range(16)]
+    thin += [{"t": 20.0 + i / HZ, "sid": 0, "down": (0.0 if i % 4 else 1.0)} for i in range(400)]
+    nt: dict = {}
+    fl_j = pooled_floors(thin, ("down",), upto=20.0, notes=nt)["down"]
+    zj = zscores(thin, {"duration_s": 100.0, "warmup_s": 20.0}, signals=("down",))
+    zmax_j = max(abs(q["z"]["down"] or 0) for q in zj)
+    print(f"(j) thin warm-up: {nt['down']['n_cal']} calibration samples < MIN_CAL {MIN_CAL} -> "
+          f"fell back to the whole clip ({nt['down']['n_used']} samples), floor {fl_j:.4f} "
+          f"(was EPS {EPS}) -> max |z| {zmax_j:.1f}")
+    assert nt["down"]["fell_back"], "16 samples must not be trusted as a calibration window"
+    assert fl_j > 10 * EPS, "the floor collapsed to EPS again"
+    assert zmax_j < 50, f"thin warm-up still explodes: max |z| {zmax_j}"
 
     print("\nbaseline.py self-test OK")

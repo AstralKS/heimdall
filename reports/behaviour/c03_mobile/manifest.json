@@ -1,0 +1,16 @@
+{
+ "clip": "03.CCTV Mobile Usage.mkv",
+ "out_dir": "reports\\behaviour\\c03_mobile",
+ "n_events": 11,
+ "events_json": "reports\\behaviour\\c03_mobile\\events.json",
+ "annotated": null,
+ "stills": [],
+ "evidence_clips": 11,
+ "evidence_stills": 11,
+ "timings_s": {
+  "pass_a_s": 0.0,
+  "pass_b_s": 0.69,
+  "evidence_s": 13.87
+ },
+ "device": "0"
+}

@@ -1,0 +1,16 @@
+{
+ "clip": "02.Candidate was found using a mobile phone in the examination hall..mkv",
+ "out_dir": "reports\\behaviour\\c02_phone",
+ "n_events": 34,
+ "events_json": "reports\\behaviour\\c02_phone\\events.json",
+ "annotated": null,
+ "stills": [],
+ "evidence_clips": 34,
+ "evidence_stills": 32,
+ "timings_s": {
+  "pass_a_s": 0.0,
+  "pass_b_s": 0.89,
+  "evidence_s": 92.63
+ },
+ "device": "0"
+}

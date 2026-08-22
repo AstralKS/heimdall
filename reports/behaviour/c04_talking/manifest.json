@@ -1,0 +1,16 @@
+{
+ "clip": "04.CCTV Candidate Talking.mkv",
+ "out_dir": "reports\\behaviour\\c04_talking",
+ "n_events": 39,
+ "events_json": "reports\\behaviour\\c04_talking\\events.json",
+ "annotated": null,
+ "stills": [],
+ "evidence_clips": 39,
+ "evidence_stills": 39,
+ "timings_s": {
+  "pass_a_s": 0.0,
+  "pass_b_s": 1.29,
+  "evidence_s": 15.04
+ },
+ "device": "0"
+}

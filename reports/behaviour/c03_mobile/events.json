@@ -1,0 +1,611 @@
+{
+ "clip": "03.CCTV Mobile Usage.mkv",
+ "duration_s": 281.79,
+ "n_seats": 7,
+ "generated": "2026-08-22T20:30:29+00:00",
+ "rules": [
+  {
+   "name": "HAND_TO_HEAD",
+   "gaokao": [
+    10,
+    27
+   ],
+   "severity": "high",
+   "tier": "B",
+   "thr_mad": 2.0,
+   "min_hold_s": 2.0,
+   "refractory_s": 5.0,
+   "exit_frac": 0.6,
+   "why": "near wrist closes on the head -- phone-to-ear / earpiece check"
+  },
+  {
+   "name": "HAND_CONCEALED",
+   "gaokao": [
+    21,
+    22,
+    26
+   ],
+   "severity": "high",
+   "tier": "B",
+   "thr_mad": 2.0,
+   "min_hold_s": 3.0,
+   "refractory_s": 5.0,
+   "exit_frac": 0.6,
+   "why": "wrist below the hip line, or wrist confidence collapse while the torso stays confident"
+  },
+  {
+   "name": "HEAD_DOWN_SUSTAINED",
+   "gaokao": [
+    5
+   ],
+   "severity": "med",
+   "tier": "B",
+   "thr_mad": 2.5,
+   "min_hold_s": 4.0,
+   "refractory_s": 5.0,
+   "exit_frac": 0.6,
+   "why": "head pitch below own baseline -- the lap-check posture"
+  },
+  {
+   "name": "HEAD_TURN_SUSTAINED",
+   "gaokao": [
+    1,
+    2
+   ],
+   "severity": "med",
+   "tier": "A",
+   "thr_mad": 2.5,
+   "min_hold_s": 3.0,
+   "refractory_s": 5.0,
+   "exit_frac": 0.6,
+   "why": "unclipped head-turn score held away from own baseline"
+  },
+  {
+   "name": "TORSO_ROTATION",
+   "gaokao": [
+    9,
+    13
+   ],
+   "severity": "med",
+   "tier": "A",
+   "thr_mad": 2.0,
+   "min_hold_s": 3.0,
+   "refractory_s": 5.0,
+   "exit_frac": 0.6,
+   "why": "shoulder line narrows AND tilts together -- torso turned toward a neighbour"
+  },
+  {
+   "name": "LEAN_INTO_NEIGHBOUR",
+   "gaokao": [
+    6,
+    14
+   ],
+   "severity": "high",
+   "tier": "A",
+   "thr_mad": 2.5,
+   "min_hold_s": 2.0,
+   "refractory_s": 5.0,
+   "exit_frac": 0.6,
+   "why": "centroid displaced toward an occupied neighbouring seat"
+  },
+  {
+   "name": "REACH_TO_NEIGHBOUR",
+   "gaokao": [
+    23,
+    24
+   ],
+   "severity": "high",
+   "tier": "B",
+   "thr_mad": 2.5,
+   "min_hold_s": 1.0,
+   "refractory_s": 5.0,
+   "exit_frac": 0.6,
+   "why": "wrist extends horizontally toward the neighbour -- passing or receiving"
+  },
+  {
+   "name": "PROXIMITY_PAIR",
+   "gaokao": [
+    19,
+    20
+   ],
+   "severity": "med",
+   "tier": "A",
+   "thr_mad": 2.5,
+   "min_hold_s": 2.0,
+   "refractory_s": 5.0,
+   "exit_frac": 0.6,
+   "why": "inter-head distance below this pair's own baseline"
+  },
+  {
+   "name": "POSTURE_SHIFT_ABRUPT",
+   "gaokao": [
+    7,
+    17
+   ],
+   "severity": "low",
+   "tier": "B",
+   "thr_mad": 8.0,
+   "min_hold_s": 0.4,
+   "refractory_s": 3.0,
+   "exit_frac": 0.6,
+   "why": "centroid speed spike -- twisting to hide or retrieve something"
+  },
+  {
+   "name": "STAND_UP",
+   "gaokao": [
+    11
+   ],
+   "severity": "high",
+   "tier": "A",
+   "thr_mad": 3.0,
+   "min_hold_s": 2.0,
+   "refractory_s": 5.0,
+   "exit_frac": 0.6,
+   "why": "box height grows against seat pitch while the centroid rises"
+  }
+ ],
+ "dropped": {
+  "31-38 object identity": "the bundled phone detector fires 0.94 on a monitor and 0.50 on a cubicle wall while missing the candidate actually holding one, and clip 03 -- titled 'CCTV Mobile Usage' -- scores zero COCO phones. Tier 1 therefore never names an object, it detects the posture.",
+  "39-40 exam timing": "needs start/end bell metadata that the test clips do not carry.",
+  "41-42 acoustic": "Stream 3. There is no audio in this pass.",
+  "43 roster mismatch": "needs a registered seat roster; seats here are inferred from motion.",
+  "8 ceiling gaze": "no calibration target for an absolute gaze direction.",
+  "25 finger tapping": "below the resolution of 640x480 at 8 fps footage.",
+  "3 backward rotation": "needs both ears weak AND shoulder agreement; left out because no test clip contains it, and an untested rule is not a covered behaviour."
+ },
+ "quality": {
+  "n_events": 11,
+  "n_students": 7,
+  "duration_s": 281.79,
+  "events_per_student_minute": 0.335,
+  "by_pattern": {
+   "HAND_TO_HEAD": 5,
+   "HAND_CONCEALED": 2,
+   "HEAD_TURN_SUSTAINED": 2,
+   "POSTURE_SHIFT_ABRUPT": 1,
+   "TORSO_ROTATION": 1
+  },
+  "by_severity": {
+   "high": 7,
+   "low": 1,
+   "med": 3
+  },
+  "confidence": {
+   "median": 0.623,
+   "p90": 0.849,
+   "max": 1.0
+  },
+  "coverage_mean": 1.0,
+  "n_with_co_firing": 3,
+  "n_staff_downgraded": 0,
+  "warmup_s": 20.0,
+  "sig_hz": 6.042,
+  "cv2_available": true,
+  "accuracy": "not measured -- no frame-level ground truth exists for these clips"
+ },
+ "events": [
+  {
+   "id": "ev0001",
+   "pattern": "HAND_CONCEALED",
+   "gaokao": [
+    21,
+    22,
+    26
+   ],
+   "tier": "B",
+   "sid": 6,
+   "seat_xy": [
+    197.99,
+    446.51
+   ],
+   "t0": 69.35,
+   "t1": 74.48,
+   "hold_s": 5.13,
+   "peak_t": 73.99,
+   "peak_f": 894,
+   "peak_dev": 5.01,
+   "thr_mad": 2.0,
+   "min_hold_s": 3.0,
+   "coverage": 1.0,
+   "severity": "high",
+   "attrs": {
+    "branch": "below_hip",
+    "hands_vis": 2
+   },
+   "role": "student",
+   "co_firing": [],
+   "confidence": 0.706,
+   "text": "Student 6 kept a hand below the hip line for 5.1 s (5.0 MAD, coverage 100%)",
+   "merged_n": 1,
+   "role_why": "",
+   "clip_path": "alerts\\ev0001.mp4",
+   "clip_t0": 63.99,
+   "clip_t1": 83.99,
+   "still_path": "alerts\\ev0001.jpg"
+  },
+  {
+   "id": "ev0002",
+   "pattern": "HAND_TO_HEAD",
+   "gaokao": [
+    10,
+    27
+   ],
+   "tier": "B",
+   "sid": 6,
+   "seat_xy": [
+    197.99,
+    446.51
+   ],
+   "t0": 78.79,
+   "t1": 81.77,
+   "hold_s": 2.98,
+   "peak_t": 80.61,
+   "peak_f": 974,
+   "peak_dev": 2.67,
+   "thr_mad": 2.0,
+   "min_hold_s": 2.0,
+   "coverage": 1.0,
+   "severity": "high",
+   "attrs": {
+    "branch": "below_hip",
+    "hands_vis": 2
+   },
+   "role": "student",
+   "co_firing": [],
+   "confidence": 0.59,
+   "text": "Student 6 held a hand at head height for 3.0 s (2.7 MAD, coverage 100%)",
+   "merged_n": 1,
+   "role_why": "",
+   "clip_path": "alerts\\ev0002.mp4",
+   "clip_t0": 70.61,
+   "clip_t1": 90.61,
+   "still_path": "alerts\\ev0002.jpg"
+  },
+  {
+   "id": "ev0003",
+   "pattern": "HAND_TO_HEAD",
+   "gaokao": [
+    10,
+    27
+   ],
+   "tier": "B",
+   "sid": 6,
+   "seat_xy": [
+    197.99,
+    446.51
+   ],
+   "t0": 100.47,
+   "t1": 103.12,
+   "hold_s": 2.65,
+   "peak_t": 100.8,
+   "peak_f": 1218,
+   "peak_dev": 2.47,
+   "thr_mad": 2.0,
+   "min_hold_s": 2.0,
+   "coverage": 1.0,
+   "severity": "high",
+   "attrs": {
+    "branch": "below_hip",
+    "hands_vis": 2
+   },
+   "role": "student",
+   "co_firing": [],
+   "confidence": 0.553,
+   "text": "Student 6 held a hand at head height for 2.6 s (2.5 MAD, coverage 100%)",
+   "merged_n": 1,
+   "role_why": "",
+   "clip_path": "alerts\\ev0003.mp4",
+   "clip_t0": 90.8,
+   "clip_t1": 110.8,
+   "still_path": "alerts\\ev0003.jpg"
+  },
+  {
+   "id": "ev0004",
+   "pattern": "POSTURE_SHIFT_ABRUPT",
+   "gaokao": [
+    7,
+    17
+   ],
+   "tier": "B",
+   "sid": 6,
+   "seat_xy": [
+    197.99,
+    446.51
+   ],
+   "t0": 132.41,
+   "t1": 132.91,
+   "hold_s": 0.5,
+   "peak_t": 132.41,
+   "peak_f": 1600,
+   "peak_dev": 9.49,
+   "thr_mad": 8.0,
+   "min_hold_s": 0.4,
+   "coverage": 1.0,
+   "severity": "low",
+   "attrs": {},
+   "role": "student",
+   "co_firing": [],
+   "confidence": 0.536,
+   "text": "Student 6 made an abrupt posture shift (9.5 MAD, coverage 100%)",
+   "merged_n": 1,
+   "role_why": "",
+   "clip_path": "alerts\\ev0004.mp4",
+   "clip_t0": 122.41,
+   "clip_t1": 142.41,
+   "still_path": "alerts\\ev0004.jpg"
+  },
+  {
+   "id": "ev0005",
+   "pattern": "HAND_TO_HEAD",
+   "gaokao": [
+    10,
+    27
+   ],
+   "tier": "B",
+   "sid": 6,
+   "seat_xy": [
+    197.99,
+    446.51
+   ],
+   "t0": 143.34,
+   "t1": 145.66,
+   "hold_s": 2.32,
+   "peak_t": 144.5,
+   "peak_f": 1746,
+   "peak_dev": 4.95,
+   "thr_mad": 2.0,
+   "min_hold_s": 2.0,
+   "coverage": 1.0,
+   "severity": "high",
+   "attrs": {
+    "branch": "below_hip",
+    "hands_vis": 2
+   },
+   "role": "student",
+   "co_firing": [],
+   "confidence": 0.624,
+   "text": "Student 6 held a hand at head height for 2.3 s (5.0 MAD, coverage 100%)",
+   "merged_n": 1,
+   "role_why": "",
+   "clip_path": "alerts\\ev0005.mp4",
+   "clip_t0": 134.5,
+   "clip_t1": 154.5,
+   "still_path": "alerts\\ev0005.jpg"
+  },
+  {
+   "id": "ev0006",
+   "pattern": "HEAD_TURN_SUSTAINED",
+   "gaokao": [
+    1,
+    2
+   ],
+   "tier": "A",
+   "sid": 6,
+   "seat_xy": [
+    197.99,
+    446.51
+   ],
+   "t0": 175.61,
+   "t1": 180.75,
+   "hold_s": 5.13,
+   "peak_t": 175.94,
+   "peak_f": 2126,
+   "peak_dev": 3.32,
+   "thr_mad": 2.5,
+   "min_hold_s": 3.0,
+   "coverage": 1.0,
+   "severity": "med",
+   "attrs": {
+    "side": "LEFT"
+   },
+   "role": "student",
+   "co_firing": [],
+   "confidence": 0.623,
+   "text": "Student 6 held a head turn LEFT for 5.1 s (3.3 MAD, coverage 100%)",
+   "merged_n": 1,
+   "role_why": "",
+   "clip_path": "alerts\\ev0006.mp4",
+   "clip_t0": 165.94,
+   "clip_t1": 185.94,
+   "still_path": "alerts\\ev0006.jpg"
+  },
+  {
+   "id": "ev0007",
+   "pattern": "HAND_TO_HEAD",
+   "gaokao": [
+    10,
+    27
+   ],
+   "tier": "B",
+   "sid": 6,
+   "seat_xy": [
+    197.99,
+    446.51
+   ],
+   "t0": 239.67,
+   "t1": 242.15,
+   "hold_s": 2.48,
+   "peak_t": 240.99,
+   "peak_f": 2912,
+   "peak_dev": 3.19,
+   "thr_mad": 2.0,
+   "min_hold_s": 2.0,
+   "coverage": 1.0,
+   "severity": "high",
+   "attrs": {
+    "branch": "below_hip",
+    "hands_vis": 2
+   },
+   "role": "student",
+   "co_firing": [],
+   "confidence": 0.585,
+   "text": "Student 6 held a hand at head height for 2.5 s (3.2 MAD, coverage 100%)",
+   "merged_n": 1,
+   "role_why": "",
+   "clip_path": "alerts\\ev0007.mp4",
+   "clip_t0": 230.99,
+   "clip_t1": 250.99,
+   "still_path": "alerts\\ev0007.jpg"
+  },
+  {
+   "id": "ev0008",
+   "pattern": "HAND_CONCEALED",
+   "gaokao": [
+    21,
+    22,
+    26
+   ],
+   "tier": "B",
+   "sid": 6,
+   "seat_xy": [
+    197.99,
+    446.51
+   ],
+   "t0": 247.61,
+   "t1": 251.25,
+   "hold_s": 3.64,
+   "peak_t": 247.94,
+   "peak_f": 2996,
+   "peak_dev": 3.23,
+   "thr_mad": 2.0,
+   "min_hold_s": 3.0,
+   "coverage": 1.0,
+   "severity": "high",
+   "attrs": {
+    "branch": "below_hip",
+    "hands_vis": 2
+   },
+   "role": "student",
+   "co_firing": [],
+   "confidence": 0.584,
+   "text": "Student 6 kept a hand below the hip line for 3.6 s (3.2 MAD, coverage 100%)",
+   "merged_n": 1,
+   "role_why": "",
+   "clip_path": "alerts\\ev0008.mp4",
+   "clip_t0": 237.94,
+   "clip_t1": 257.94,
+   "still_path": "alerts\\ev0008.jpg"
+  },
+  {
+   "id": "ev0009",
+   "pattern": "HEAD_TURN_SUSTAINED",
+   "gaokao": [
+    1,
+    2
+   ],
+   "tier": "A",
+   "sid": 6,
+   "seat_xy": [
+    197.99,
+    446.51
+   ],
+   "t0": 274.59,
+   "t1": 278.07,
+   "hold_s": 3.48,
+   "peak_t": 275.09,
+   "peak_f": 3324,
+   "peak_dev": 4.49,
+   "thr_mad": 2.5,
+   "min_hold_s": 3.0,
+   "coverage": 1.0,
+   "severity": "med",
+   "attrs": {
+    "side": "LEFT"
+   },
+   "role": "student",
+   "co_firing": [
+    "HAND_TO_HEAD",
+    "TORSO_ROTATION"
+   ],
+   "confidence": 0.849,
+   "text": "Student 6 held a head turn LEFT for 3.5 s (4.5 MAD, coverage 100%)",
+   "merged_n": 1,
+   "role_why": "",
+   "clip_path": "alerts\\ev0009.mp4",
+   "clip_t0": 265.09,
+   "clip_t1": 281.79,
+   "still_path": "alerts\\ev0009.jpg"
+  },
+  {
+   "id": "ev0010",
+   "pattern": "HAND_TO_HEAD",
+   "gaokao": [
+    10,
+    27
+   ],
+   "tier": "B",
+   "sid": 6,
+   "seat_xy": [
+    197.99,
+    446.51
+   ],
+   "t0": 274.92,
+   "t1": 281.71,
+   "hold_s": 6.79,
+   "peak_t": 276.08,
+   "peak_f": 3336,
+   "peak_dev": 4.11,
+   "thr_mad": 2.0,
+   "min_hold_s": 2.0,
+   "coverage": 1.0,
+   "severity": "high",
+   "attrs": {
+    "branch": "below_hip",
+    "hands_vis": 2
+   },
+   "role": "student",
+   "co_firing": [
+    "HEAD_TURN_SUSTAINED",
+    "TORSO_ROTATION"
+   ],
+   "confidence": 1.0,
+   "text": "Student 6 held a hand at head height for 6.8 s (4.1 MAD, coverage 100%)",
+   "merged_n": 1,
+   "role_why": "",
+   "clip_path": "alerts\\ev0010.mp4",
+   "clip_t0": 266.08,
+   "clip_t1": 281.79,
+   "still_path": "alerts\\ev0010.jpg"
+  },
+  {
+   "id": "ev0011",
+   "pattern": "TORSO_ROTATION",
+   "gaokao": [
+    9,
+    13
+   ],
+   "tier": "A",
+   "sid": 6,
+   "seat_xy": [
+    197.99,
+    446.51
+   ],
+   "t0": 277.74,
+   "t1": 281.71,
+   "hold_s": 3.97,
+   "peak_t": 277.9,
+   "peak_f": 3358,
+   "peak_dev": 2.14,
+   "thr_mad": 2.0,
+   "min_hold_s": 3.0,
+   "coverage": 1.0,
+   "severity": "med",
+   "attrs": {
+    "nn_sid": -1
+   },
+   "role": "student",
+   "co_firing": [
+    "HAND_TO_HEAD",
+    "HEAD_TURN_SUSTAINED"
+   ],
+   "confidence": 0.782,
+   "text": "Student 6 rotated the torso toward student -1 for 4.0 s (2.1 MAD, coverage 100%)",
+   "merged_n": 1,
+   "role_why": "",
+   "clip_path": "alerts\\ev0011.mp4",
+   "clip_t0": 267.9,
+   "clip_t1": 281.79,
+   "still_path": "alerts\\ev0011.jpg"
+  }
+ ]
+}

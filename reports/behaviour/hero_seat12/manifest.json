@@ -1,0 +1,45 @@
+{
+ "clip": "Seat No. 12 was seen taking a piece of paper from the desk.mkv",
+ "out_dir": "reports\\behaviour\\hero_seat12",
+ "n_events": 21,
+ "events_json": "reports\\behaviour\\hero_seat12\\events.json",
+ "annotated": "reports\\behaviour\\hero_seat12\\annotated.mp4",
+ "stills": [
+  "reports\\behaviour\\hero_seat12\\stills\\00_ev0018_LEAN_INTO_NEIGHBOUR.jpg",
+  "reports\\behaviour\\hero_seat12\\stills\\01_ev0017_PROXIMITY_PAIR.jpg",
+  "reports\\behaviour\\hero_seat12\\stills\\02_ev0001_PROXIMITY_PAIR.jpg",
+  "reports\\behaviour\\hero_seat12\\stills\\03_ev0016_GAZE_SHIFT_REPEATED.jpg",
+  "reports\\behaviour\\hero_seat12\\stills\\04_ev0002_HAND_CONCEALED.jpg",
+  "reports\\behaviour\\hero_seat12\\stills\\05_ev0014_HAND_TO_HEAD.jpg",
+  "reports\\behaviour\\hero_seat12\\stills\\06_ev0005_REACH_TO_NEIGHBOUR.jpg",
+  "reports\\behaviour\\hero_seat12\\stills\\07_ev0003_POSTURE_SHIFT_ABRUPT.jpg"
+ ],
+ "evidence_clips": 21,
+ "evidence_stills": 20,
+ "evidence_proof": true,
+ "timings_s": {
+  "pass_a_s": 0.0,
+  "pass_b_s": 0.99,
+  "evidence_s": 121.79,
+  "render_s": 23.56
+ },
+ "device": "0",
+ "proof_stats": {
+  "evidence": {
+   "clips": 21,
+   "device": "0",
+   "poses": 18232,
+   "objects_scanned": 9104,
+   "objects_drawn": 0
+  },
+  "annotated": {
+   "frames": 383,
+   "fps": 5.0,
+   "poses": 3697,
+   "objects_scanned": 1959,
+   "objects_drawn": 0,
+   "trails": 3455,
+   "device": "0"
+  }
+ }
+}

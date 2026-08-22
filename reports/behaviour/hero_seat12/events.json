@@ -1,0 +1,1011 @@
+{
+ "clip": "Seat No. 12 was seen taking a piece of paper from the desk.mkv",
+ "duration_s": 88.4,
+ "n_seats": 18,
+ "generated": "2026-08-22T22:19:04+00:00",
+ "rules": [
+  {
+   "name": "HAND_TO_HEAD",
+   "gaokao": [
+    10,
+    27
+   ],
+   "severity": "high",
+   "tier": "B",
+   "thr_mad": 2.0,
+   "min_hold_s": 2.0,
+   "refractory_s": 5.0,
+   "exit_frac": 0.6,
+   "why": "near wrist closes on the head -- phone-to-ear / earpiece check"
+  },
+  {
+   "name": "HAND_CONCEALED",
+   "gaokao": [
+    21,
+    22,
+    26
+   ],
+   "severity": "high",
+   "tier": "B",
+   "thr_mad": 2.0,
+   "min_hold_s": 3.0,
+   "refractory_s": 5.0,
+   "exit_frac": 0.6,
+   "why": "wrist below the hip line, or wrist confidence collapse while the torso stays confident"
+  },
+  {
+   "name": "HEAD_DOWN_SUSTAINED",
+   "gaokao": [
+    5
+   ],
+   "severity": "med",
+   "tier": "B",
+   "thr_mad": 2.5,
+   "min_hold_s": 4.0,
+   "refractory_s": 5.0,
+   "exit_frac": 0.6,
+   "why": "head pitch below own baseline -- the lap-check posture"
+  },
+  {
+   "name": "HEAD_TURN_SUSTAINED",
+   "gaokao": [
+    1,
+    2
+   ],
+   "severity": "med",
+   "tier": "A",
+   "thr_mad": 2.5,
+   "min_hold_s": 3.0,
+   "refractory_s": 5.0,
+   "exit_frac": 0.6,
+   "why": "unclipped head-turn score held away from own baseline"
+  },
+  {
+   "name": "TORSO_ROTATION",
+   "gaokao": [
+    9,
+    13
+   ],
+   "severity": "med",
+   "tier": "A",
+   "thr_mad": 2.0,
+   "min_hold_s": 3.0,
+   "refractory_s": 5.0,
+   "exit_frac": 0.6,
+   "why": "shoulder line narrows AND tilts together -- torso turned toward a neighbour"
+  },
+  {
+   "name": "LEAN_INTO_NEIGHBOUR",
+   "gaokao": [
+    6,
+    14
+   ],
+   "severity": "high",
+   "tier": "A",
+   "thr_mad": 2.5,
+   "min_hold_s": 2.0,
+   "refractory_s": 5.0,
+   "exit_frac": 0.6,
+   "why": "centroid displaced toward an occupied neighbouring seat"
+  },
+  {
+   "name": "REACH_TO_NEIGHBOUR",
+   "gaokao": [
+    23,
+    24
+   ],
+   "severity": "high",
+   "tier": "B",
+   "thr_mad": 2.5,
+   "min_hold_s": 1.0,
+   "refractory_s": 5.0,
+   "exit_frac": 0.6,
+   "why": "wrist extends horizontally toward the neighbour -- passing or receiving"
+  },
+  {
+   "name": "PROXIMITY_PAIR",
+   "gaokao": [
+    19,
+    20
+   ],
+   "severity": "med",
+   "tier": "A",
+   "thr_mad": 2.5,
+   "min_hold_s": 2.0,
+   "refractory_s": 5.0,
+   "exit_frac": 0.6,
+   "why": "inter-head distance below this pair's own baseline"
+  },
+  {
+   "name": "POSTURE_SHIFT_ABRUPT",
+   "gaokao": [
+    7,
+    17
+   ],
+   "severity": "low",
+   "tier": "B",
+   "thr_mad": 8.0,
+   "min_hold_s": 0.4,
+   "refractory_s": 3.0,
+   "exit_frac": 0.6,
+   "why": "centroid speed spike -- twisting to hide or retrieve something"
+  },
+  {
+   "name": "STAND_UP",
+   "gaokao": [
+    11
+   ],
+   "severity": "high",
+   "tier": "A",
+   "thr_mad": 3.0,
+   "min_hold_s": 2.0,
+   "refractory_s": 5.0,
+   "exit_frac": 0.6,
+   "why": "box height grows against seat pitch while the centroid rises"
+  }
+ ],
+ "dropped": {
+  "31-38 object identity": "the bundled phone detector fires 0.94 on a monitor and 0.50 on a cubicle wall while missing the candidate actually holding one, and clip 03 -- titled 'CCTV Mobile Usage' -- scores zero COCO phones. Tier 1 therefore never names an object, it detects the posture.",
+  "39-40 exam timing": "needs start/end bell metadata that the test clips do not carry.",
+  "41-42 acoustic": "Stream 3. There is no audio in this pass.",
+  "43 roster mismatch": "needs a registered seat roster; seats here are inferred from motion.",
+  "8 ceiling gaze": "no calibration target for an absolute gaze direction.",
+  "25 finger tapping": "below the resolution of 640x480 at 8 fps footage.",
+  "3 backward rotation": "needs both ears weak AND shoulder agreement; left out because no test clip contains it, and an untested rule is not a covered behaviour."
+ },
+ "quality": {
+  "n_events": 21,
+  "n_students": 18,
+  "duration_s": 88.4,
+  "events_per_student_minute": 0.792,
+  "by_pattern": {
+   "HAND_TO_HEAD": 5,
+   "PROXIMITY_PAIR": 3,
+   "REACH_TO_NEIGHBOUR": 3,
+   "GAZE_SHIFT_REPEATED": 3,
+   "HAND_CONCEALED": 2,
+   "POSTURE_SHIFT_ABRUPT": 2,
+   "SEAT_VACATED": 1,
+   "HEAD_DOWN_SUSTAINED": 1,
+   "LEAN_INTO_NEIGHBOUR": 1
+  },
+  "by_severity": {
+   "med": 8,
+   "high": 11,
+   "low": 2
+  },
+  "confidence": {
+   "median": 0.75,
+   "p90": 0.88,
+   "max": 0.985
+  },
+  "coverage_mean": 0.952,
+  "n_with_co_firing": 14,
+  "n_staff_downgraded": 0,
+  "warmup_s": 20.0,
+  "sig_hz": 5.0,
+  "cv2_available": true,
+  "accuracy": "not measured -- no frame-level ground truth exists for these clips"
+ },
+ "events": [
+  {
+   "id": "ev0001",
+   "pattern": "PROXIMITY_PAIR",
+   "gaokao": [
+    19,
+    20
+   ],
+   "tier": "A",
+   "sid": 10,
+   "seat_xy": [
+    770.86,
+    272.1
+   ],
+   "t0": 23.8,
+   "t1": 26.2,
+   "hold_s": 2.4,
+   "peak_t": 24.2,
+   "peak_f": 605,
+   "peak_dev": 8.17,
+   "thr_mad": 2.5,
+   "min_hold_s": 2.0,
+   "coverage": 1.0,
+   "severity": "med",
+   "attrs": {
+    "nn_sid": 12
+   },
+   "role": "student",
+   "co_firing": [
+    "HAND_CONCEALED",
+    "POSTURE_SHIFT_ABRUPT"
+   ],
+   "confidence": 0.88,
+   "text": "Student 10 and student 12 closed to an unusual distance (8.2 MAD, coverage 100%)",
+   "merged_n": 1,
+   "role_why": "",
+   "clip_path": "alerts\\ev0001.mp4",
+   "clip_t0": 14.2,
+   "clip_t1": 34.2,
+   "still_path": "alerts\\ev0001.jpg"
+  },
+  {
+   "id": "ev0002",
+   "pattern": "HAND_CONCEALED",
+   "gaokao": [
+    21,
+    22,
+    26
+   ],
+   "tier": "B",
+   "sid": 10,
+   "seat_xy": [
+    770.86,
+    272.1
+   ],
+   "t0": 25.2,
+   "t1": 28.4,
+   "hold_s": 3.2,
+   "peak_t": 26.4,
+   "peak_f": 660,
+   "peak_dev": 10.31,
+   "thr_mad": 2.0,
+   "min_hold_s": 3.0,
+   "coverage": 1.0,
+   "severity": "high",
+   "attrs": {
+    "branch": "below_hip",
+    "hands_vis": 2
+   },
+   "role": "student",
+   "co_firing": [
+    "POSTURE_SHIFT_ABRUPT",
+    "PROXIMITY_PAIR",
+    "REACH_TO_NEIGHBOUR"
+   ],
+   "confidence": 0.86,
+   "text": "Student 10 kept a hand below the hip line for 3.2 s (10.3 MAD, coverage 100%)",
+   "merged_n": 1,
+   "role_why": "",
+   "clip_path": "alerts\\ev0002.mp4",
+   "clip_t0": 16.4,
+   "clip_t1": 36.4,
+   "still_path": "alerts\\ev0002.jpg"
+  },
+  {
+   "id": "ev0003",
+   "pattern": "POSTURE_SHIFT_ABRUPT",
+   "gaokao": [
+    7,
+    17
+   ],
+   "tier": "B",
+   "sid": 10,
+   "seat_xy": [
+    770.86,
+    272.1
+   ],
+   "t0": 26.2,
+   "t1": 26.6,
+   "hold_s": 0.4,
+   "peak_t": 26.2,
+   "peak_f": 655,
+   "peak_dev": 12.67,
+   "thr_mad": 8.0,
+   "min_hold_s": 0.4,
+   "coverage": 1.0,
+   "severity": "low",
+   "attrs": {},
+   "role": "student",
+   "co_firing": [
+    "HAND_CONCEALED",
+    "PROXIMITY_PAIR"
+   ],
+   "confidence": 0.798,
+   "text": "Student 10 made an abrupt posture shift (12.7 MAD, coverage 100%)",
+   "merged_n": 1,
+   "role_why": "",
+   "clip_path": "alerts\\ev0003.mp4",
+   "clip_t0": 16.2,
+   "clip_t1": 36.2,
+   "still_path": "alerts\\ev0003.jpg"
+  },
+  {
+   "id": "ev0004",
+   "pattern": "SEAT_VACATED",
+   "gaokao": [
+    12
+   ],
+   "tier": "A",
+   "sid": 12,
+   "seat_xy": [
+    832.83,
+    198.69
+   ],
+   "t0": 28.0,
+   "t1": 45.0,
+   "hold_s": 17.0,
+   "peak_t": 28.0,
+   "peak_f": -1,
+   "peak_dev": 17.0,
+   "thr_mad": 10.0,
+   "min_hold_s": 10.0,
+   "coverage": 0.0,
+   "severity": "med",
+   "attrs": {
+    "gap_s": 17.0,
+    "obs_density": 0.667
+   },
+   "role": "student",
+   "co_firing": [],
+   "confidence": 0.468,
+   "text": "Seat 12 was unoccupied for 17.0 s after being established",
+   "merged_n": 1,
+   "role_why": "",
+   "clip_path": "alerts\\ev0004.mp4",
+   "clip_t0": 18.0,
+   "clip_t1": 38.0,
+   "still_path": null
+  },
+  {
+   "id": "ev0005",
+   "pattern": "REACH_TO_NEIGHBOUR",
+   "gaokao": [
+    23,
+    24
+   ],
+   "tier": "B",
+   "sid": 10,
+   "seat_xy": [
+    770.86,
+    272.1
+   ],
+   "t0": 28.2,
+   "t1": 30.0,
+   "hold_s": 1.8,
+   "peak_t": 28.2,
+   "peak_f": 705,
+   "peak_dev": 5.62,
+   "thr_mad": 2.5,
+   "min_hold_s": 1.0,
+   "coverage": 1.0,
+   "severity": "high",
+   "attrs": {
+    "nn_sid": 9
+   },
+   "role": "student",
+   "co_firing": [
+    "HAND_CONCEALED"
+   ],
+   "confidence": 0.845,
+   "text": "Student 10 triggered REACH_TO_NEIGHBOUR for 1.8 s (5.6 MAD, coverage 100%)",
+   "merged_n": 1,
+   "role_why": "",
+   "clip_path": "alerts\\ev0005.mp4",
+   "clip_t0": 18.2,
+   "clip_t1": 38.2,
+   "still_path": "alerts\\ev0005.jpg"
+  },
+  {
+   "id": "ev0006",
+   "pattern": "POSTURE_SHIFT_ABRUPT",
+   "gaokao": [
+    7,
+    17
+   ],
+   "tier": "B",
+   "sid": 15,
+   "seat_xy": [
+    38.21,
+    503.58
+   ],
+   "t0": 28.2,
+   "t1": 29.0,
+   "hold_s": 0.8,
+   "peak_t": 28.4,
+   "peak_f": 710,
+   "peak_dev": 30.72,
+   "thr_mad": 8.0,
+   "min_hold_s": 0.4,
+   "coverage": 1.0,
+   "severity": "low",
+   "attrs": {},
+   "role": "student",
+   "co_firing": [],
+   "confidence": 0.75,
+   "text": "Student 15 made an abrupt posture shift (30.7 MAD, coverage 100%)",
+   "merged_n": 1,
+   "role_why": "",
+   "clip_path": "alerts\\ev0006.mp4",
+   "clip_t0": 18.4,
+   "clip_t1": 38.4,
+   "still_path": "alerts\\ev0006.jpg"
+  },
+  {
+   "id": "ev0007",
+   "pattern": "HAND_CONCEALED",
+   "gaokao": [
+    21,
+    22,
+    26
+   ],
+   "tier": "B",
+   "sid": 8,
+   "seat_xy": [
+    629.23,
+    75.66
+   ],
+   "t0": 34.8,
+   "t1": 39.8,
+   "hold_s": 5.0,
+   "peak_t": 34.8,
+   "peak_f": 870,
+   "peak_dev": 2.04,
+   "thr_mad": 2.0,
+   "min_hold_s": 3.0,
+   "coverage": 1.0,
+   "severity": "high",
+   "attrs": {
+    "branch": "below_hip",
+    "hands_vis": 1
+   },
+   "role": "student",
+   "co_firing": [],
+   "confidence": 0.578,
+   "text": "Student 8 kept a hand below the hip line for 5.0 s (2.0 MAD, coverage 100%)",
+   "merged_n": 1,
+   "role_why": "",
+   "clip_path": "alerts\\ev0007.mp4",
+   "clip_t0": 24.8,
+   "clip_t1": 44.8,
+   "still_path": "alerts\\ev0007.jpg"
+  },
+  {
+   "id": "ev0008",
+   "pattern": "HAND_TO_HEAD",
+   "gaokao": [
+    10,
+    27
+   ],
+   "tier": "B",
+   "sid": 9,
+   "seat_xy": [
+    677.58,
+    363.12
+   ],
+   "t0": 46.0,
+   "t1": 48.0,
+   "hold_s": 2.0,
+   "peak_t": 46.6,
+   "peak_f": 1165,
+   "peak_dev": 3.97,
+   "thr_mad": 2.0,
+   "min_hold_s": 2.0,
+   "coverage": 1.0,
+   "severity": "high",
+   "attrs": {
+    "branch": "below_hip",
+    "hands_vis": 2
+   },
+   "role": "student",
+   "co_firing": [],
+   "confidence": 0.598,
+   "text": "Student 9 held a hand at head height for 2.0 s (4.0 MAD, coverage 100%)",
+   "merged_n": 1,
+   "role_why": "",
+   "clip_path": "alerts\\ev0008.mp4",
+   "clip_t0": 36.6,
+   "clip_t1": 56.6,
+   "still_path": "alerts\\ev0008.jpg"
+  },
+  {
+   "id": "ev0009",
+   "pattern": "PROXIMITY_PAIR",
+   "gaokao": [
+    19,
+    20
+   ],
+   "tier": "A",
+   "sid": 12,
+   "seat_xy": [
+    832.83,
+    198.69
+   ],
+   "t0": 49.8,
+   "t1": 54.0,
+   "hold_s": 4.2,
+   "peak_t": 49.8,
+   "peak_f": 1245,
+   "peak_dev": 7.56,
+   "thr_mad": 2.5,
+   "min_hold_s": 2.0,
+   "coverage": 1.0,
+   "severity": "med",
+   "attrs": {
+    "nn_sid": 11
+   },
+   "role": "student",
+   "co_firing": [],
+   "confidence": 0.75,
+   "text": "Student 12 and student 11 closed to an unusual distance (7.6 MAD, coverage 100%)",
+   "merged_n": 1,
+   "role_why": "",
+   "clip_path": "alerts\\ev0009.mp4",
+   "clip_t0": 39.8,
+   "clip_t1": 59.8,
+   "still_path": "alerts\\ev0009.jpg"
+  },
+  {
+   "id": "ev0010",
+   "pattern": "HAND_TO_HEAD",
+   "gaokao": [
+    10,
+    27
+   ],
+   "tier": "B",
+   "sid": 10,
+   "seat_xy": [
+    770.86,
+    272.1
+   ],
+   "t0": 58.0,
+   "t1": 60.4,
+   "hold_s": 2.4,
+   "peak_t": 58.6,
+   "peak_f": 1465,
+   "peak_dev": 2.88,
+   "thr_mad": 2.0,
+   "min_hold_s": 2.0,
+   "coverage": 1.0,
+   "severity": "high",
+   "attrs": {
+    "branch": "below_hip",
+    "hands_vis": 2
+   },
+   "role": "student",
+   "co_firing": [
+    "GAZE_SHIFT_REPEATED"
+   ],
+   "confidence": 0.685,
+   "text": "Student 10 held a hand at head height for 2.4 s (2.9 MAD, coverage 100%)",
+   "merged_n": 1,
+   "role_why": "",
+   "clip_path": "alerts\\ev0010.mp4",
+   "clip_t0": 48.6,
+   "clip_t1": 68.6,
+   "still_path": "alerts\\ev0010.jpg"
+  },
+  {
+   "id": "ev0011",
+   "pattern": "GAZE_SHIFT_REPEATED",
+   "gaokao": [
+    4
+   ],
+   "tier": "A",
+   "sid": 10,
+   "seat_xy": [
+    770.86,
+    272.1
+   ],
+   "t0": 58.6,
+   "t1": 61.8,
+   "hold_s": 3.2,
+   "peak_t": 61.8,
+   "peak_f": 1545,
+   "peak_dev": 3.0,
+   "thr_mad": 3.0,
+   "min_hold_s": 0.0,
+   "coverage": 1.0,
+   "severity": "med",
+   "attrs": {
+    "crossings": 3,
+    "window_s": 3.2
+   },
+   "role": "student",
+   "co_firing": [
+    "HAND_TO_HEAD"
+   ],
+   "confidence": 0.75,
+   "text": "Student 10 shifted gaze across its baseline 3 times in 3.2 s",
+   "merged_n": 1,
+   "role_why": "",
+   "clip_path": "alerts\\ev0011.mp4",
+   "clip_t0": 51.8,
+   "clip_t1": 71.8,
+   "still_path": "alerts\\ev0011.jpg"
+  },
+  {
+   "id": "ev0012",
+   "pattern": "GAZE_SHIFT_REPEATED",
+   "gaokao": [
+    4
+   ],
+   "tier": "A",
+   "sid": 14,
+   "seat_xy": [
+    895.22,
+    134.81
+   ],
+   "t0": 60.2,
+   "t1": 64.0,
+   "hold_s": 3.8,
+   "peak_t": 64.0,
+   "peak_f": 1600,
+   "peak_dev": 3.0,
+   "thr_mad": 3.0,
+   "min_hold_s": 0.0,
+   "coverage": 1.0,
+   "severity": "med",
+   "attrs": {
+    "crossings": 3,
+    "window_s": 3.8
+   },
+   "role": "student",
+   "co_firing": [],
+   "confidence": 0.625,
+   "text": "Student 14 shifted gaze across its baseline 3 times in 3.8 s",
+   "merged_n": 1,
+   "role_why": "",
+   "clip_path": "alerts\\ev0012.mp4",
+   "clip_t0": 54.0,
+   "clip_t1": 74.0,
+   "still_path": "alerts\\ev0012.jpg"
+  },
+  {
+   "id": "ev0013",
+   "pattern": "HAND_TO_HEAD",
+   "gaokao": [
+    10,
+    27
+   ],
+   "tier": "B",
+   "sid": 9,
+   "seat_xy": [
+    677.58,
+    363.12
+   ],
+   "t0": 67.6,
+   "t1": 70.0,
+   "hold_s": 2.4,
+   "peak_t": 67.6,
+   "peak_f": 1690,
+   "peak_dev": 2.41,
+   "thr_mad": 2.0,
+   "min_hold_s": 2.0,
+   "coverage": 1.0,
+   "severity": "high",
+   "attrs": {
+    "branch": "below_hip",
+    "hands_vis": 2
+   },
+   "role": "student",
+   "co_firing": [],
+   "confidence": 0.531,
+   "text": "Student 9 held a hand at head height for 2.4 s (2.4 MAD, coverage 100%)",
+   "merged_n": 1,
+   "role_why": "",
+   "clip_path": "alerts\\ev0013.mp4",
+   "clip_t0": 57.6,
+   "clip_t1": 77.6,
+   "still_path": "alerts\\ev0013.jpg"
+  },
+  {
+   "id": "ev0014",
+   "pattern": "HAND_TO_HEAD",
+   "gaokao": [
+    10,
+    27
+   ],
+   "tier": "B",
+   "sid": 5,
+   "seat_xy": [
+    524.75,
+    141.56
+   ],
+   "t0": 68.0,
+   "t1": 72.0,
+   "hold_s": 4.0,
+   "peak_t": 68.0,
+   "peak_f": 1700,
+   "peak_dev": 3.54,
+   "thr_mad": 2.0,
+   "min_hold_s": 2.0,
+   "coverage": 1.0,
+   "severity": "high",
+   "attrs": {
+    "branch": "below_hip",
+    "hands_vis": 1
+   },
+   "role": "student",
+   "co_firing": [
+    "HEAD_DOWN_SUSTAINED"
+   ],
+   "confidence": 0.846,
+   "text": "Student 5 held a hand at head height for 4.0 s (3.5 MAD, coverage 100%)",
+   "merged_n": 1,
+   "role_why": "",
+   "clip_path": "alerts\\ev0014.mp4",
+   "clip_t0": 58.0,
+   "clip_t1": 78.0,
+   "still_path": "alerts\\ev0014.jpg"
+  },
+  {
+   "id": "ev0015",
+   "pattern": "HEAD_DOWN_SUSTAINED",
+   "gaokao": [
+    5
+   ],
+   "tier": "B",
+   "sid": 5,
+   "seat_xy": [
+    524.75,
+    141.56
+   ],
+   "t0": 68.0,
+   "t1": 72.0,
+   "hold_s": 4.0,
+   "peak_t": 69.0,
+   "peak_f": 1725,
+   "peak_dev": 9.36,
+   "thr_mad": 2.5,
+   "min_hold_s": 4.0,
+   "coverage": 1.0,
+   "severity": "med",
+   "attrs": {},
+   "role": "student",
+   "co_firing": [
+    "HAND_TO_HEAD"
+   ],
+   "confidence": 0.725,
+   "text": "Student 5 looked down for 4.0 s (9.4 MAD, coverage 100%)",
+   "merged_n": 1,
+   "role_why": "",
+   "clip_path": "alerts\\ev0015.mp4",
+   "clip_t0": 59.0,
+   "clip_t1": 79.0,
+   "still_path": "alerts\\ev0015.jpg"
+  },
+  {
+   "id": "ev0016",
+   "pattern": "GAZE_SHIFT_REPEATED",
+   "gaokao": [
+    4
+   ],
+   "tier": "A",
+   "sid": 9,
+   "seat_xy": [
+    677.58,
+    363.12
+   ],
+   "t0": 72.2,
+   "t1": 75.6,
+   "hold_s": 3.4,
+   "peak_t": 75.6,
+   "peak_f": 1890,
+   "peak_dev": 3.0,
+   "thr_mad": 3.0,
+   "min_hold_s": 0.0,
+   "coverage": 1.0,
+   "severity": "med",
+   "attrs": {
+    "crossings": 3,
+    "window_s": 3.4
+   },
+   "role": "student",
+   "co_firing": [
+    "LEAN_INTO_NEIGHBOUR",
+    "PROXIMITY_PAIR",
+    "REACH_TO_NEIGHBOUR"
+   ],
+   "confidence": 0.875,
+   "text": "Student 9 shifted gaze across its baseline 3 times in 3.4 s",
+   "merged_n": 1,
+   "role_why": "",
+   "clip_path": "alerts\\ev0016.mp4",
+   "clip_t0": 65.6,
+   "clip_t1": 85.6,
+   "still_path": "alerts\\ev0016.jpg"
+  },
+  {
+   "id": "ev0017",
+   "pattern": "PROXIMITY_PAIR",
+   "gaokao": [
+    19,
+    20
+   ],
+   "tier": "A",
+   "sid": 9,
+   "seat_xy": [
+    677.58,
+    363.12
+   ],
+   "t0": 72.4,
+   "t1": 76.4,
+   "hold_s": 4.0,
+   "peak_t": 73.4,
+   "peak_f": 1835,
+   "peak_dev": 4.64,
+   "thr_mad": 2.5,
+   "min_hold_s": 2.0,
+   "coverage": 1.0,
+   "severity": "med",
+   "attrs": {
+    "nn_sid": 10
+   },
+   "role": "student",
+   "co_firing": [
+    "GAZE_SHIFT_REPEATED",
+    "LEAN_INTO_NEIGHBOUR",
+    "REACH_TO_NEIGHBOUR"
+   ],
+   "confidence": 0.982,
+   "text": "Student 9 and student 10 closed to an unusual distance (4.6 MAD, coverage 100%)",
+   "merged_n": 1,
+   "role_why": "",
+   "clip_path": "alerts\\ev0017.mp4",
+   "clip_t0": 63.4,
+   "clip_t1": 83.4,
+   "still_path": "alerts\\ev0017.jpg"
+  },
+  {
+   "id": "ev0018",
+   "pattern": "LEAN_INTO_NEIGHBOUR",
+   "gaokao": [
+    6,
+    14
+   ],
+   "tier": "A",
+   "sid": 9,
+   "seat_xy": [
+    677.58,
+    363.12
+   ],
+   "t0": 72.6,
+   "t1": 76.4,
+   "hold_s": 3.8,
+   "peak_t": 74.8,
+   "peak_f": 1870,
+   "peak_dev": 9.29,
+   "thr_mad": 2.5,
+   "min_hold_s": 2.0,
+   "coverage": 1.0,
+   "severity": "high",
+   "attrs": {
+    "nn_sid": 10
+   },
+   "role": "student",
+   "co_firing": [
+    "GAZE_SHIFT_REPEATED",
+    "PROXIMITY_PAIR",
+    "REACH_TO_NEIGHBOUR"
+   ],
+   "confidence": 0.985,
+   "text": "Student 9 leaned toward student 10 for 3.8 s (9.3 MAD, coverage 100%)",
+   "merged_n": 1,
+   "role_why": "",
+   "clip_path": "alerts\\ev0018.mp4",
+   "clip_t0": 64.8,
+   "clip_t1": 84.8,
+   "still_path": "alerts\\ev0018.jpg"
+  },
+  {
+   "id": "ev0019",
+   "pattern": "HAND_TO_HEAD",
+   "gaokao": [
+    10,
+    27
+   ],
+   "tier": "B",
+   "sid": 10,
+   "seat_xy": [
+    770.86,
+    272.1
+   ],
+   "t0": 73.6,
+   "t1": 76.4,
+   "hold_s": 2.8,
+   "peak_t": 74.6,
+   "peak_f": 1865,
+   "peak_dev": 3.12,
+   "thr_mad": 2.0,
+   "min_hold_s": 2.0,
+   "coverage": 1.0,
+   "severity": "high",
+   "attrs": {
+    "branch": "below_hip",
+    "hands_vis": 2
+   },
+   "role": "student",
+   "co_firing": [
+    "REACH_TO_NEIGHBOUR"
+   ],
+   "confidence": 0.73,
+   "text": "Student 10 held a hand at head height for 2.8 s (3.1 MAD, coverage 100%)",
+   "merged_n": 1,
+   "role_why": "",
+   "clip_path": "alerts\\ev0019.mp4",
+   "clip_t0": 64.6,
+   "clip_t1": 84.6,
+   "still_path": "alerts\\ev0019.jpg"
+  },
+  {
+   "id": "ev0020",
+   "pattern": "REACH_TO_NEIGHBOUR",
+   "gaokao": [
+    23,
+    24
+   ],
+   "tier": "B",
+   "sid": 10,
+   "seat_xy": [
+    770.86,
+    272.1
+   ],
+   "t0": 73.6,
+   "t1": 74.6,
+   "hold_s": 1.0,
+   "peak_t": 73.8,
+   "peak_f": 1845,
+   "peak_dev": 3.71,
+   "thr_mad": 2.5,
+   "min_hold_s": 1.0,
+   "coverage": 1.0,
+   "severity": "high",
+   "attrs": {
+    "nn_sid": 12
+   },
+   "role": "student",
+   "co_firing": [
+    "HAND_TO_HEAD"
+   ],
+   "confidence": 0.661,
+   "text": "Student 10 triggered REACH_TO_NEIGHBOUR for 1.0 s (3.7 MAD, coverage 100%)",
+   "merged_n": 1,
+   "role_why": "",
+   "clip_path": "alerts\\ev0020.mp4",
+   "clip_t0": 63.8,
+   "clip_t1": 83.8,
+   "still_path": "alerts\\ev0020.jpg"
+  },
+  {
+   "id": "ev0021",
+   "pattern": "REACH_TO_NEIGHBOUR",
+   "gaokao": [
+    23,
+    24
+   ],
+   "tier": "B",
+   "sid": 9,
+   "seat_xy": [
+    677.58,
+    363.12
+   ],
+   "t0": 75.2,
+   "t1": 76.4,
+   "hold_s": 1.2,
+   "peak_t": 75.2,
+   "peak_f": 1880,
+   "peak_dev": 3.16,
+   "thr_mad": 2.5,
+   "min_hold_s": 1.0,
+   "coverage": 1.0,
+   "severity": "high",
+   "attrs": {
+    "nn_sid": 10
+   },
+   "role": "student",
+   "co_firing": [
+    "GAZE_SHIFT_REPEATED",
+    "LEAN_INTO_NEIGHBOUR",
+    "PROXIMITY_PAIR"
+   ],
+   "confidence": 0.788,
+   "text": "Student 9 triggered REACH_TO_NEIGHBOUR for 1.2 s (3.2 MAD, coverage 100%)",
+   "merged_n": 1,
+   "role_why": "",
+   "clip_path": "alerts\\ev0021.mp4",
+   "clip_t0": 65.2,
+   "clip_t1": 85.2,
+   "still_path": "alerts\\ev0021.jpg"
+  }
+ ]
+}

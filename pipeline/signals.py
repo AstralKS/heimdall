@@ -68,6 +68,13 @@ WRIST_VIS = 0.5                          # `hands_vis` counts wrists above this.
 SIG_HZ = 5.0                             # 5 Hz resolves a 1 s gesture in 5 samples and still lets
                                          # the slowest clip (8 fps) contribute 4 Hz honestly.
 MAX_GAP_SAMPLES = 2                      # speed across a longer gap is a guess, so it is null
+MIN_GAP_SAMPLES = 0.5                    # ...and BELOW this it is not motion at all: two rows for
+                                         # one (sid, frame) means two boxes took the same id, so dt
+                                         # is 0 and any velocity is a division artefact. Measured:
+                                         # c01_phone has 2 such collisions (sid 2, frames 1755/1765)
+                                         # and they produced speed = 402726 pitch/s -> |z| = 6.7e6,
+                                         # which would have made every MAD-unit speed threshold
+                                         # meaningless. See sid_frame_collisions in meta.
 BAD_STD = 40.0                           # a decoded frame flatter than this is the decoder bug in
                                          # measurement 3, not a dark room (healthy frames: 74-85)
 
@@ -357,11 +364,14 @@ def scan(path: str, sig_hz: float = SIG_HZ, weights: str = "yolo11n-pose.pt", im
     for idxs in per_sid.values():
         idxs.sort(key=lambda i: rows[i]["t"])
         for a, b_ in zip(idxs, idxs[1:]):
-            gap = (rows[b_]["t"] - rows[a]["t"]) / dt_s
-            if gap <= MAX_GAP_SAMPLES + 1e-6:
+            dt = rows[b_]["t"] - rows[a]["t"]
+            gap = dt / dt_s
+            if MIN_GAP_SAMPLES <= gap <= MAX_GAP_SAMPLES + 1e-6:
                 rows[b_]["speed"] = float(np.linalg.norm(rows[b_]["_ref_c"] - rows[a]["_ref_c"])
-                                          / pitch / max(rows[b_]["t"] - rows[a]["t"], 1e-6))
-            # else: leave None. A jump across a 3 s dropout is not a measured velocity.
+                                          / pitch / dt)
+            # else: leave None. A jump across a 3 s dropout is not a measured velocity, and a jump
+            # across dt = 0 (two boxes, one sid) is not a velocity at all -- the old
+            # `max(dt, 1e-6)` guard turned that zero into a division by a microsecond instead.
 
     # ---- per-track diagnostics: correlate.py's staff heuristic reads these
     tracks: dict[str, dict] = {}
@@ -395,6 +405,14 @@ def scan(path: str, sig_hz: float = SIG_HZ, weights: str = "yolo11n-pose.pt", im
     sid_t: dict[int, list[float]] = {}
     for r_ in rows:
         sid_t.setdefault(r_["sid"], []).append(r_["t"])
+    # Two rows for one (sid, frame) means two boxes were assigned the same Student_ID in a single
+    # frame. That directly contradicts the persistent-identity requirement, so it is COUNTED here
+    # rather than silently deduplicated -- pass B calls dedupe_sid_frame() and reports the number.
+    slots: dict[tuple[int, int], int] = {}
+    for r_ in rows:
+        k_ = (int(r_["sid"]), int(r_["f"]))
+        slots[k_] = slots.get(k_, 0) + 1
+    n_collide = sum(v - 1 for v in slots.values() if v > 1)
     meta = {
         "file": Path(path).name, "path": path, "size": size, "fps": round(fps, 3),
         "n_frames": n_frames, "duration_s": round(duration_s, 2),
@@ -419,6 +437,7 @@ def scan(path: str, sig_hz: float = SIG_HZ, weights: str = "yolo11n-pose.pt", im
         "weights": weights, "imgsz": imgsz, "conf": conf, "stabilize": bool(stabilize),
         "tracker": tracker, "max_s": max_s,
         "seek_fix_applied": True, "leading_bad_frames": bad_lead,
+        "sid_frame_collisions": n_collide,
         "n_rows": len(rows), "generated_by": "pipeline/signals.py",
     }
     return rows, meta
@@ -459,6 +478,36 @@ def read_signals(out_dir: str) -> tuple[list[dict], dict]:
         encoding="utf-8").splitlines() if ln.strip()]
     meta = json.loads((d / "signals_meta.json").read_text(encoding="utf-8"))
     return rows, meta
+
+
+def dedupe_sid_frame(rows: list[dict]) -> tuple[list[dict], int]:
+    """Collapse (sid, frame) collisions, keeping the higher-confidence row. -> (rows, n_dropped)
+
+    Two boxes holding one Student_ID in a single frame is a detector/tracker defect, not a posture,
+    and it corrupts anything computed across consecutive samples: on c01_phone the two collisions at
+    frames 1755/1765 gave dt = 0 and speed = 402726 pitch/s (|z| = 6.7e6). scan() now nulls speed
+    across a sub-sample gap, but the cached pass A output predates that, and a duplicate row would
+    still double-weight that student in every baseline window. Keeping the higher-confidence row is
+    the same tie-break the overlay's duplicate suppression uses.
+
+    This is a separate function, and returns its drop count, because pass B must be able to REPORT
+    the defect. A silent dedupe inside read_signals() would hide a stated requirement violation.
+    """
+    best: dict[tuple[int, int], dict] = {}
+    dropped = 0
+    for r in rows:
+        k = (int(r["sid"]), int(r["f"]))
+        prev = best.get(k)
+        if prev is None:
+            best[k] = r
+            continue
+        dropped += 1
+        if float(r.get("conf") or 0.0) > float(prev.get("conf") or 0.0):
+            best[k] = r
+    if not dropped:
+        return rows, 0
+    out = sorted(best.values(), key=lambda r: (float(r["t"]), int(r["sid"])))
+    return out, dropped
 
 
 def coverage_report(rows: list[dict], meta: dict) -> dict:
