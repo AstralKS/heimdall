@@ -1,0 +1,569 @@
+{
+ "imgsz": 1280,
+ "n_sampled": 36,
+ "clips": [
+  {
+   "file": "01.Candidate was found using a mobile phone in the examination hall..mkv",
+   "size": [
+    1280,
+    720
+   ],
+   "fps": 25.0,
+   "n_frames": 3282,
+   "dur_s": 131.3,
+   "sampled": 36,
+   "persons_per_frame": {
+    "mean": 2.0,
+    "max": 3,
+    "min": 0
+   },
+   "person_h_px": {
+    "p5": 123.369,
+    "p50": 257.133,
+    "p95": 355.369
+   },
+   "n_person_obs": 72,
+   "kp_conf_median": {
+    "nose": 0.408,
+    "l_eye": 0.374,
+    "r_eye": 0.075,
+    "l_ear": 0.914,
+    "r_ear": 0.24,
+    "l_sho": 0.985,
+    "r_sho": 0.925,
+    "l_wri": 0.83,
+    "r_wri": 0.468,
+    "l_hip": 0.921,
+    "r_hip": 0.867
+   },
+   "kp_frac_above_0.5": {
+    "nose": 0.389,
+    "l_eye": 0.375,
+    "r_eye": 0.319,
+    "l_ear": 0.722,
+    "r_ear": 0.333,
+    "l_sho": 1.0,
+    "r_sho": 0.986,
+    "l_wri": 0.847,
+    "r_wri": 0.472,
+    "l_hip": 0.958,
+    "r_hip": 0.944
+   },
+   "head_dir": {
+    "?": 0.014,
+    "FWD": 0.069,
+    "LEFT": 0.653,
+    "RIGHT": 0.264
+   },
+   "head_unknown_frac": 0.014,
+   "yaw_abs": {
+    "p5": 0.132,
+    "p50": 1.364,
+    "p95": 1.6
+   },
+   "down": {
+    "p5": -1.077,
+    "p50": 0.0,
+    "p95": 0.136
+   },
+   "n_cues_median": 1.0,
+   "coco_phone_hits": 1,
+   "coco_phone_examples": [
+    {
+     "f": 164,
+     "conf": 0.196,
+     "px": [
+      50,
+      32
+     ]
+    }
+   ],
+   "coco_book_hits": 0,
+   "pose_latency_s": {
+    "median": 0.245,
+    "p95": 0.296
+   }
+  },
+  {
+   "file": "02.Candidate was found using a mobile phone in the examination hall..mkv",
+   "size": [
+    1280,
+    720
+   ],
+   "fps": 25.0,
+   "n_frames": 5304,
+   "dur_s": 212.2,
+   "sampled": 36,
+   "persons_per_frame": {
+    "mean": 2.53,
+    "max": 5,
+    "min": 0
+   },
+   "person_h_px": {
+    "p5": 179.034,
+    "p50": 267.874,
+    "p95": 362.289
+   },
+   "n_person_obs": 91,
+   "kp_conf_median": {
+    "nose": 0.882,
+    "l_eye": 0.565,
+    "r_eye": 0.442,
+    "l_ear": 0.592,
+    "r_ear": 0.706,
+    "l_sho": 0.991,
+    "r_sho": 0.966,
+    "l_wri": 0.913,
+    "r_wri": 0.754,
+    "l_hip": 0.972,
+    "r_hip": 0.957
+   },
+   "kp_frac_above_0.5": {
+    "nose": 0.725,
+    "l_eye": 0.582,
+    "r_eye": 0.407,
+    "l_ear": 0.527,
+    "r_ear": 0.516,
+    "l_sho": 0.978,
+    "r_sho": 0.989,
+    "l_wri": 0.879,
+    "r_wri": 0.78,
+    "l_hip": 0.967,
+    "r_hip": 0.967
+   },
+   "head_dir": {
+    "FWD": 0.033,
+    "LEFT": 0.484,
+    "RIGHT": 0.484
+   },
+   "head_unknown_frac": 0.0,
+   "yaw_abs": {
+    "p5": 0.748,
+    "p50": 1.6,
+    "p95": 1.6
+   },
+   "down": {
+    "p5": -1.986,
+    "p50": 0.0,
+    "p95": 2.456
+   },
+   "n_cues_median": 2.0,
+   "coco_phone_hits": 12,
+   "coco_phone_examples": [
+    {
+     "f": 1083,
+     "conf": 0.663,
+     "px": [
+      30,
+      32
+     ]
+    },
+    {
+     "f": 1083,
+     "conf": 0.486,
+     "px": [
+      45,
+      31
+     ]
+    },
+    {
+     "f": 2720,
+     "conf": 0.216,
+     "px": [
+      25,
+      14
+     ]
+    },
+    {
+     "f": 2856,
+     "conf": 0.225,
+     "px": [
+      35,
+      15
+     ]
+    },
+    {
+     "f": 2992,
+     "conf": 0.26,
+     "px": [
+      37,
+      16
+     ]
+    },
+    {
+     "f": 3265,
+     "conf": 0.151,
+     "px": [
+      29,
+      17
+     ]
+    }
+   ],
+   "coco_book_hits": 2,
+   "pose_latency_s": {
+    "median": 0.208,
+    "p95": 0.239
+   }
+  },
+  {
+   "file": "03.CCTV Mobile Usage.mkv",
+   "size": [
+    1280,
+    720
+   ],
+   "fps": 12.08,
+   "n_frames": 3405,
+   "dur_s": 281.8,
+   "sampled": 36,
+   "persons_per_frame": {
+    "mean": 1.28,
+    "max": 3,
+    "min": 1
+   },
+   "person_h_px": {
+    "p5": 100.01,
+    "p50": 342.84,
+    "p95": 413.865
+   },
+   "n_person_obs": 46,
+   "kp_conf_median": {
+    "nose": 0.974,
+    "l_eye": 0.979,
+    "r_eye": 0.543,
+    "l_ear": 0.982,
+    "r_ear": 0.033,
+    "l_sho": 0.994,
+    "r_sho": 0.987,
+    "l_wri": 0.966,
+    "r_wri": 0.939,
+    "l_hip": 0.977,
+    "r_hip": 0.973
+   },
+   "kp_frac_above_0.5": {
+    "nose": 0.935,
+    "l_eye": 0.935,
+    "r_eye": 0.63,
+    "l_ear": 0.935,
+    "r_ear": 0.043,
+    "l_sho": 0.978,
+    "r_sho": 0.978,
+    "l_wri": 0.935,
+    "r_wri": 0.913,
+    "l_hip": 0.957,
+    "r_hip": 0.957
+   },
+   "head_dir": {
+    "?": 0.043,
+    "DOWN": 0.022,
+    "FWD": 0.043,
+    "LEFT": 0.891
+   },
+   "head_unknown_frac": 0.043,
+   "yaw_abs": {
+    "p5": 0.213,
+    "p50": 1.6,
+    "p95": 1.6
+   },
+   "down": {
+    "p5": -0.564,
+    "p50": -0.004,
+    "p95": 1.265
+   },
+   "n_cues_median": 3.0,
+   "coco_phone_hits": 0,
+   "coco_phone_examples": [],
+   "coco_book_hits": 2,
+   "pose_latency_s": {
+    "median": 0.242,
+    "p95": 0.275
+   }
+  },
+  {
+   "file": "04.CCTV Candidate Talking.mkv",
+   "size": [
+    640,
+    480
+   ],
+   "fps": 8.0,
+   "n_frames": 1145,
+   "dur_s": 143.1,
+   "sampled": 36,
+   "persons_per_frame": {
+    "mean": 6.47,
+    "max": 10,
+    "min": 4
+   },
+   "person_h_px": {
+    "p5": 89.979,
+    "p50": 181.402,
+    "p95": 280.477
+   },
+   "n_person_obs": 233,
+   "kp_conf_median": {
+    "nose": 0.637,
+    "l_eye": 0.221,
+    "r_eye": 0.36,
+    "l_ear": 0.608,
+    "r_ear": 0.625,
+    "l_sho": 0.974,
+    "r_sho": 0.983,
+    "l_wri": 0.614,
+    "r_wri": 0.761,
+    "l_hip": 0.851,
+    "r_hip": 0.892
+   },
+   "kp_frac_above_0.5": {
+    "nose": 0.545,
+    "l_eye": 0.494,
+    "r_eye": 0.382,
+    "l_ear": 0.579,
+    "r_ear": 0.558,
+    "l_sho": 0.88,
+    "r_sho": 0.914,
+    "l_wri": 0.609,
+    "r_wri": 0.751,
+    "l_hip": 0.76,
+    "r_hip": 0.768
+   },
+   "head_dir": {
+    "?": 0.017,
+    "DOWN": 0.056,
+    "FWD": 0.253,
+    "LEFT": 0.33,
+    "RIGHT": 0.343
+   },
+   "head_unknown_frac": 0.017,
+   "yaw_abs": {
+    "p5": 0.046,
+    "p50": 0.975,
+    "p95": 1.6
+   },
+   "down": {
+    "p5": -0.953,
+    "p50": 0.0,
+    "p95": 1.376
+   },
+   "n_cues_median": 2.0,
+   "coco_phone_hits": 0,
+   "coco_phone_examples": [],
+   "coco_book_hits": 3,
+   "pose_latency_s": {
+    "median": 0.275,
+    "p95": 0.351
+   }
+  },
+  {
+   "file": "Seat No. 12 was seen taking a piece of paper from the desk.mkv",
+   "size": [
+    1280,
+    720
+   ],
+   "fps": 25.0,
+   "n_frames": 2210,
+   "dur_s": 88.4,
+   "sampled": 36,
+   "persons_per_frame": {
+    "mean": 10.53,
+    "max": 13,
+    "min": 8
+   },
+   "person_h_px": {
+    "p5": 98.776,
+    "p50": 173.294,
+    "p95": 358.164
+   },
+   "n_person_obs": 379,
+   "kp_conf_median": {
+    "nose": 0.8,
+    "l_eye": 0.447,
+    "r_eye": 0.864,
+    "l_ear": 0.043,
+    "r_ear": 0.923,
+    "l_sho": 0.959,
+    "r_sho": 0.966,
+    "l_wri": 0.7,
+    "r_wri": 0.594,
+    "l_hip": 0.848,
+    "r_hip": 0.812
+   },
+   "kp_frac_above_0.5": {
+    "nose": 0.723,
+    "l_eye": 0.427,
+    "r_eye": 0.599,
+    "l_ear": 0.309,
+    "r_ear": 0.689,
+    "l_sho": 0.905,
+    "r_sho": 0.992,
+    "l_wri": 0.599,
+    "r_wri": 0.631,
+    "l_hip": 0.683,
+    "r_hip": 0.892
+   },
+   "head_dir": {
+    "?": 0.016,
+    "FWD": 0.047,
+    "LEFT": 0.29,
+    "RIGHT": 0.646
+   },
+   "head_unknown_frac": 0.016,
+   "yaw_abs": {
+    "p5": 0.41,
+    "p50": 1.6,
+    "p95": 1.6
+   },
+   "down": {
+    "p5": -1.846,
+    "p50": -0.115,
+    "p95": 0.341
+   },
+   "n_cues_median": 2.0,
+   "coco_phone_hits": 2,
+   "coco_phone_examples": [
+    {
+     "f": 735,
+     "conf": 0.21,
+     "px": [
+      26,
+      12
+     ]
+    },
+    {
+     "f": 1758,
+     "conf": 0.24,
+     "px": [
+      26,
+      12
+     ]
+    }
+   ],
+   "coco_book_hits": 0,
+   "pose_latency_s": {
+    "median": 0.23,
+    "p95": 0.303
+   }
+  },
+  {
+   "file": "During the exam, the candidates exchanged their seats with each other.-001.mp4",
+   "size": [
+    1280,
+    720
+   ],
+   "fps": 22.0,
+   "n_frames": 177365,
+   "dur_s": 8061.9,
+   "sampled": 36,
+   "persons_per_frame": {
+    "mean": 6.75,
+    "max": 11,
+    "min": 4
+   },
+   "person_h_px": {
+    "p5": 88.549,
+    "p50": 194.335,
+    "p95": 290.911
+   },
+   "n_person_obs": 243,
+   "kp_conf_median": {
+    "nose": 0.28,
+    "l_eye": 0.282,
+    "r_eye": 0.041,
+    "l_ear": 0.919,
+    "r_ear": 0.287,
+    "l_sho": 0.982,
+    "r_sho": 0.95,
+    "l_wri": 0.729,
+    "r_wri": 0.478,
+    "l_hip": 0.914,
+    "r_hip": 0.839
+   },
+   "kp_frac_above_0.5": {
+    "nose": 0.325,
+    "l_eye": 0.226,
+    "r_eye": 0.235,
+    "l_ear": 0.7,
+    "r_ear": 0.37,
+    "l_sho": 0.934,
+    "r_sho": 0.934,
+    "l_wri": 0.704,
+    "r_wri": 0.477,
+    "l_hip": 0.885,
+    "r_hip": 0.893
+   },
+   "head_dir": {
+    "?": 0.016,
+    "DOWN": 0.004,
+    "FWD": 0.086,
+    "LEFT": 0.63,
+    "RIGHT": 0.263
+   },
+   "head_unknown_frac": 0.016,
+   "yaw_abs": {
+    "p5": 0.352,
+    "p50": 1.273,
+    "p95": 1.6
+   },
+   "down": {
+    "p5": -2.698,
+    "p50": 0.0,
+    "p95": 0.289
+   },
+   "n_cues_median": 1.0,
+   "coco_phone_hits": 20,
+   "coco_phone_examples": [
+    {
+     "f": 8868,
+     "conf": 0.677,
+     "px": [
+      27,
+      64
+     ]
+    },
+    {
+     "f": 8868,
+     "conf": 0.221,
+     "px": [
+      36,
+      19
+     ]
+    },
+    {
+     "f": 45354,
+     "conf": 0.534,
+     "px": [
+      25,
+      20
+     ]
+    },
+    {
+     "f": 49915,
+     "conf": 0.517,
+     "px": [
+      25,
+      21
+     ]
+    },
+    {
+     "f": 54476,
+     "conf": 0.574,
+     "px": [
+      25,
+      20
+     ]
+    },
+    {
+     "f": 59037,
+     "conf": 0.588,
+     "px": [
+      26,
+      18
+     ]
+    }
+   ],
+   "coco_book_hits": 0,
+   "pose_latency_s": {
+    "median": 0.225,
+    "p95": 0.26
+   }
+  }
+ ]
+}

@@ -1,0 +1,148 @@
+pass A: 5 clip(s) at imgsz=960 sig_hz=5.0
+
+=== hero_seat12  Seat No. 12 was seen taking a piece of paper from the desk.mkv
+    f195/2210 t=   7.8s dets=8 (0.42s/frame)
+    f395/2210 t=  15.8s dets=9 (0.41s/frame)
+    f595/2210 t=  23.8s dets=10 (0.41s/frame)
+    f795/2210 t=  31.8s dets=8 (0.41s/frame)
+    f995/2210 t=  39.8s dets=8 (0.40s/frame)
+    f1195/2210 t=  47.8s dets=9 (0.40s/frame)
+    f1395/2210 t=  55.8s dets=12 (0.40s/frame)
+    f1595/2210 t=  63.8s dets=9 (0.37s/frame)
+    f1795/2210 t=  71.8s dets=10 (0.14s/frame)
+    88.4s [1280, 720] @25.0fps -> 383 frames / 3489 rows in 1.9 min (0.14s/frame)
+    seats 18 peak 12 pitch 120.16px | switch_rate 0.0846 collisions 0 seats/peak 1.5 | lead_bad 22 | warmup 20.0s
+    occupancy 0.506 | head_dir {'?': 0.014, 'FWD': 0.015, 'LEFT': 0.368, 'RIGHT': 0.603} | hands {'0': 0.229, '1': 0.452, '2': 0.32}
+    null: sho_w 0.13 torso 0.337 wr_head 0.535 wl_head 0.4 yaw_raw 0.014
+
+=== c04_talking  04.CCTV Candidate Talking.mkv
+    f78/1145 t=   9.8s dets=4 (0.17s/frame)
+    f158/1145 t=  19.8s dets=5 (0.17s/frame)
+    f238/1145 t=  29.8s dets=6 (0.17s/frame)
+    f318/1145 t=  39.8s dets=5 (0.17s/frame)
+    f398/1145 t=  49.8s dets=6 (0.17s/frame)
+    f478/1145 t=  59.8s dets=8 (0.17s/frame)
+    f558/1145 t=  69.8s dets=7 (0.17s/frame)
+    f638/1145 t=  79.8s dets=4 (0.17s/frame)
+    f718/1145 t=  89.8s dets=4 (0.17s/frame)
+    f798/1145 t=  99.8s dets=6 (0.17s/frame)
+    f878/1145 t= 109.8s dets=5 (0.17s/frame)
+    f958/1145 t= 119.8s dets=6 (0.17s/frame)
+    f1038/1145 t= 129.8s dets=6 (0.17s/frame)
+    f1118/1145 t= 139.8s dets=6 (0.17s/frame)
+    143.12s [640, 480] @8.0fps -> 573 frames / 3210 rows in 1.7 min (0.17s/frame)
+    seats 12 peak 8 pitch 126.49px | switch_rate 0.148 collisions 0 seats/peak 1.5 | lead_bad 0 | warmup 20.0s
+    occupancy 0.467 | head_dir {'?': 0.014, 'DOWN': 0.079, 'FWD': 0.286, 'LEFT': 0.297, 'RIGHT': 0.323} | hands {'0': 0.195, '1': 0.207, '2': 0.598}
+    null: sho_w 0.107 torso 0.181 wr_head 0.253 wl_head 0.346 yaw_raw 0.014
+
+=== c01_phone  01.Candidate was found using a mobile phone in the examination hall..mkv
+    f195/3282 t=   7.8s dets=4 (0.14s/frame)
+    f395/3282 t=  15.8s dets=3 (0.14s/frame)
+    f595/3282 t=  23.8s dets=3 (0.14s/frame)
+    f795/3282 t=  31.8s dets=2 (0.14s/frame)
+    f995/3282 t=  39.8s dets=2 (0.14s/frame)
+    f1195/3282 t=  47.8s dets=3 (0.14s/frame)
+    f1395/3282 t=  55.8s dets=2 (0.14s/frame)
+    f1595/3282 t=  63.8s dets=2 (0.14s/frame)
+    f1795/3282 t=  71.8s dets=1 (0.14s/frame)
+    f1995/3282 t=  79.8s dets=1 (0.14s/frame)
+    f2195/3282 t=  87.8s dets=0 (0.14s/frame)
+    f2395/3282 t=  95.8s dets=2 (0.14s/frame)
+    f2595/3282 t= 103.8s dets=2 (0.14s/frame)
+    f2795/3282 t= 111.8s dets=2 (0.14s/frame)
+    f2995/3282 t= 119.8s dets=2 (0.14s/frame)
+    f3195/3282 t= 127.8s dets=2 (0.14s/frame)
+    131.28s [1280, 720] @25.0fps -> 657 frames / 1279 rows in 1.6 min (0.14s/frame)
+    seats 13 peak 4 pitch 84.71px | switch_rate 0.1493 collisions 2 seats/peak 3.25 | lead_bad 0 | warmup 20.0s
+    occupancy 0.15 | head_dir {'?': 0.001, 'DOWN': 0.006, 'FWD': 0.052, 'LEFT': 0.614, 'RIGHT': 0.327} | hands {'0': 0.051, '1': 0.455, '2': 0.494}
+    null: sho_w 0.004 torso 0.045 wr_head 0.497 wl_head 0.06 yaw_raw 0.001
+
+=== c02_phone  02.Candidate was found using a mobile phone in the examination hall..mkv
+    f195/5304 t=   7.8s dets=0 (0.13s/frame)
+    f395/5304 t=  15.8s dets=0 (0.13s/frame)
+    f595/5304 t=  23.8s dets=2 (0.23s/frame)
+    f795/5304 t=  31.8s dets=3 (0.29s/frame)
+    f995/5304 t=  39.8s dets=2 (0.29s/frame)
+    f1195/5304 t=  47.8s dets=2 (0.29s/frame)
+    f1395/5304 t=  55.8s dets=3 (0.29s/frame)
+    f1595/5304 t=  63.8s dets=3 (0.29s/frame)
+    f1795/5304 t=  71.8s dets=3 (0.30s/frame)
+    f1995/5304 t=  79.8s dets=2 (0.30s/frame)
+    f2195/5304 t=  87.8s dets=2 (0.30s/frame)
+    f2395/5304 t=  95.8s dets=3 (0.30s/frame)
+    f2595/5304 t= 103.8s dets=2 (0.30s/frame)
+    f2795/5304 t= 111.8s dets=3 (0.30s/frame)
+    f2995/5304 t= 119.8s dets=2 (0.30s/frame)
+    f3195/5304 t= 127.8s dets=3 (0.30s/frame)
+    f3395/5304 t= 135.8s dets=2 (0.30s/frame)
+    f3595/5304 t= 143.8s dets=2 (0.30s/frame)
+    f3795/5304 t= 151.8s dets=2 (0.30s/frame)
+    f3995/5304 t= 159.8s dets=2 (0.30s/frame)
+    f4195/5304 t= 167.8s dets=3 (0.29s/frame)
+    f4395/5304 t= 175.8s dets=3 (0.29s/frame)
+    f4595/5304 t= 183.8s dets=2 (0.29s/frame)
+    f4795/5304 t= 191.8s dets=2 (0.30s/frame)
+    f4995/5304 t= 199.8s dets=2 (0.30s/frame)
+    f5195/5304 t= 207.8s dets=3 (0.30s/frame)
+    212.16s [1280, 720] @25.0fps -> 1061 frames / 2485 rows in 5.5 min (0.30s/frame)
+    seats 13 peak 5 pitch 96.17px | switch_rate 0.237 collisions 0 seats/peak 2.6 | lead_bad 0 | warmup 20.0s
+    occupancy 0.18 | head_dir {'?': 0.004, 'DOWN': 0.002, 'FWD': 0.047, 'LEFT': 0.502, 'RIGHT': 0.445} | hands {'0': 0.041, '1': 0.227, '2': 0.732}
+    null: sho_w 0.005 torso 0.04 wr_head 0.243 wl_head 0.074 yaw_raw 0.004
+
+=== c03_mobile  03.CCTV Mobile Usage.mkv
+    f78/3405 t=   6.5s dets=1 (0.29s/frame)
+    f158/3405 t=  13.1s dets=2 (0.29s/frame)
+    f238/3405 t=  19.7s dets=3 (0.29s/frame)
+    f318/3405 t=  26.3s dets=2 (0.29s/frame)
+    f398/3405 t=  32.9s dets=2 (0.30s/frame)
+    f478/3405 t=  39.6s dets=2 (0.30s/frame)
+    f558/3405 t=  46.2s dets=2 (0.30s/frame)
+    f638/3405 t=  52.8s dets=1 (0.30s/frame)
+    f718/3405 t=  59.4s dets=1 (0.30s/frame)
+    f798/3405 t=  66.0s dets=1 (0.29s/frame)
+    f878/3405 t=  72.7s dets=1 (0.29s/frame)
+    f958/3405 t=  79.3s dets=1 (0.30s/frame)
+    f1038/3405 t=  85.9s dets=1 (0.30s/frame)
+    f1118/3405 t=  92.5s dets=1 (0.30s/frame)
+    f1198/3405 t=  99.1s dets=1 (0.30s/frame)
+    f1278/3405 t= 105.8s dets=1 (0.30s/frame)
+    f1358/3405 t= 112.4s dets=1 (0.30s/frame)
+    f1438/3405 t= 119.0s dets=1 (0.30s/frame)
+    f1518/3405 t= 125.6s dets=2 (0.30s/frame)
+    f1598/3405 t= 132.2s dets=2 (0.30s/frame)
+    f1678/3405 t= 138.9s dets=1 (0.30s/frame)
+    f1758/3405 t= 145.5s dets=1 (0.30s/frame)
+    f1838/3405 t= 152.1s dets=1 (0.30s/frame)
+    f1918/3405 t= 158.7s dets=1 (0.30s/frame)
+    f1998/3405 t= 165.4s dets=1 (0.30s/frame)
+    f2078/3405 t= 172.0s dets=1 (0.30s/frame)
+    f2158/3405 t= 178.6s dets=1 (0.30s/frame)
+    f2238/3405 t= 185.2s dets=1 (0.30s/frame)
+    f2318/3405 t= 191.8s dets=1 (0.29s/frame)
+    f2398/3405 t= 198.5s dets=1 (0.29s/frame)
+    f2478/3405 t= 205.1s dets=1 (0.29s/frame)
+    f2558/3405 t= 211.7s dets=1 (0.29s/frame)
+    f2638/3405 t= 218.3s dets=1 (0.29s/frame)
+    f2718/3405 t= 224.9s dets=1 (0.29s/frame)
+    f2798/3405 t= 231.6s dets=1 (0.29s/frame)
+    f2878/3405 t= 238.2s dets=1 (0.29s/frame)
+    f2958/3405 t= 244.8s dets=1 (0.29s/frame)
+    f3038/3405 t= 251.4s dets=1 (0.29s/frame)
+    f3118/3405 t= 258.0s dets=1 (0.29s/frame)
+    f3198/3405 t= 264.7s dets=1 (0.29s/frame)
+    f3278/3405 t= 271.3s dets=2 (0.29s/frame)
+    f3358/3405 t= 277.9s dets=1 (0.29s/frame)
+    281.79s [1280, 720] @12.083fps -> 1703 frames / 2110 rows in 7.9 min (0.29s/frame)
+    seats 7 peak 4 pitch 210.4px | switch_rate 0.0275 collisions 0 seats/peak 1.75 | lead_bad 7 | warmup 20.0s
+    occupancy 0.177 | head_dir {'?': 0.009, 'DOWN': 0.015, 'FWD': 0.028, 'LEFT': 0.913, 'RIGHT': 0.035} | hands {'0': 0.022, '1': 0.1, '2': 0.878}
+    null: sho_w 0.003 torso 0.027 wr_head 0.1 wl_head 0.045 yaw_raw 0.009
+
+pass A done -> reports\behaviour\pass_a_summary.json
+[mpeg4 @ 0000025317de9b80] Error, header damaged or not MPEG-4 header (f_code=0)
+[mpeg4 @ 0000025317de9b80] header damaged
+[mpeg4 @ 0000025317e19bc0] Error, header damaged or not MPEG-4 header (f_code=0)
+[mpeg4 @ 0000025317e19bc0] header damaged
+[mpeg4 @ 0000025317e0fe00] warning: first frame is no keyframe
+[mpeg4 @ 00000253753bda00] warning: first frame is no keyframe
+[mpeg4 @ 00000253237cbc80] warning: first frame is no keyframe
+[mpeg4 @ 00000253243e5600] warning: first frame is no keyframe

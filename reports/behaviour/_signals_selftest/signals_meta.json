@@ -1,0 +1,465 @@
+{
+ "file": "Seat No. 12 was seen taking a piece of paper from the desk.mkv",
+ "path": "C:\\Users\\kaush\\Downloads\\Dristi\\Testdataset\\drive-download-20260822T111826Z-1-002\\Seat No. 12 was seen taking a piece of paper from the desk.mkv",
+ "size": [
+  1280,
+  720
+ ],
+ "fps": 25.0,
+ "n_frames": 2210,
+ "duration_s": 88.4,
+ "sig_hz": 5.0,
+ "stride": 5,
+ "achieved_hz": 5.0,
+ "n_scanned": 40,
+ "seats": [
+  [
+   523.53,
+   136.31
+  ],
+  [
+   524.37,
+   136.12
+  ],
+  [
+   624.4,
+   70.69
+  ],
+  [
+   839.51,
+   115.51
+  ],
+  [
+   891.91,
+   136.59
+  ],
+  [
+   917.88,
+   65.02
+  ],
+  [
+   823.36,
+   201.44
+  ],
+  [
+   159.38,
+   285.88
+  ],
+  [
+   771.62,
+   278.83
+  ],
+  [
+   140.41,
+   358.13
+  ],
+  [
+   680.06,
+   357.97
+  ],
+  [
+   273.24,
+   425.89
+  ],
+  [
+   58.52,
+   497.81
+  ],
+  [
+   499.51,
+   668.96
+  ]
+ ],
+ "n_seats": 14,
+ "seat_pitch_px": 120.28,
+ "peak_concurrent": 12,
+ "n_tracks": 16,
+ "id_metrics": {
+  "n_seats": 14,
+  "n_tracks": 16,
+  "track_id_breaks": 2,
+  "student_id_switches": 38,
+  "switch_rate": 0.1022,
+  "sid_collisions": 0,
+  "collision_frame_frac": 0.0,
+  "peak_concurrent": 12,
+  "seats_over_peak": 2,
+  "seats_per_peak": 1.167,
+  "occupancy_frac_median": 0.725,
+  "occupancy_frac_min": 0.2,
+  "max_gap_frames": 21,
+  "n_frames_with_dets": 40,
+  "n_frames": 40
+ },
+ "frame_counts": [
+  [
+   0.0,
+   8
+  ],
+  [
+   0.2,
+   8
+  ],
+  [
+   0.4,
+   8
+  ],
+  [
+   0.6,
+   9
+  ],
+  [
+   0.8,
+   9
+  ],
+  [
+   1.0,
+   8
+  ],
+  [
+   1.2,
+   8
+  ],
+  [
+   1.4,
+   9
+  ],
+  [
+   1.6,
+   10
+  ],
+  [
+   1.8,
+   11
+  ],
+  [
+   2.0,
+   9
+  ],
+  [
+   2.2,
+   10
+  ],
+  [
+   2.4,
+   10
+  ],
+  [
+   2.6,
+   12
+  ],
+  [
+   2.8,
+   12
+  ],
+  [
+   3.0,
+   9
+  ],
+  [
+   3.2,
+   9
+  ],
+  [
+   3.4,
+   10
+  ],
+  [
+   3.6,
+   9
+  ],
+  [
+   3.8,
+   9
+  ],
+  [
+   4.0,
+   10
+  ],
+  [
+   4.2,
+   10
+  ],
+  [
+   4.4,
+   10
+  ],
+  [
+   4.6,
+   11
+  ],
+  [
+   4.8,
+   11
+  ],
+  [
+   5.0,
+   10
+  ],
+  [
+   5.2,
+   10
+  ],
+  [
+   5.4,
+   11
+  ],
+  [
+   5.6,
+   9
+  ],
+  [
+   5.8,
+   9
+  ],
+  [
+   6.0,
+   9
+  ],
+  [
+   6.2,
+   9
+  ],
+  [
+   6.4,
+   9
+  ],
+  [
+   6.6,
+   9
+  ],
+  [
+   6.8,
+   9
+  ],
+  [
+   7.0,
+   8
+  ],
+  [
+   7.2,
+   8
+  ],
+  [
+   7.4,
+   8
+  ],
+  [
+   7.6,
+   7
+  ],
+  [
+   7.8,
+   8
+  ]
+ ],
+ "sid_first_t": {
+  "0": 0.6,
+  "1": 0.0,
+  "2": 0.0,
+  "3": 0.0,
+  "4": 0.0,
+  "5": 1.2,
+  "6": 1.4,
+  "7": 0.0,
+  "8": 0.0,
+  "9": 2.2,
+  "10": 0.0,
+  "11": 0.0,
+  "12": 1.8,
+  "13": 1.6
+ },
+ "sid_last_t": {
+  "0": 7.8,
+  "1": 5.4,
+  "2": 6.8,
+  "3": 7.8,
+  "4": 7.8,
+  "5": 5.8,
+  "6": 7.4,
+  "7": 3.4,
+  "8": 7.8,
+  "9": 7.8,
+  "10": 7.8,
+  "11": 7.8,
+  "12": 7.8,
+  "13": 3.0
+ },
+ "sid_n_obs": {
+  "0": 8,
+  "1": 27,
+  "2": 35,
+  "3": 40,
+  "4": 40,
+  "5": 15,
+  "6": 20,
+  "7": 10,
+  "8": 40,
+  "9": 18,
+  "10": 40,
+  "11": 40,
+  "12": 31,
+  "13": 8
+ },
+ "warmup_s": 20.0,
+ "tracks": {
+  "1": {
+   "n_obs": 40,
+   "seat": 11,
+   "span_pitch": 7.399,
+   "n_seats_visited": 5,
+   "h_rel_median": 3.96,
+   "t0": 0.0,
+   "t1": 7.8
+  },
+  "2": {
+   "n_obs": 6,
+   "seat": 7,
+   "span_pitch": 0.098,
+   "n_seats_visited": 1,
+   "h_rel_median": 1.732,
+   "t0": 0.0,
+   "t1": 1.0
+  },
+  "3": {
+   "n_obs": 40,
+   "seat": 8,
+   "span_pitch": 0.241,
+   "n_seats_visited": 1,
+   "h_rel_median": 1.878,
+   "t0": 0.0,
+   "t1": 7.8
+  },
+  "4": {
+   "n_obs": 40,
+   "seat": 10,
+   "span_pitch": 0.159,
+   "n_seats_visited": 1,
+   "h_rel_median": 2.531,
+   "t0": 0.0,
+   "t1": 7.8
+  },
+  "5": {
+   "n_obs": 40,
+   "seat": 4,
+   "span_pitch": 0.178,
+   "n_seats_visited": 1,
+   "h_rel_median": 0.938,
+   "t0": 0.0,
+   "t1": 7.8
+  },
+  "6": {
+   "n_obs": 35,
+   "seat": 2,
+   "span_pitch": 0.219,
+   "n_seats_visited": 1,
+   "h_rel_median": 1.076,
+   "t0": 0.0,
+   "t1": 6.8
+  },
+  "7": {
+   "n_obs": 27,
+   "seat": 1,
+   "span_pitch": 0.138,
+   "n_seats_visited": 2,
+   "h_rel_median": 1.427,
+   "t0": 0.0,
+   "t1": 5.4
+  },
+  "8": {
+   "n_obs": 40,
+   "seat": 3,
+   "span_pitch": 0.117,
+   "n_seats_visited": 1,
+   "h_rel_median": 0.859,
+   "t0": 0.0,
+   "t1": 7.8
+  },
+  "10": {
+   "n_obs": 8,
+   "seat": 0,
+   "span_pitch": 0.329,
+   "n_seats_visited": 2,
+   "h_rel_median": 1.427,
+   "t0": 0.6,
+   "t1": 7.8
+  },
+  "16": {
+   "n_obs": 15,
+   "seat": 5,
+   "span_pitch": 0.071,
+   "n_seats_visited": 1,
+   "h_rel_median": 0.609,
+   "t0": 1.2,
+   "t1": 5.8
+  },
+  "18": {
+   "n_obs": 3,
+   "seat": 6,
+   "span_pitch": 0.086,
+   "n_seats_visited": 1,
+   "h_rel_median": 1.609,
+   "t0": 1.4,
+   "t1": 1.8
+  },
+  "19": {
+   "n_obs": 8,
+   "seat": 13,
+   "span_pitch": 0.055,
+   "n_seats_visited": 1,
+   "h_rel_median": 0.813,
+   "t0": 1.6,
+   "t1": 3.0
+  },
+  "20": {
+   "n_obs": 31,
+   "seat": 12,
+   "span_pitch": 0.214,
+   "n_seats_visited": 1,
+   "h_rel_median": 3.046,
+   "t0": 1.8,
+   "t1": 7.8
+  },
+  "25": {
+   "n_obs": 18,
+   "seat": 9,
+   "span_pitch": 0.892,
+   "n_seats_visited": 2,
+   "h_rel_median": 2.6,
+   "t0": 2.2,
+   "t1": 7.8
+  },
+  "30": {
+   "n_obs": 4,
+   "seat": 7,
+   "span_pitch": 0.381,
+   "n_seats_visited": 1,
+   "h_rel_median": 1.218,
+   "t0": 2.6,
+   "t1": 3.4
+  },
+  "31": {
+   "n_obs": 17,
+   "seat": 6,
+   "span_pitch": 0.189,
+   "n_seats_visited": 1,
+   "h_rel_median": 1.054,
+   "t0": 2.6,
+   "t1": 7.4
+  }
+ },
+ "latency_s": {
+  "median": 0.737,
+  "p95": 0.786
+ },
+ "weights": "yolo11n-pose.pt",
+ "imgsz": 1280,
+ "conf": 0.25,
+ "stabilize": true,
+ "tracker": "bytetrack.yaml",
+ "max_s": 8.0,
+ "seek_fix_applied": true,
+ "leading_bad_frames": 22,
+ "n_rows": 372,
+ "generated_by": "pipeline/signals.py"
+}

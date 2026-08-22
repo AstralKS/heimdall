@@ -1,0 +1,66 @@
+{
+ "imgsz": 960,
+ "sig_hz": 5.0,
+ "clips": [
+  {
+   "tag": "hero_seat12",
+   "file": "Seat No. 12 was seen taking a piece of paper from the desk.mkv",
+   "duration_s": 88.4,
+   "n_rows": 3489,
+   "n_seats": 18,
+   "peak": 12,
+   "wall_min": 1.87,
+   "s_per_frame": 0.136,
+   "occupancy": 0.506,
+   "lead_bad": 22
+  },
+  {
+   "tag": "c04_talking",
+   "file": "04.CCTV Candidate Talking.mkv",
+   "duration_s": 143.12,
+   "n_rows": 3210,
+   "n_seats": 12,
+   "peak": 8,
+   "wall_min": 1.7,
+   "s_per_frame": 0.171,
+   "occupancy": 0.467,
+   "lead_bad": 0
+  },
+  {
+   "tag": "c01_phone",
+   "file": "01.Candidate was found using a mobile phone in the examination hall..mkv",
+   "duration_s": 131.28,
+   "n_rows": 1279,
+   "n_seats": 13,
+   "peak": 4,
+   "wall_min": 1.64,
+   "s_per_frame": 0.136,
+   "occupancy": 0.15,
+   "lead_bad": 0
+  },
+  {
+   "tag": "c02_phone",
+   "file": "02.Candidate was found using a mobile phone in the examination hall..mkv",
+   "duration_s": 212.16,
+   "n_rows": 2485,
+   "n_seats": 13,
+   "peak": 5,
+   "wall_min": 5.48,
+   "s_per_frame": 0.296,
+   "occupancy": 0.18,
+   "lead_bad": 0
+  },
+  {
+   "tag": "c03_mobile",
+   "file": "03.CCTV Mobile Usage.mkv",
+   "duration_s": 281.79,
+   "n_rows": 2110,
+   "n_seats": 7,
+   "peak": 4,
+   "wall_min": 7.9,
+   "s_per_frame": 0.292,
+   "occupancy": 0.177,
+   "lead_bad": 7
+  }
+ ]
+}
