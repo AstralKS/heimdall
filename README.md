@@ -1,4 +1,4 @@
-# HEIMDALL — Stream 2: exam-hall behaviour detection
+# HEIMDALL — Exam-hall behaviour detection using behavioural patterns and VLM model
 
 A fixed overhead camera watches an exam hall. This repo turns that feed into a **ranked queue of
 moments a human should look at** — each one anchored to a seat, timestamped, explained in a
@@ -10,6 +10,54 @@ cannot know intent, and a 2 B VLM on CCTV is not an authority on misconduct. Wha
 is measure that a student deviated from *their own* normal, say by how much and for how long, show
 the pixels it measured, and put the strongest cases at the top of a human's queue. Every layer
 below is built to that constraint.
+
+---
+
+## See it running
+
+![the behaviour overlay, 9 s of the hero clip](docs/assets/behaviour_demo.gif)
+
+Nine seconds of real output — no hand-editing, produced by `ui/prepare_demo.py` and sliced by
+`tools/readme_assets.py`. What you are looking at:
+
+- **Coloured boxes** are seat-anchored student IDs. The ID belongs to the *seat*, not to the
+  detection, so it survives occlusion and re-entry.
+- **A box turns red** while that student has an active event. The chips under it are the live
+  patterns and their tier-1 confidence.
+- **The top strip** names every active event with the sentence pass B wrote for it — deviation in
+  MAD units, how long it held, and the coverage of the window it was measured over.
+- **The bottom strip** is the whole clip on one timeline, HIGH / MED / LOW lanes, with the playhead.
+
+### The same clip in full, with the perception layers drawn live
+
+<video src="https://github.com/DrishtiAI-DJSCE/DI1_25_HEIMDALL/raw/main/docs/assets/perception_proof.mp4" controls muted playsinline width="100%"></video>
+
+[`docs/assets/perception_proof.mp4`](docs/assets/perception_proof.mp4) — the whole 76.4 s hero clip,
+rendered with `--proof`, which composites the perception stack **on top of** the behaviour overlay
+above. Four models on every frame, keyed on one detection row:
+
+| layer | what it is | model |
+|---|---|---|
+| L1 | person box + persistent `Student_ID` | YOLO11n-pose + ByteTrack |
+| L2 | head box | keypoint-derived, geometric fallback |
+| L3 | gaze arrow + yaw/pitch | 6DRepNet (RepVGG-B1g2) |
+| L4 | 17-joint skeleton + wrists + 3 s motion trail | RTMPose-s (ONNX Runtime) |
+
+**There are no matching steps between layers.** Every layer reads the same detection row, so no
+layer can attach to the wrong student — the usual failure mode when a detector, a head model and a
+pose model are run independently and joined by IoU afterwards.
+
+The HUD along the bottom is deliberately self-incriminating: it names the weights actually loaded,
+reports per-frame agreement between the two independent head-direction estimators, and marks
+disagreement inline — `?=kp` on an axis disagreement, `!` on a side flip, `~y` where 6DRepNet fails
+its own mirror check, dimmed text on heads under 40 px. It also prints `phone_v8n_indusv.pt
+scanned=5 drawn=0 (size-gated) UNVERIFIED`, which is the phone detector declining to draw anything
+it cannot stand behind. A frame where two methods disagree **looks** like disagreement.
+
+One frame at full resolution: [`docs/assets/behaviour_frame.jpg`](docs/assets/behaviour_frame.jpg).
+
+On this clip — 76.4 s decoded, 18 seats tracked — pass B raised **21 events** and tier 2 answered all
+21, corroborating **4** and contradicting **17**.
 
 ---
 
@@ -92,54 +140,6 @@ confidence = clip(0.25*dev + 0.30*hold + 0.20*coverage + 0.25*co_firing, 0, 1)
 
 It is a **triage score, not a probability**. It answers "which of these 21 should a human open
 first", and nothing else.
-
----
-
-## See it running
-
-![the behaviour overlay, 9 s of the hero clip](docs/assets/behaviour_demo.gif)
-
-Nine seconds of real output — no hand-editing, produced by `ui/prepare_demo.py` and sliced by
-`tools/readme_assets.py`. What you are looking at:
-
-- **Coloured boxes** are seat-anchored student IDs. The ID belongs to the *seat*, not to the
-  detection, so it survives occlusion and re-entry.
-- **A box turns red** while that student has an active event. The chips under it are the live
-  patterns and their tier-1 confidence.
-- **The top strip** names every active event with the sentence pass B wrote for it — deviation in
-  MAD units, how long it held, and the coverage of the window it was measured over.
-- **The bottom strip** is the whole clip on one timeline, HIGH / MED / LOW lanes, with the playhead.
-
-### The same clip in full, with the perception layers drawn live
-
-<video src="https://github.com/DrishtiAI-DJSCE/DI1_25_HEIMDALL/raw/main/docs/assets/perception_proof.mp4" controls muted playsinline width="100%"></video>
-
-[`docs/assets/perception_proof.mp4`](docs/assets/perception_proof.mp4) — the whole 76.4 s hero clip,
-rendered with `--proof`, which composites the perception stack **on top of** the behaviour overlay
-above. Four models on every frame, keyed on one detection row:
-
-| layer | what it is | model |
-|---|---|---|
-| L1 | person box + persistent `Student_ID` | YOLO11n-pose + ByteTrack |
-| L2 | head box | keypoint-derived, geometric fallback |
-| L3 | gaze arrow + yaw/pitch | 6DRepNet (RepVGG-B1g2) |
-| L4 | 17-joint skeleton + wrists + 3 s motion trail | RTMPose-s (ONNX Runtime) |
-
-**There are no matching steps between layers.** Every layer reads the same detection row, so no
-layer can attach to the wrong student — the usual failure mode when a detector, a head model and a
-pose model are run independently and joined by IoU afterwards.
-
-The HUD along the bottom is deliberately self-incriminating: it names the weights actually loaded,
-reports per-frame agreement between the two independent head-direction estimators, and marks
-disagreement inline — `?=kp` on an axis disagreement, `!` on a side flip, `~y` where 6DRepNet fails
-its own mirror check, dimmed text on heads under 40 px. It also prints `phone_v8n_indusv.pt
-scanned=5 drawn=0 (size-gated) UNVERIFIED`, which is the phone detector declining to draw anything
-it cannot stand behind. A frame where two methods disagree **looks** like disagreement.
-
-One frame at full resolution: [`docs/assets/behaviour_frame.jpg`](docs/assets/behaviour_frame.jpg).
-
-On this clip — 76.4 s decoded, 18 seats tracked — pass B raised **21 events** and tier 2 answered all
-21, corroborating **4** and contradicting **17**.
 
 ---
 
