@@ -110,6 +110,14 @@ webdemo/media/
 webdemo/_t/
 webdemo/_server.log
 
+# --- ui/media: 60 MB of demo artefacts + whatever the Test page uploaded ----
+# The Demo tab's H.264 render, poster, crop strips and manifest, all rebuilt by
+# `.venv/Scripts/python.exe ui/prepare_demo.py` off the cached hero scan in
+# reports/behaviour/hero_seat12 (which IS committed -- the numbers stay, the
+# pixels go). jobs/ and uploads/ hold user-supplied clips from the Test page:
+# per-run scratch, and not ours to publish.
+ui/media/
+
 # --- Misc scratch ----------------------------------------------------------
 *.log.bak
 .DS_Store

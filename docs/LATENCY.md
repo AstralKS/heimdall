@@ -3,12 +3,19 @@
 Measured wall-clock cost of every stage, and the one question that matters: **could this run on a
 live camera instead of a recorded file?**
 
-Every number here was measured on **this** machine, by three tools: `tools/latency_bench.py`
-(tier 1, section 2), `tools/vlm_verify.py` (tier 2 cost and T1–T4, section 3) and
-`tools/vlm_object_check.py` (T5, section 5). Reproduce tier 1 with:
+Every number here was measured on **this** machine, by four tools: `tools/latency_bench.py`
+(tier 1, section 2), `tools/vlm_verify.py` (tier 2 cost and T1–T4, section 3),
+`tools/vlm_object_check.py` (T5, section 5) and `ui/warmup.py` (cold-vs-warm, section 6).
+Reproduce tier 1 with:
 
 ```bash
 .venv/Scripts/python.exe tools/latency_bench.py "../Test_dataset/Seat No. 12 was seen taking a piece of paper from the desk.mkv" --imgsz 960 --frames 120 --pass-b-dir reports/behaviour/hero_seat12
+```
+
+and the warm-up report with:
+
+```bash
+.venv/Scripts/python.exe ui/warmup.py
 ```
 
 **Machine:** NVIDIA GeForce RTX 4050 Laptop GPU, **6.0 GB VRAM**, driver 573.05, torch 2.13.0+cu126.
@@ -80,6 +87,16 @@ Baseline → 13 pattern detectors → correlate → event ids, over 3489 cached 
 That is ~**100x faster than real-time** and pure numpy on the CPU, so it never competes with pass A
 for the GPU. This is the entire point of the two-pass split: re-tuning a threshold costs under a
 second, not a re-scan.
+
+**The 88.4 s is the container's declared duration, and it is wrong.** The hero mkv's header claims
+2210 frames / 88.4 s; only **1914 frames / 76.6 s actually decode**. Every clip-length figure in this
+document is the declared number, because that is what the tooling reported at the time. The
+normalisation is therefore mildly pessimistic — 879 ms over the content that really exists is
+**11.5 ms per second of video**, not 9.9 — and nothing else in the table moves, since the per-frame
+numbers are per *row* and the row count (3489) is measured, not derived from the duration. The UI
+takes the stricter line: `ui/job.py` reports `covered_s` from the last decoded timestamp and says so
+on the page when the two disagree by more than 2 s, because a timeline laid out on the declared length
+puts every marker ~13% left of the frame it describes.
 
 ### 2.3 The real-time verdict
 
@@ -214,10 +231,12 @@ Read down that column and the architecture justifies itself: the expensive layer
 what the cheap layers already flagged. Pass A is the only stage on the live clock; pass B is free;
 tier 2 is bounded by *event count*, not clip length, so a calm clip costs almost nothing to review.
 
-**The VRAM figures do not add up to a co-tenancy claim.** yolo11n-pose and Qwen3.5-2B were measured
-in separate processes. 4.66 GB of 6.0 leaves ~1.3 GB, and pose needs some of it — running both
-simultaneously on this card is plausible but **unmeasured**, so do not promise it. Sequential
-(scan, then review) is what has actually been tested.
+**Both models fit on the card at once — measured, not assumed.** yolo11n-pose and Qwen3.5-2B loaded
+into one process peak at **4.2 GB of 6.0, leaving 1.8 GB free** (pose contributes only ~0.07 GB;
+the VLM weights are essentially the whole footprint). So a server can hold both resident and skip the
+16 s reload per job. What is still *not* measured is sustained concurrent load — pass A tracking 11
+people while a `generate` is in flight — so the UI runs them **sequentially within a job**, which is
+what has actually been tested.
 
 ---
 
@@ -284,4 +303,74 @@ top of the list.
 What none of this measures: whether the flagged moments were *actually misconduct*. There is no
 frame-level ground truth on these clips (`pipeline/events.py` says so), so T3 could only ever measure
 discrimination and T5 only clip-level separation. Any precision number quoted here would be invented.
+
+---
+
+## 6. What a user actually waits for: the UI, cold vs warm
+
+Sections 2–4 time the layers. This section times the *product* — one upload through
+`ui/job.py::run_job`, which is the identical function the Test page calls. Clip: 35.0 s, 1280x720,
+25 fps, 5 seats tracked, 3 events, all 3 reviewed.
+
+| Stage | Cold server | Warm server |
+|---|---|---|
+| Pass A — pose + track | 12.9 s | **5.6 s** |
+| Pass B — 13 detectors | 0.3 s | **0.1 s** |
+| Tier 2 — 3 events | 31.0 s | **4.5 s** |
+| Render + crops + H.264 + faststart | 2.3 s | **1.4 s** |
+| **Total** | **49.5 s** | **13.7 s** |
+
+**A 3.6x difference, and none of it is optimisation.** It is the same code on the same clip. The cold
+column is paying one-time costs that the warm column already paid: the ~2 s `ultralytics` import, CUDA
+context creation, cuDNN's convolution autotune at `imgsz=960`, and — the big one — the first
+`generate`, where CUDA selects kernels and the vision tower builds its graph.
+
+### 6.1 Loading is not warming
+
+This is the trap, and it is worth stating flatly because the API invites the mistake:
+`VlmReviewer.load()` returns as soon as 2.21B bf16 parameters are on the card. The model has not run.
+A server that loads at startup and calls itself ready still charges its first visitor for every
+kernel choice. Measured on the same 3-event clip, same process, same resident reviewer — the only
+difference being whether a `generate` had happened yet:
+
+| Tier 2, 3 events | |
+|---|---|
+| first call in the process | 129.6 s |
+| model already exercised | 29.6 s |
+
+(Those two were taken while the box was contended, so read the ~100 s *gap*, not the absolutes. The
+warm table above is the uncontended figure.)
+
+`ui/warmup.py` closes that gap by actually calling both models at the shapes production uses:
+
+```
+pose  yolo11n-pose.pt @ imgsz=960: first call 2.91s, warm 0.03s   (one-time cost paid: 2.89s)
+vlm   Qwen/Qwen3.5-2B weights resident in 23.8s
+vlm   generate at batch=4: 4.03s (1.01s per event)
+vlm   generate at batch=1: 2.56s
+gpu   peak 4.46 GB of 6.0 GB with both models resident
+warm in 39.0s
+```
+
+Two details that are easy to get wrong. **Autotune is keyed on input shape**, so warming pose at
+`imgsz=1280` and then serving at 960 warms nothing — the warm-up has to mirror `scan()`'s call
+exactly. And **`review_events` batches in groups of `BATCH=4` with a ragged tail**, so a 5-event clip
+issues one batch of 4 and one of 1; those are two shapes and each autotunes separately, which is why
+`warm_vlm` calls both.
+
+`--warm` is therefore the default in `ui/serve.py`, and `--cold` opts out. It confirms the section 4
+co-tenancy claim as a side effect: both models resident peak at **4.46 GB of 6.0**.
+
+### 6.2 What warming does *not* fix
+
+`pipeline.signals.scan` constructs its own `YOLO(weights)` on every call and there is no module-level
+cache, so each job still re-reads the 6 MB pose checkpoint. That is the small part; the process-wide
+autotune is the expensive part and it does carry over. Threading a pre-built model into `scan()`
+would remove the remainder and is deliberately not done — pass A is what every number in this
+document rests on, and it is not worth touching for a UI convenience.
+
+Also unfixed, and more important: **the 39 s warm-up is paid per server start, not per job.** If the
+process dies, the next visitor pays it again. There is no persistence of CUDA autotune state across
+processes on this setup (Triton is unavailable on Windows, so `torch.compile`'s cache is not an
+option either — see section 3).
 

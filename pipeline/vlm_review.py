@@ -70,7 +70,7 @@ from __future__ import annotations
 import json
 import re
 from pathlib import Path
-from typing import Sequence
+from typing import Callable, Sequence
 
 import numpy as np
 
@@ -378,12 +378,18 @@ class VlmReviewer:
 def review_events(events: Sequence[dict], rows: Sequence[dict], video_path: str | Path,
                   reviewer: VlmReviewer | None = None, *, n_frames: int = N_FRAMES,
                   severities: Sequence[str] | None = None, limit: int | None = None,
-                  batch: int = BATCH, attach: bool = True, progress: bool = True) -> list[dict]:
+                  batch: int = BATCH, attach: bool = True, progress: bool = True,
+                  on_verdict: Callable[[dict, int, int], None] | None = None) -> list[dict]:
     """Ask the VLM about each event. -> list of verdict dicts (also attached as ev["vlm"]).
 
     `severities` restricts which events are worth the GPU time (e.g. ("high","med")) -- the cheapest
     optimisation available, since tier 1's low-severity tail is both the largest group and the least
     likely to reward a look. `batch` groups events into one `generate` call (optimisation 2).
+
+    `on_verdict(verdict, done, total)` fires as each verdict lands, so a caller can stream results
+    instead of waiting for the whole set. It exists because at ~1 s per event a 30-event clip is 30
+    seconds of silence otherwise, and a reviewer watching a blank screen cannot tell a slow model
+    from a hung one.
     """
     import cv2
     reviewer = reviewer or VlmReviewer()
@@ -439,6 +445,8 @@ def review_events(events: Sequence[dict], rows: Sequence[dict], video_path: str 
                 ev["vlm"] = {k2: v[k2] for k2 in ("answer", "confidence", "visible", "reason")
                              if k2 in v}
             done += 1
+            if on_verdict is not None:
+                on_verdict(v, done, len(pending))
             if progress:
                 print(f"  [{done}/{len(pending)}] {ev['id']} {ev.get('pattern','?'):22} "
                       f"-> {str(v.get('answer')):9} conf={v.get('confidence')} "
