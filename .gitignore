@@ -126,3 +126,6 @@ Thumbs.db
 # Auto-downloaded ultralytics checkpoint a Kaggle run dumped into its output
 # dir; duplicate of the yolo11n.pt already in the repo root.
 notebooks/kaggle/examcheat_detect/out/yolo11n.pt
+
+# Built on demand by tools/readme_assets.py --only evidence; the README does not embed it.
+docs/assets/vlm_evidence.png

@@ -6,18 +6,31 @@ Writes into docs/assets/:
 
     behaviour_demo.gif    a slice of the annotated render, looping
     behaviour_frame.jpg   one full-resolution frame of the same render
-    vlm_evidence.png      two tier-2 positives with the model's own words burned on
+    perception_proof.mp4  the whole hero clip from the --proof render, re-encoded for a browser
+    vlm_evidence.png      two tier-2 positives with the model's own words burned on -- NOT committed
+                          and not embedded any more, because the finding it illustrates (a confident
+                          "orange phone" that is a seat card) is stated in the README as prose and a
+                          second still of the same student added nothing the sentence did not. Built
+                          on demand with --only evidence when the claim needs re-checking.
 
 Everything here is *derived*, never drawn by hand. The inputs are `ui/media/demo/` (built by
-`ui/prepare_demo.py`) and `reports/_verify/phone_yes/` (built by `tools/vlm_object_check.py`), and
-both of those are gitignored -- 60 MB of render and 7 MB of crops that nobody needs in a clone. The
-few hundred KB the README actually shows are committed instead, and this script is how they are
-regenerated when the pipeline output changes.
+`ui/prepare_demo.py`), a `--proof` render from `tools/analyze_clip.py`, and
+`reports/_verify/phone_yes/` (built by `tools/vlm_object_check.py`). All three are gitignored -- 60 MB
+of render and 7 MB of crops that nobody needs in a clone. The assets the README actually shows are
+committed instead, and this script is how they are regenerated when the pipeline output changes.
 
-WHY A GIF AND NOT THE MP4. GitHub will not autoplay a committed mp4 inline, and the full render is
-38 MB. A palette-shared GIF of a fixed camera compresses to a fraction of that, because Pillow
-encodes only the rectangle that changed between frames and on a tripod that is just the students.
-The trade is 128 colours and no seek bar; for a README that is the right trade.
+GIF *AND* MP4, because they answer different questions. The GIF autoplays inline, which is the only
+way GitHub will show motion without a click, so it is the 9 s teaser. The mp4 is the full 76 s with a
+seek bar, embedded through a <video> tag pointing at the raw URL -- GitHub renders a real player for
+that, it just will not autoplay it. The GIF is the behaviour overlay; the mp4 is the `--proof` render,
+which is the same overlay with the perception stack composited on top, so the pair covers "what does
+it flag" and "what is it actually looking at" without either one having to do both.
+
+The GIF uses ONE shared palette across the sequence because Pillow then encodes only the rectangle
+that changed between frames, and on a tripod that is just the students. The trade is 128 colours and
+no seek bar. The mp4 is libx264 CRF 25 with `tune=stillimage` for the same reason -- a fixed camera
+at 5 fps is mostly static, and the overlay text is what has to survive quantisation. 28 MB of mp4v in,
+11 MB of browser-playable H.264 out.
 """
 
 from __future__ import annotations
@@ -43,6 +56,13 @@ GIF_T0, GIF_T1 = 67.4, 76.4
 GIF_W = 900
 GIF_COLORS = 128
 STILL_T = 74.8                     # four events active, ID 9 and ID 10 both HIGH
+
+# The --proof render of the hero clip, i.e. `tools/analyze_clip.py <hero> --proof`. cv2 writes it as
+# mp4v/FMP4, which no browser will decode, so it is re-encoded here rather than committed as-is.
+# Overridable with --proof-src because the render lands wherever --out pointed.
+PROOF_SRC = REPO.parent / "annotated.mp4"
+PROOF_CRF = 25                     # 11 MB for 76.4 s at 1280x720. CRF 23 gives 15 MB for no
+                                   # visible gain on flat CCTV; 28 starts smearing the HUD text.
 
 # One tier-2 positive that holds up and one that does not, same student, same clip. The pair is the
 # point: `reason` is a claim to be checked against the crop it came from, not a finding.
@@ -118,6 +138,61 @@ def build_still() -> Path:
     return out
 
 
+def build_proof_video(src: Path = PROOF_SRC, crf: int = PROOF_CRF) -> Path:
+    """mp4v/FMP4 --proof render -> browser-playable H.264 with faststart, at README size.
+
+    `ui/job.py:transcode` already does mp4v -> avc1 for the UI, but cv2's writer exposes no rate
+    control and produced a file LARGER than its input (38 MB from 21 MB). PyAV drives libx264
+    directly, so the quality/size trade is an argument rather than an accident.
+    """
+    out = OUT / "perception_proof.mp4"
+    if not src.is_file():
+        print(f"  perception_proof.mp4 SKIPPED -- no --proof render at {src}")
+        return out
+    import av                                          # in requirements.txt; imported here so the
+                                                       # gif/still path does not pay for it
+
+    cap = cv2.VideoCapture(str(src))
+    if not cap.isOpened():
+        raise SystemExit(f"cannot open {src}")
+    w = int(cap.get(cv2.CAP_PROP_FRAME_WIDTH))
+    h = int(cap.get(cv2.CAP_PROP_FRAME_HEIGHT))
+    fps = float(cap.get(cv2.CAP_PROP_FPS) or 5.0)
+
+    container = av.open(str(out), "w", options={"movflags": "faststart"})
+    st = container.add_stream("libx264", rate=int(round(fps)))
+    st.width, st.height, st.pix_fmt = w, h, "yuv420p"
+    # tune=stillimage: a tripod at 5 fps is mostly static and the overlay text is the thing that has
+    # to survive. profile/level are pinned so older mobile Safari will play it.
+    st.options = {"crf": str(crf), "preset": "slow", "tune": "stillimage",
+                  "profile": "high", "level": "4.0"}
+
+    n = 0
+    while True:
+        ok, fr = cap.read()
+        if not ok:
+            break
+        for pkt in st.encode(av.VideoFrame.from_ndarray(fr[:, :, ::-1], format="rgb24")):
+            container.mux(pkt)
+        n += 1
+    for pkt in st.encode():
+        container.mux(pkt)
+    container.close()
+    cap.release()
+
+    # Reopen and check. An encoder that runs to completion and writes an undecodable file is a real
+    # failure mode here (ui/job.py hit exactly that with avc1), and it surfaces in the browser as a
+    # black player with no console error.
+    chk = cv2.VideoCapture(str(out))
+    got = int(chk.get(cv2.CAP_PROP_FRAME_COUNT))
+    chk.release()
+    if got != n:
+        raise SystemExit(f"transcode wrote {n} frames but {out.name} decodes {got}")
+    print(f"  perception_proof.mp4 {n} frames  {w}x{h}  CRF {crf}  "
+          f"{out.stat().st_size / 1e6:.1f} MB")
+    return out
+
+
 def build_evidence(width: int = 1100) -> Path:
     """Stack the crop strips with the model's verdict and my assessment printed under each."""
     missing = [n for n, _, _ in EVIDENCE if not (CROPS / n).is_file()]
@@ -179,7 +254,9 @@ def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--gif-width", type=int, default=GIF_W)
     ap.add_argument("--gif-colors", type=int, default=GIF_COLORS)
-    ap.add_argument("--only", choices=("gif", "still", "evidence"), default=None)
+    ap.add_argument("--only", choices=("gif", "still", "proof", "evidence"), default=None)
+    ap.add_argument("--proof-src", type=Path, default=PROOF_SRC,
+                    help="the --proof render to transcode (default: %(default)s)")
     a = ap.parse_args()
     OUT.mkdir(parents=True, exist_ok=True)
 
@@ -194,6 +271,8 @@ def main() -> None:
         build_gif(a.gif_width, a.gif_colors)
     if a.only in (None, "still"):
         build_still()
+    if a.only in (None, "proof"):
+        build_proof_video(a.proof_src)
     if a.only in (None, "evidence"):
         build_evidence()
 
