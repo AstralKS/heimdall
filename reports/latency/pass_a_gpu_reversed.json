@@ -1,0 +1,129 @@
+{
+ "video": "Seat No. 12 was seen taking a piece of paper from the desk.mkv",
+ "device": "0",
+ "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU (6.0 GB)",
+ "runs": [
+  {
+   "imgsz": 1280,
+   "device": "0",
+   "weights": "yolo11n-pose.pt",
+   "source": {
+    "w": 1280,
+    "h": 720,
+    "src_fps": 25.0,
+    "n_frames": 2210
+   },
+   "first_call_ms": 2365.2,
+   "people_per_frame": {
+    "median": 11.0,
+    "max": 13
+   },
+   "stages": [
+    {
+     "stage": "decode",
+     "n": 120,
+     "p50_ms": 0.9,
+     "p95_ms": 1.7,
+     "max_ms": 1.9,
+     "mean_ms": 1.0
+    },
+    {
+     "stage": "pose+track",
+     "n": 120,
+     "p50_ms": 20.6,
+     "p95_ms": 28.9,
+     "max_ms": 38.5,
+     "mean_ms": 20.7
+    },
+    {
+     "stage": "row_build",
+     "n": 120,
+     "p50_ms": 1.0,
+     "p95_ms": 1.8,
+     "max_ms": 3.8,
+     "mean_ms": 1.2
+    },
+    {
+     "stage": "pass_a_per_frame",
+     "n": 120,
+     "p50_ms": 21.7,
+     "p95_ms": 30.1,
+     "max_ms": 39.8,
+     "mean_ms": 21.8
+    }
+   ],
+   "throughput_fps": 46.0,
+   "verdict": {
+    "sig_hz": 5.0,
+    "budget_ms_per_sampled_frame": 200.0,
+    "p50_ms": 21.7,
+    "p95_ms": 30.1,
+    "headroom_x_p50": 9.2,
+    "headroom_x_p95": 6.6,
+    "realtime_1_camera": true,
+    "max_concurrent_cameras_p95": 6
+   }
+  },
+  {
+   "imgsz": 960,
+   "device": "0",
+   "weights": "yolo11n-pose.pt",
+   "source": {
+    "w": 1280,
+    "h": 720,
+    "src_fps": 25.0,
+    "n_frames": 2210
+   },
+   "first_call_ms": 179.6,
+   "people_per_frame": {
+    "median": 9.0,
+    "max": 11
+   },
+   "stages": [
+    {
+     "stage": "decode",
+     "n": 120,
+     "p50_ms": 0.9,
+     "p95_ms": 1.7,
+     "max_ms": 2.4,
+     "mean_ms": 1.1
+    },
+    {
+     "stage": "pose+track",
+     "n": 120,
+     "p50_ms": 17.3,
+     "p95_ms": 24.2,
+     "max_ms": 31.1,
+     "mean_ms": 18.7
+    },
+    {
+     "stage": "row_build",
+     "n": 120,
+     "p50_ms": 0.9,
+     "p95_ms": 1.4,
+     "max_ms": 1.7,
+     "mean_ms": 0.9
+    },
+    {
+     "stage": "pass_a_per_frame",
+     "n": 120,
+     "p50_ms": 18.3,
+     "p95_ms": 25.2,
+     "max_ms": 32.1,
+     "mean_ms": 19.6
+    }
+   ],
+   "throughput_fps": 54.7,
+   "verdict": {
+    "sig_hz": 5.0,
+    "budget_ms_per_sampled_frame": 200.0,
+    "p50_ms": 18.3,
+    "p95_ms": 25.2,
+    "headroom_x_p50": 10.9,
+    "headroom_x_p95": 7.9,
+    "realtime_1_camera": true,
+    "max_concurrent_cameras_p95": 7
+   }
+  }
+ ]
+}

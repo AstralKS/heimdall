@@ -1,0 +1,1121 @@
+{
+ "model": "Qwen/Qwen3.5-2B",
+ "video": "Seat No. 12 was seen taking a piece of paper from the desk.mkv",
+ "t1_can_it_see": {
+  "n_person": 8,
+  "n_empty": 8,
+  "person_said_yes": 8,
+  "empty_said_no": 8,
+  "recall_person": 1.0,
+  "specificity_empty": 1.0,
+  "accuracy": 1.0,
+  "records": [
+   {
+    "truth": "person",
+    "answer": "yes",
+    "conf": 0.95,
+    "visible": "person in striped shirt at desk",
+    "crop_hw": [
+     332,
+     226
+    ],
+    "gen_ms": 1217.3
+   },
+   {
+    "truth": "person",
+    "answer": "yes",
+    "conf": 0.95,
+    "visible": "person in striped shirt at desk",
+    "crop_hw": [
+     458,
+     302
+    ],
+    "gen_ms": 1217.3
+   },
+   {
+    "truth": "person",
+    "answer": "yes",
+    "conf": 0.95,
+    "visible": "person in striped shirt at desk",
+    "crop_hw": [
+     510,
+     293
+    ],
+    "gen_ms": 1217.3
+   },
+   {
+    "truth": "person",
+    "answer": "yes",
+    "conf": 0.95,
+    "visible": "person in striped shirt at desk",
+    "crop_hw": [
+     377,
+     257
+    ],
+    "gen_ms": 1217.3
+   },
+   {
+    "truth": "person",
+    "answer": "yes",
+    "conf": 0.95,
+    "visible": "person in striped shirt at desk",
+    "crop_hw": [
+     550,
+     294
+    ],
+    "gen_ms": 872.0
+   },
+   {
+    "truth": "person",
+    "answer": "yes",
+    "conf": 0.95,
+    "visible": "man in striped shirt at desk",
+    "crop_hw": [
+     273,
+     255
+    ],
+    "gen_ms": 872.0
+   },
+   {
+    "truth": "person",
+    "answer": "yes",
+    "conf": 0.95,
+    "visible": "man in light shirt at desk",
+    "crop_hw": [
+     354,
+     258
+    ],
+    "gen_ms": 872.0
+   },
+   {
+    "truth": "person",
+    "answer": "yes",
+    "conf": 0.95,
+    "visible": "person in white shirt and striped shirt at desk",
+    "crop_hw": [
+     341,
+     309
+    ],
+    "gen_ms": 872.0
+   },
+   {
+    "truth": "empty",
+    "answer": "no",
+    "conf": 0.99,
+    "visible": "empty desk and chair",
+    "crop_hw": [
+     191,
+     115
+    ],
+    "gen_ms": 779.3
+   },
+   {
+    "truth": "empty",
+    "answer": "no",
+    "conf": 0.95,
+    "visible": "empty chairs and desk",
+    "crop_hw": [
+     235,
+     141
+    ],
+    "gen_ms": 779.3
+   },
+   {
+    "truth": "empty",
+    "answer": "no",
+    "conf": 0.95,
+    "visible": "empty desk and wall",
+    "crop_hw": [
+     257,
+     154
+    ],
+    "gen_ms": 779.3
+   },
+   {
+    "truth": "empty",
+    "answer": "no",
+    "conf": 0.95,
+    "visible": "empty desk and chair",
+    "crop_hw": [
+     232,
+     139
+    ],
+    "gen_ms": 779.3
+   },
+   {
+    "truth": "empty",
+    "answer": "no",
+    "conf": 0.95,
+    "visible": "empty desk and chair",
+    "crop_hw": [
+     229,
+     137
+    ],
+    "gen_ms": 735.7
+   },
+   {
+    "truth": "empty",
+    "answer": "no",
+    "conf": 0.95,
+    "visible": "empty desk and chair",
+    "crop_hw": [
+     174,
+     104
+    ],
+    "gen_ms": 735.7
+   },
+   {
+    "truth": "empty",
+    "answer": "no",
+    "conf": 0.95,
+    "visible": "white desk and chair",
+    "crop_hw": [
+     193,
+     115
+    ],
+    "gen_ms": 735.7
+   },
+   {
+    "truth": "empty",
+    "answer": "no",
+    "conf": 0.95,
+    "visible": "empty desk and chair",
+    "crop_hw": [
+     169,
+     101
+    ],
+    "gen_ms": 735.7
+   }
+  ]
+ },
+ "t2_determinism": {
+  "reps": 2,
+  "identical": true,
+  "n_crops": 4,
+  "batch": 4,
+  "batch_text_matches": "3/4",
+  "batch_text_identical": false,
+  "batch_answer_matches": "4/4",
+  "batch_answer_identical": true,
+  "first_80_chars": "{\"visible\": \"person in striped shirt writing at desk\", \"answer\": \"yes\", \"confide"
+ },
+ "t3_discrimination": {
+  "n_flagged": 21,
+  "n_control": 21,
+  "flagged": {
+   "yes": 0.19,
+   "no": 0.81,
+   "unclear": 0.0
+  },
+  "control": {
+   "yes": 0.286,
+   "no": 0.714,
+   "unclear": 0.0
+  },
+  "yes_rate_gap": -0.096,
+  "discriminates": false,
+  "paired_yes_to_not_yes_flips": 1,
+  "heuristic_answer_reason_conflicts": [],
+  "records": [
+   {
+    "answer": "no",
+    "confidence": 0.95,
+    "visible": "Student faces own monitor, no one visible.",
+    "reason": "Student faces own monitor, no one visible.",
+    "arm": "flagged",
+    "id": "ev0018",
+    "pattern": "LEAN_INTO_NEIGHBOUR",
+    "sid": 9,
+    "n_frames": 3,
+    "timing": {
+     "prep_ms": 14.2,
+     "gen_ms": 1073.9,
+     "batch_ms": 4295.8,
+     "batch": 4,
+     "n_input_tokens": 577,
+     "n_output_tokens": 44,
+     "ms_per_output_token": 24.4,
+     "n_images": 3
+    }
+   },
+   {
+    "answer": "no",
+    "confidence": 0.95,
+    "visible": "Two men seated at desks, working independently.",
+    "reason": "Seated close, working separately.",
+    "arm": "flagged",
+    "id": "ev0017",
+    "pattern": "PROXIMITY_PAIR",
+    "sid": 9,
+    "n_frames": 3,
+    "timing": {
+     "prep_ms": 14.2,
+     "gen_ms": 1073.9,
+     "batch_ms": 4295.8,
+     "batch": 4,
+     "n_input_tokens": 577,
+     "n_output_tokens": 42,
+     "ms_per_output_token": 25.6,
+     "n_images": 3
+    }
+   },
+   {
+    "answer": "no",
+    "confidence": 0.95,
+    "visible": "Two men seated at desks, working independently.",
+    "reason": "Seated close, working independently.",
+    "arm": "flagged",
+    "id": "ev0001",
+    "pattern": "PROXIMITY_PAIR",
+    "sid": 10,
+    "n_frames": 3,
+    "timing": {
+     "prep_ms": 11.0,
+     "gen_ms": 1089.4,
+     "batch_ms": 4357.7,
+     "batch": 4,
+     "n_input_tokens": 582,
+     "n_output_tokens": 42,
+     "ms_per_output_token": 25.9,
+     "n_images": 3
+    }
+   },
+   {
+    "answer": "yes",
+    "confidence": 0.9,
+    "visible": "Student looks sideways at another person's monitor.",
+    "reason": "Student clearly looks sideways at another person's monitor.",
+    "arm": "flagged",
+    "id": "ev0016",
+    "pattern": "GAZE_SHIFT_REPEATED",
+    "sid": 9,
+    "n_frames": 3,
+    "timing": {
+     "prep_ms": 11.0,
+     "gen_ms": 1089.4,
+     "batch_ms": 4357.7,
+     "batch": 4,
+     "n_input_tokens": 582,
+     "n_output_tokens": 44,
+     "ms_per_output_token": 24.8,
+     "n_images": 3
+    }
+   },
+   {
+    "answer": "no",
+    "confidence": 0.95,
+    "visible": "hand near mouth, not in lap",
+    "reason": "hand is near mouth, not concealing object.",
+    "arm": "flagged",
+    "id": "ev0002",
+    "pattern": "HAND_CONCEALED",
+    "sid": 10,
+    "n_frames": 3,
+    "timing": {
+     "prep_ms": 9.2,
+     "gen_ms": 1193.7,
+     "batch_ms": 4775.0,
+     "batch": 4,
+     "n_input_tokens": 469,
+     "n_output_tokens": 44,
+     "ms_per_output_token": 27.1,
+     "n_images": 3
+    }
+   },
+   {
+    "answer": "no",
+    "confidence": 0.95,
+    "visible": "Student rests head on desk, no hand near ear or mouth.",
+    "reason": "Student's head is resting on the desk, not concealing anything.",
+    "arm": "flagged",
+    "id": "ev0014",
+    "pattern": "HAND_TO_HEAD",
+    "sid": 5,
+    "n_frames": 3,
+    "timing": {
+     "prep_ms": 9.2,
+     "gen_ms": 1193.7,
+     "batch_ms": 4775.0,
+     "batch": 4,
+     "n_input_tokens": 469,
+     "n_output_tokens": 53,
+     "ms_per_output_token": 22.5,
+     "n_images": 3
+    }
+   },
+   {
+    "answer": "no",
+    "confidence": 0.95,
+    "visible": "Student reaches for own bag, no neighbor interaction.",
+    "reason": "Student reaches for own bag, no neighbor interaction.",
+    "arm": "flagged",
+    "id": "ev0005",
+    "pattern": "REACH_TO_NEIGHBOUR",
+    "sid": 10,
+    "n_frames": 3,
+    "timing": {
+     "prep_ms": 9.4,
+     "gen_ms": 1015.5,
+     "batch_ms": 4062.2,
+     "batch": 4,
+     "n_input_tokens": 468,
+     "n_output_tokens": 46,
+     "ms_per_output_token": 22.1,
+     "n_images": 3
+    }
+   },
+   {
+    "answer": "no",
+    "confidence": 0.9,
+    "visible": "Student shifts left, hand to mouth. No concealment visible.",
+    "reason": "Student shifts position, no hiding detected.",
+    "arm": "flagged",
+    "id": "ev0003",
+    "pattern": "POSTURE_SHIFT_ABRUPT",
+    "sid": 10,
+    "n_frames": 3,
+    "timing": {
+     "prep_ms": 9.4,
+     "gen_ms": 1015.5,
+     "batch_ms": 4062.2,
+     "batch": 4,
+     "n_input_tokens": 468,
+     "n_output_tokens": 46,
+     "ms_per_output_token": 22.1,
+     "n_images": 3
+    }
+   },
+   {
+    "answer": "no",
+    "confidence": 0.95,
+    "visible": "Student reaches for own bag, no neighbor interaction.",
+    "reason": "Student reaches for own bag, no neighbor interaction.",
+    "arm": "flagged",
+    "id": "ev0021",
+    "pattern": "REACH_TO_NEIGHBOUR",
+    "sid": 9,
+    "n_frames": 3,
+    "timing": {
+     "prep_ms": 11.6,
+     "gen_ms": 1028.4,
+     "batch_ms": 4113.5,
+     "batch": 4,
+     "n_input_tokens": 571,
+     "n_output_tokens": 46,
+     "ms_per_output_token": 22.4,
+     "n_images": 3
+    }
+   },
+   {
+    "answer": "no",
+    "confidence": 0.95,
+    "visible": "Student shifts position on chair.",
+    "reason": "No concealment or passing observed.",
+    "arm": "flagged",
+    "id": "ev0006",
+    "pattern": "POSTURE_SHIFT_ABRUPT",
+    "sid": 15,
+    "n_frames": 3,
+    "timing": {
+     "prep_ms": 11.6,
+     "gen_ms": 1028.4,
+     "batch_ms": 4113.5,
+     "batch": 4,
+     "n_input_tokens": 571,
+     "n_output_tokens": 39,
+     "ms_per_output_token": 26.4,
+     "n_images": 3
+    }
+   },
+   {
+    "answer": "yes",
+    "confidence": 0.8,
+    "visible": "Two men seated near a computer, one leaning forward.",
+    "reason": "They are close together, suggesting interaction.",
+    "arm": "flagged",
+    "id": "ev0009",
+    "pattern": "PROXIMITY_PAIR",
+    "sid": 12,
+    "n_frames": 3,
+    "timing": {
+     "prep_ms": 9.6,
+     "gen_ms": 960.9,
+     "batch_ms": 3843.7,
+     "batch": 4,
+     "n_input_tokens": 462,
+     "n_output_tokens": 44,
+     "ms_per_output_token": 21.8,
+     "n_images": 3
+    }
+   },
+   {
+    "answer": "yes",
+    "confidence": 0.9,
+    "visible": "student looks sideways at another person's monitor",
+    "reason": "clearly looking at another monitor",
+    "arm": "flagged",
+    "id": "ev0011",
+    "pattern": "GAZE_SHIFT_REPEATED",
+    "sid": 10,
+    "n_frames": 3,
+    "timing": {
+     "prep_ms": 9.6,
+     "gen_ms": 960.9,
+     "batch_ms": 3843.7,
+     "batch": 4,
+     "n_input_tokens": 462,
+     "n_output_tokens": 40,
+     "ms_per_output_token": 24.0,
+     "n_images": 3
+    }
+   },
+   {
+    "answer": "no",
+    "confidence": 0.9,
+    "visible": "Student rests head on hands, no hand-to-head motion.",
+    "reason": "Student's head is resting on hands, not concealing anything.",
+    "arm": "flagged",
+    "id": "ev0019",
+    "pattern": "HAND_TO_HEAD",
+    "sid": 10,
+    "n_frames": 3,
+    "timing": {
+     "prep_ms": 9.6,
+     "gen_ms": 1040.4,
+     "batch_ms": 4161.6,
+     "batch": 4,
+     "n_input_tokens": 451,
+     "n_output_tokens": 50,
+     "ms_per_output_token": 20.8,
+     "n_images": 3
+    }
+   },
+   {
+    "answer": "no",
+    "confidence": 0.95,
+    "visible": "Student writing on paper at desk.",
+    "reason": "Student clearly writing on paper.",
+    "arm": "flagged",
+    "id": "ev0015",
+    "pattern": "HEAD_DOWN_SUSTAINED",
+    "sid": 5,
+    "n_frames": 3,
+    "timing": {
+     "prep_ms": 9.6,
+     "gen_ms": 1040.4,
+     "batch_ms": 4161.6,
+     "batch": 4,
+     "n_input_tokens": 451,
+     "n_output_tokens": 39,
+     "ms_per_output_token": 26.7,
+     "n_images": 3
+    }
+   },
+   {
+    "answer": "no",
+    "confidence": 0.95,
+    "visible": "Student rests head on hands, no ear/mouth concealment.",
+    "reason": "Student resting head, no concealment.",
+    "arm": "flagged",
+    "id": "ev0010",
+    "pattern": "HAND_TO_HEAD",
+    "sid": 10,
+    "n_frames": 3,
+    "timing": {
+     "prep_ms": 9.1,
+     "gen_ms": 1042.9,
+     "batch_ms": 4171.5,
+     "batch": 4,
+     "n_input_tokens": 451,
+     "n_output_tokens": 47,
+     "ms_per_output_token": 22.2,
+     "n_images": 3
+    }
+   },
+   {
+    "answer": "no",
+    "confidence": 0.95,
+    "visible": "Student reaches for own items, no neighbor interaction.",
+    "reason": "Student reaches for own items, no neighbor interaction.",
+    "arm": "flagged",
+    "id": "ev0020",
+    "pattern": "REACH_TO_NEIGHBOUR",
+    "sid": 10,
+    "n_frames": 3,
+    "timing": {
+     "prep_ms": 9.1,
+     "gen_ms": 1042.9,
+     "batch_ms": 4171.5,
+     "batch": 4,
+     "n_input_tokens": 451,
+     "n_output_tokens": 46,
+     "ms_per_output_token": 22.7,
+     "n_images": 3
+    }
+   },
+   {
+    "answer": "yes",
+    "confidence": 0.8,
+    "visible": "Student looks sideways at another person's monitor.",
+    "reason": "Student clearly looks sideways at another person's monitor.",
+    "arm": "flagged",
+    "id": "ev0012",
+    "pattern": "GAZE_SHIFT_REPEATED",
+    "sid": 14,
+    "n_frames": 3,
+    "timing": {
+     "prep_ms": 12.5,
+     "gen_ms": 1159.0,
+     "batch_ms": 4636.1,
+     "batch": 4,
+     "n_input_tokens": 571,
+     "n_output_tokens": 44,
+     "ms_per_output_token": 26.3,
+     "n_images": 3
+    }
+   },
+   {
+    "answer": "no",
+    "confidence": 0.95,
+    "visible": "Student rests head on desk, no hand near ear or mouth.",
+    "reason": "Student's head is resting on the desk, not concealing anything.",
+    "arm": "flagged",
+    "id": "ev0008",
+    "pattern": "HAND_TO_HEAD",
+    "sid": 9,
+    "n_frames": 3,
+    "timing": {
+     "prep_ms": 12.5,
+     "gen_ms": 1159.0,
+     "batch_ms": 4636.1,
+     "batch": 4,
+     "n_input_tokens": 571,
+     "n_output_tokens": 53,
+     "ms_per_output_token": 21.9,
+     "n_images": 3
+    }
+   },
+   {
+    "answer": "no",
+    "confidence": 0.95,
+    "visible": "hand visible on desk, not concealed",
+    "reason": "hand visible on desk, not concealed",
+    "arm": "flagged",
+    "id": "ev0007",
+    "pattern": "HAND_CONCEALED",
+    "sid": 8,
+    "n_frames": 3,
+    "timing": {
+     "prep_ms": 12.6,
+     "gen_ms": 1041.5,
+     "batch_ms": 4165.9,
+     "batch": 4,
+     "n_input_tokens": 571,
+     "n_output_tokens": 41,
+     "ms_per_output_token": 25.4,
+     "n_images": 3
+    }
+   },
+   {
+    "answer": "no",
+    "confidence": 0.95,
+    "visible": "Student rests head on hand, no concealment.",
+    "reason": "Student resting head on hand.",
+    "arm": "flagged",
+    "id": "ev0013",
+    "pattern": "HAND_TO_HEAD",
+    "sid": 9,
+    "n_frames": 3,
+    "timing": {
+     "prep_ms": 12.6,
+     "gen_ms": 1041.5,
+     "batch_ms": 4165.9,
+     "batch": 4,
+     "n_input_tokens": 571,
+     "n_output_tokens": 42,
+     "ms_per_output_token": 24.8,
+     "n_images": 3
+    }
+   },
+   {
+    "answer": "no",
+    "confidence": 0.95,
+    "visible": "Student seated, no movement detected.",
+    "reason": "Student remains seated still.",
+    "arm": "flagged",
+    "id": "ev0004",
+    "pattern": "SEAT_VACATED",
+    "sid": 12,
+    "n_frames": 3,
+    "timing": {
+     "prep_ms": 7.7,
+     "gen_ms": 1841.0,
+     "batch_ms": 3682.0,
+     "batch": 2,
+     "n_input_tokens": 435,
+     "n_output_tokens": 38,
+     "ms_per_output_token": 48.4,
+     "n_images": 3
+    }
+   },
+   {
+    "answer": "no",
+    "confidence": 0.95,
+    "visible": "Student faces own monitor, no one visible.",
+    "reason": "Student faces own monitor, no one visible.",
+    "arm": "control",
+    "id": "ev0018_ctrl",
+    "pattern": "LEAN_INTO_NEIGHBOUR",
+    "sid": 9,
+    "n_frames": 3,
+    "timing": {
+     "prep_ms": 14.2,
+     "gen_ms": 1073.9,
+     "batch_ms": 4295.8,
+     "batch": 4,
+     "n_input_tokens": 577,
+     "n_output_tokens": 44,
+     "ms_per_output_token": 24.4,
+     "n_images": 3
+    }
+   },
+   {
+    "answer": "no",
+    "confidence": 0.95,
+    "visible": "Two men seated at desks, working independently.",
+    "reason": "Seated close, working independently.",
+    "arm": "control",
+    "id": "ev0017_ctrl",
+    "pattern": "PROXIMITY_PAIR",
+    "sid": 9,
+    "n_frames": 3,
+    "timing": {
+     "prep_ms": 14.2,
+     "gen_ms": 1073.9,
+     "batch_ms": 4295.8,
+     "batch": 4,
+     "n_input_tokens": 577,
+     "n_output_tokens": 42,
+     "ms_per_output_token": 25.6,
+     "n_images": 3
+    }
+   },
+   {
+    "answer": "no",
+    "confidence": 0.9,
+    "visible": "Two men seated near each other, working independently.",
+    "reason": "Seated close, working independently.",
+    "arm": "control",
+    "id": "ev0001_ctrl",
+    "pattern": "PROXIMITY_PAIR",
+    "sid": 10,
+    "n_frames": 3,
+    "timing": {
+     "prep_ms": 11.0,
+     "gen_ms": 1089.4,
+     "batch_ms": 4357.7,
+     "batch": 4,
+     "n_input_tokens": 582,
+     "n_output_tokens": 42,
+     "ms_per_output_token": 25.9,
+     "n_images": 3
+    }
+   },
+   {
+    "answer": "yes",
+    "confidence": 0.9,
+    "visible": "Student looks sideways at another person's monitor.",
+    "reason": "Student clearly looks sideways at another person's monitor.",
+    "arm": "control",
+    "id": "ev0016_ctrl",
+    "pattern": "GAZE_SHIFT_REPEATED",
+    "sid": 9,
+    "n_frames": 3,
+    "timing": {
+     "prep_ms": 11.0,
+     "gen_ms": 1089.4,
+     "batch_ms": 4357.7,
+     "batch": 4,
+     "n_input_tokens": 582,
+     "n_output_tokens": 44,
+     "ms_per_output_token": 24.8,
+     "n_images": 3
+    }
+   },
+   {
+    "answer": "no",
+    "confidence": 0.95,
+    "visible": "hand resting on chin, not holding object",
+    "reason": "hand clearly visible, not concealed",
+    "arm": "control",
+    "id": "ev0002_ctrl",
+    "pattern": "HAND_CONCEALED",
+    "sid": 10,
+    "n_frames": 3,
+    "timing": {
+     "prep_ms": 9.2,
+     "gen_ms": 1193.7,
+     "batch_ms": 4775.0,
+     "batch": 4,
+     "n_input_tokens": 469,
+     "n_output_tokens": 42,
+     "ms_per_output_token": 28.4,
+     "n_images": 3
+    }
+   },
+   {
+    "answer": "yes",
+    "confidence": 0.9,
+    "visible": "man scratching left ear",
+    "reason": "man scratching left ear",
+    "arm": "control",
+    "id": "ev0014_ctrl",
+    "pattern": "HAND_TO_HEAD",
+    "sid": 5,
+    "n_frames": 3,
+    "timing": {
+     "prep_ms": 9.2,
+     "gen_ms": 1193.7,
+     "batch_ms": 4775.0,
+     "batch": 4,
+     "n_input_tokens": 469,
+     "n_output_tokens": 34,
+     "ms_per_output_token": 35.1,
+     "n_images": 3
+    }
+   },
+   {
+    "answer": "no",
+    "confidence": 0.95,
+    "visible": "Student reaches for own bag, no neighbor interaction.",
+    "reason": "Student reaches for own bag, no neighbor interaction.",
+    "arm": "control",
+    "id": "ev0005_ctrl",
+    "pattern": "REACH_TO_NEIGHBOUR",
+    "sid": 10,
+    "n_frames": 3,
+    "timing": {
+     "prep_ms": 9.4,
+     "gen_ms": 1015.5,
+     "batch_ms": 4062.2,
+     "batch": 4,
+     "n_input_tokens": 468,
+     "n_output_tokens": 46,
+     "ms_per_output_token": 22.1,
+     "n_images": 3
+    }
+   },
+   {
+    "answer": "no",
+    "confidence": 0.9,
+    "visible": "Student shifts from hand-to-mouth to resting hand on knee.",
+    "reason": "Student shifts position, no concealment detected.",
+    "arm": "control",
+    "id": "ev0003_ctrl",
+    "pattern": "POSTURE_SHIFT_ABRUPT",
+    "sid": 10,
+    "n_frames": 3,
+    "timing": {
+     "prep_ms": 9.4,
+     "gen_ms": 1015.5,
+     "batch_ms": 4062.2,
+     "batch": 4,
+     "n_input_tokens": 468,
+     "n_output_tokens": 46,
+     "ms_per_output_token": 22.1,
+     "n_images": 3
+    }
+   },
+   {
+    "answer": "no",
+    "confidence": 0.95,
+    "visible": "Student reaches for own bag, no neighbor interaction.",
+    "reason": "Student reaches for own bag, no neighbor interaction.",
+    "arm": "control",
+    "id": "ev0021_ctrl",
+    "pattern": "REACH_TO_NEIGHBOUR",
+    "sid": 9,
+    "n_frames": 3,
+    "timing": {
+     "prep_ms": 11.6,
+     "gen_ms": 1028.4,
+     "batch_ms": 4113.5,
+     "batch": 4,
+     "n_input_tokens": 571,
+     "n_output_tokens": 46,
+     "ms_per_output_token": 22.4,
+     "n_images": 3
+    }
+   },
+   {
+    "answer": "no",
+    "confidence": 0.9,
+    "visible": "Student shifts position, no concealment visible.",
+    "reason": "Student shifts position, no concealment visible.",
+    "arm": "control",
+    "id": "ev0006_ctrl",
+    "pattern": "POSTURE_SHIFT_ABRUPT",
+    "sid": 15,
+    "n_frames": 3,
+    "timing": {
+     "prep_ms": 11.6,
+     "gen_ms": 1028.4,
+     "batch_ms": 4113.5,
+     "batch": 4,
+     "n_input_tokens": 571,
+     "n_output_tokens": 43,
+     "ms_per_output_token": 23.9,
+     "n_images": 3
+    }
+   },
+   {
+    "answer": "no",
+    "confidence": 0.9,
+    "visible": "Two men seated near laptops, sharing space but not interacting.",
+    "reason": "Seated close, working independently.",
+    "arm": "control",
+    "id": "ev0009_ctrl",
+    "pattern": "PROXIMITY_PAIR",
+    "sid": 12,
+    "n_frames": 3,
+    "timing": {
+     "prep_ms": 9.6,
+     "gen_ms": 960.9,
+     "batch_ms": 3843.7,
+     "batch": 4,
+     "n_input_tokens": 462,
+     "n_output_tokens": 44,
+     "ms_per_output_token": 21.8,
+     "n_images": 3
+    }
+   },
+   {
+    "answer": "yes",
+    "confidence": 0.8,
+    "visible": "student looks sideways at another person's monitor",
+    "reason": "student clearly glances sideways at another person's screen.",
+    "arm": "control",
+    "id": "ev0011_ctrl",
+    "pattern": "GAZE_SHIFT_REPEATED",
+    "sid": 10,
+    "n_frames": 3,
+    "timing": {
+     "prep_ms": 9.6,
+     "gen_ms": 960.9,
+     "batch_ms": 3843.7,
+     "batch": 4,
+     "n_input_tokens": 462,
+     "n_output_tokens": 45,
+     "ms_per_output_token": 21.4,
+     "n_images": 3
+    }
+   },
+   {
+    "answer": "yes",
+    "confidence": 0.9,
+    "visible": "Student rubs right eye with hand.",
+    "reason": "Hand clearly touching eye area.",
+    "arm": "control",
+    "id": "ev0019_ctrl",
+    "pattern": "HAND_TO_HEAD",
+    "sid": 10,
+    "n_frames": 3,
+    "timing": {
+     "prep_ms": 9.6,
+     "gen_ms": 1040.4,
+     "batch_ms": 4161.6,
+     "batch": 4,
+     "n_input_tokens": 451,
+     "n_output_tokens": 39,
+     "ms_per_output_token": 26.7,
+     "n_images": 3
+    }
+   },
+   {
+    "answer": "no",
+    "confidence": 0.95,
+    "visible": "Student writing on paper at desk.",
+    "reason": "Student clearly writing on paper.",
+    "arm": "control",
+    "id": "ev0015_ctrl",
+    "pattern": "HEAD_DOWN_SUSTAINED",
+    "sid": 5,
+    "n_frames": 3,
+    "timing": {
+     "prep_ms": 9.6,
+     "gen_ms": 1040.4,
+     "batch_ms": 4161.6,
+     "batch": 4,
+     "n_input_tokens": 451,
+     "n_output_tokens": 39,
+     "ms_per_output_token": 26.7,
+     "n_images": 3
+    }
+   },
+   {
+    "answer": "yes",
+    "confidence": 0.9,
+    "visible": "Student rubs right eye with hand.",
+    "reason": "Hand clearly touches eye area.",
+    "arm": "control",
+    "id": "ev0010_ctrl",
+    "pattern": "HAND_TO_HEAD",
+    "sid": 10,
+    "n_frames": 3,
+    "timing": {
+     "prep_ms": 9.1,
+     "gen_ms": 1042.9,
+     "batch_ms": 4171.5,
+     "batch": 4,
+     "n_input_tokens": 451,
+     "n_output_tokens": 39,
+     "ms_per_output_token": 26.7,
+     "n_images": 3
+    }
+   },
+   {
+    "answer": "no",
+    "confidence": 0.95,
+    "visible": "Student reaches for own bag, no neighbor interaction.",
+    "reason": "Student reaches for own bag, no neighbor interaction.",
+    "arm": "control",
+    "id": "ev0020_ctrl",
+    "pattern": "REACH_TO_NEIGHBOUR",
+    "sid": 10,
+    "n_frames": 3,
+    "timing": {
+     "prep_ms": 9.1,
+     "gen_ms": 1042.9,
+     "batch_ms": 4171.5,
+     "batch": 4,
+     "n_input_tokens": 451,
+     "n_output_tokens": 46,
+     "ms_per_output_token": 22.7,
+     "n_images": 3
+    }
+   },
+   {
+    "answer": "yes",
+    "confidence": 0.8,
+    "visible": "student looks sideways at another person's monitor",
+    "reason": "student clearly glancing at neighbor's screen",
+    "arm": "control",
+    "id": "ev0012_ctrl",
+    "pattern": "GAZE_SHIFT_REPEATED",
+    "sid": 14,
+    "n_frames": 3,
+    "timing": {
+     "prep_ms": 12.5,
+     "gen_ms": 1159.0,
+     "batch_ms": 4636.1,
+     "batch": 4,
+     "n_input_tokens": 571,
+     "n_output_tokens": 42,
+     "ms_per_output_token": 27.6,
+     "n_images": 3
+    }
+   },
+   {
+    "answer": "no",
+    "confidence": 0.95,
+    "visible": "man rests chin on hand, not touching ear or mouth.",
+    "reason": "chin resting on hand is normal posture.",
+    "arm": "control",
+    "id": "ev0008_ctrl",
+    "pattern": "HAND_TO_HEAD",
+    "sid": 9,
+    "n_frames": 3,
+    "timing": {
+     "prep_ms": 12.5,
+     "gen_ms": 1159.0,
+     "batch_ms": 4636.1,
+     "batch": 4,
+     "n_input_tokens": 571,
+     "n_output_tokens": 46,
+     "ms_per_output_token": 25.2,
+     "n_images": 3
+    }
+   },
+   {
+    "answer": "no",
+    "confidence": 0.95,
+    "visible": "hand on desk, no object in lap",
+    "reason": "hand visible on desk, not concealed",
+    "arm": "control",
+    "id": "ev0007_ctrl",
+    "pattern": "HAND_CONCEALED",
+    "sid": 8,
+    "n_frames": 3,
+    "timing": {
+     "prep_ms": 12.6,
+     "gen_ms": 1041.5,
+     "batch_ms": 4165.9,
+     "batch": 4,
+     "n_input_tokens": 571,
+     "n_output_tokens": 42,
+     "ms_per_output_token": 24.8,
+     "n_images": 3
+    }
+   },
+   {
+    "answer": "no",
+    "confidence": 0.95,
+    "visible": "man rests chin on hand, not touching ear or mouth.",
+    "reason": "chin resting on hand is normal posture.",
+    "arm": "control",
+    "id": "ev0013_ctrl",
+    "pattern": "HAND_TO_HEAD",
+    "sid": 9,
+    "n_frames": 3,
+    "timing": {
+     "prep_ms": 12.6,
+     "gen_ms": 1041.5,
+     "batch_ms": 4165.9,
+     "batch": 4,
+     "n_input_tokens": 571,
+     "n_output_tokens": 46,
+     "ms_per_output_token": 22.6,
+     "n_images": 3
+    }
+   },
+   {
+    "answer": "no",
+    "confidence": 0.9,
+    "visible": "Student seated at desk, no movement detected.",
+    "reason": "Student remains seated, no objects moved.",
+    "arm": "control",
+    "id": "ev0004_ctrl",
+    "pattern": "SEAT_VACATED",
+    "sid": 12,
+    "n_frames": 3,
+    "timing": {
+     "prep_ms": 7.7,
+     "gen_ms": 1841.0,
+     "batch_ms": 3682.0,
+     "batch": 2,
+     "n_input_tokens": 435,
+     "n_output_tokens": 42,
+     "ms_per_output_token": 43.8,
+     "n_images": 3
+    }
+   }
+  ]
+ },
+ "t4_cost": {
+  "n_calls": 42,
+  "n_frames_per_call": 3,
+  "prep_ms": {
+   "p50": 9.6
+  },
+  "gen_ms": {
+   "p50": 1042.9,
+   "p95": 1193.7,
+   "max": 1841.0
+  },
+  "input_tokens_p50": 469,
+  "output_tokens_p50": 44,
+  "ms_per_output_token_p50": 24.8,
+  "model_load_s": 16.37,
+  "peak_vram_gb": 4.53
+ }
+}
