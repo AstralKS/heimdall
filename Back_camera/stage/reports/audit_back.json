@@ -1,0 +1,205 @@
+{
+  "n_images": 1900,
+  "expected": 1900,
+  "shipped_split_counts": {
+    "train": 1779,
+    "valid": 86,
+    "test": 35
+  },
+  "resolutions": {
+    "1920x1080": 1900
+  },
+  "scene_threshold": 0.9,
+  "n_scenes": 18,
+  "scene_sizes": [
+    704,
+    551,
+    532,
+    55,
+    16,
+    15,
+    13,
+    2,
+    2,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "n_boxes": 12481,
+  "students_per_frame": {
+    "mean": 6.57,
+    "median": 6,
+    "max": 27
+  },
+  "box_px": {
+    "median": [
+      111,
+      152
+    ],
+    "p05": [
+      59,
+      77
+    ],
+    "p95": [
+      207,
+      311
+    ]
+  },
+  "depth_bands": [
+    {
+      "band": 0,
+      "cy_range": [
+        0.0,
+        0.25
+      ],
+      "n_boxes": 2384,
+      "median_box_px": [
+        81,
+        117
+      ],
+      "p05_height_px": 66,
+      "top_classes": {
+        "Stand": 981,
+        "correct posture": 567
+      }
+    },
+    {
+      "band": 1,
+      "cy_range": [
+        0.25,
+        0.5
+      ],
+      "n_boxes": 6286,
+      "median_box_px": [
+        103,
+        134
+      ],
+      "p05_height_px": 78,
+      "top_classes": {
+        "correct posture": 3509,
+        "LeftSideMove": 1059
+      }
+    },
+    {
+      "band": 2,
+      "cy_range": [
+        0.5,
+        0.75
+      ],
+      "n_boxes": 3135,
+      "median_box_px": [
+        148,
+        192
+      ],
+      "p05_height_px": 127,
+      "top_classes": {
+        "correct posture": 2237,
+        "RightSideMove": 345
+      }
+    },
+    {
+      "band": 3,
+      "cy_range": [
+        0.75,
+        1.0
+      ],
+      "n_boxes": 676,
+      "median_box_px": [
+        178,
+        221
+      ],
+      "p05_height_px": 155,
+      "top_classes": {
+        "correct posture": 533,
+        "RightSideMove": 62
+      }
+    }
+  ],
+  "lens_hint": {
+    "r2_box_height_vs_row": 0.23,
+    "r2_box_height_vs_radius": 0.02,
+    "note": "HINT ONLY -- settle by eye on native-resolution frames"
+  },
+  "class_counts": {
+    "correct posture": 6846,
+    "LeftSideMove": 1963,
+    "Stand": 1483,
+    "RightSideMove": 1344,
+    "ForwardMove": 483,
+    "BackwardMove": 362
+  },
+  "top_class_share_pct": 54.9,
+  "dup_threshold": 0.95,
+  "shipped_split_leakage": {
+    "valid": {
+      "n": 86,
+      "leaked_pct": 96.5,
+      "median_max_cos": 0.9956,
+      "max_cos": 0.9999
+    },
+    "test": {
+      "n": 35,
+      "leaked_pct": 100.0,
+      "median_max_cos": 0.9968,
+      "max_cos": 0.9999
+    }
+  },
+  "near_dup_density": [
+    {
+      "scene": 0,
+      "n": 704,
+      "median_twins": 669,
+      "frac_of_scene": 0.952
+    },
+    {
+      "scene": 1,
+      "n": 551,
+      "median_twins": 406,
+      "frac_of_scene": 0.738
+    },
+    {
+      "scene": 2,
+      "n": 532,
+      "median_twins": 469,
+      "frac_of_scene": 0.883
+    },
+    {
+      "scene": 3,
+      "n": 55,
+      "median_twins": 52,
+      "frac_of_scene": 0.963
+    }
+  ],
+  "temporal": {
+    "n_ids": 1900,
+    "median_gap": 238,
+    "pct_gap_le_1": 0.32,
+    "longest_consecutive_run": 2
+  },
+  "front_back_pairing": {
+    "n_front_ids": 1100,
+    "n_back_ids": 1900,
+    "n_shared_ids": 0,
+    "front_id_range": [
+      24210,
+      413165
+    ],
+    "back_id_range": [
+      254,
+      1034529
+    ]
+  },
+  "verdicts": [
+    "LABELS: severe imbalance -- 'correct posture' is 55% of boxes. Report per-class, never pooled accuracy.",
+    "SPLIT: shipped split UNUSABLE (leaked) -- rebuild scene-disjoint, as data/scene_split.py does for the front subset.",
+    "VAL: a duplicate-free same-scene val does NOT exist. Carve a contiguous block, name it val_leaked_monitor, never report it, never early-stop on it -- train a fixed epoch schedule.",
+    "TEMPORAL: no usable consecutive frames -- MOTION CANNOT BE TRAINED OR VALIDATED from this data, and movement is Stream 1's assigned job. Real rear-view video is required.",
+    "PAIRING: no shared frame ids -- no free front/back correspondence, and no fused-eval independence problem."
+  ]
+}
