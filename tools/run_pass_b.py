@@ -29,10 +29,10 @@ from pipeline.patterns import required_signals, scan_all   # noqa: E402
 
 BEHAVIOUR = REPO / "reports" / "behaviour"
 
-# The five test clips live here after the 2026-08-23 machine move. signals_meta.json still records
-# the ORIGINAL absolute path from the old laptop (C:\Users\kaush\...\Testdataset\...), which is
-# correct as provenance and must not be rewritten -- so evidence cutting resolves the video by
-# FILENAME against this directory instead of trusting the recorded path.
+# The five test clips live here after the 2026-08-23 machine move. signals_meta.json records a
+# dataset-relative path (Testdataset\<download folder>\<clip>) from the original machine layout --
+# so evidence cutting resolves the video by FILENAME against this directory instead of trusting
+# the recorded path.
 TEST_DATASET = REPO.parent / "Test_dataset"
 
 

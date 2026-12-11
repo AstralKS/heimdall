@@ -12,8 +12,7 @@ corpus holds **five rooms, not four**, with Room-802 starting 42 frames earlier 
 finding 3). Both are now gated or scoped rather than asserted. Full detail in
 `STREAM1_PHASE04_BACK_AUDIT.md` Rev 4.
 
-Repo: `https://github.com/DrishtiAI-DJSCE/DI1_25_HEIMDALL` · working copy of this stream:
-`Desktop/Back_camera/`.
+Working copy of this stream: `Desktop/Back_camera/`.
 
 ---
 

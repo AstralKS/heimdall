@@ -1,4 +1,4 @@
-<!-- Placeholder launcher icon: an eye ("Dristi" = sight). A single vector drawable
+<!-- Placeholder launcher icon: an eye. A single vector drawable
      works as a launcher icon on minSdk 26+, which avoids shipping five mipmap
      buckets of PNGs for a proof-of-concept. -->
 <vector xmlns:android="http://schemas.android.com/apk/res/android"

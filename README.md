@@ -30,7 +30,7 @@ Nine seconds of real output — no hand-editing, produced by `ui/prepare_demo.py
 
 ### The same clip in full, with the perception layers drawn live
 
-<video src="https://github.com/DrishtiAI-DJSCE/DI1_25_HEIMDALL/raw/main/docs/assets/perception_proof.mp4" controls muted playsinline width="100%"></video>
+<video src="https://github.com/AstralKS/heimdall/raw/main/docs/assets/perception_proof.mp4" controls muted playsinline width="100%"></video>
 
 [`docs/assets/perception_proof.mp4`](docs/assets/perception_proof.mp4) — the whole 76.4 s hero clip,
 rendered with `--proof`, which composites the perception stack **on top of** the behaviour overlay

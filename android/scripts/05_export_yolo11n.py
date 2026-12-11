@@ -10,7 +10,7 @@ import onnxruntime as ort
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 ASSETS = os.path.join(ROOT, 'android', 'app', 'src', 'main', 'assets')
 os.environ.setdefault('YOLO_CONFIG_DIR',
-                      'C:/Users/kaush/Downloads/Dristi/.cache/ultralytics')
+                      os.path.join(ROOT, '.cache', 'ultralytics'))
 os.environ['YOLO_AUTOINSTALL'] = 'false'
 
 from ultralytics import YOLO  # noqa: E402

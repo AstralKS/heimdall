@@ -1,4 +1,4 @@
-"""Dristi web demo server -- Python standard library only.
+"""Heimdall web demo server -- Python standard library only.
 
 WHY NOT SimpleHTTPRequestHandler. The stdlib's file handler answers every GET
 with 200 and the whole body. Mobile Safari will not play an <video> served that
@@ -230,7 +230,7 @@ JOB = Job()
 # HTTP
 # --------------------------------------------------------------------------- #
 class RangeHandler(BaseHTTPRequestHandler):
-    server_version = "DristiDemo/1.0"
+    server_version = "HeimdallDemo/1.0"
     protocol_version = "HTTP/1.1"          # keep-alive; needs exact Content-Length
 
     # ---- plumbing ------------------------------------------------------- #
@@ -446,7 +446,7 @@ def main() -> int:
     ip = lan_ip()
     bar = "=" * 58
     print(bar)
-    print("  Dristi proctoring demo -- serving")
+    print("  Heimdall proctoring demo -- serving")
     print(bar)
     print(f"  On this PC : http://localhost:{args.port}")
     print(f"  On a phone : http://{ip}:{args.port}      <-- same WiFi")

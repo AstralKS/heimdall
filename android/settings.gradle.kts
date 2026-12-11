@@ -1,4 +1,4 @@
-// Settings for the Dristi ExamWatch Android proof-of-concept.
+// Settings for the Heimdall ExamWatch Android proof-of-concept.
 //
 // Kept deliberately minimal: one app module, no version catalog, so that the
 // only places a version number appears are this file's plugin block resolution
@@ -23,5 +23,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "DristiExamWatch"
+rootProject.name = "HeimdallExamWatch"
 include(":app")

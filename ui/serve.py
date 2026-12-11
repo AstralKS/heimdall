@@ -166,7 +166,7 @@ def parse_multipart_file(body: bytes, content_type: str) -> tuple[str | None, by
 # ------------------------------------------------------------------------------------------ handler
 
 class Handler(BaseHTTPRequestHandler):
-    server_version = "DristiUI/1.0"
+    server_version = "HeimdallUI/1.0"
     protocol_version = "HTTP/1.1"
 
     def log_message(self, fmt: str, *args) -> None:
@@ -454,7 +454,7 @@ def main() -> None:
     threading.Thread(target=worker, daemon=True, name="gpu-worker").start()
 
     url = f"http://{'127.0.0.1' if a.host == '0.0.0.0' else a.host}:{a.port}"
-    print(f"\nDristi UI   {url}")
+    print(f"\nHeimdall UI   {url}")
     print(f"  demo page : {'ready' if demo_ready else 'NOT BUILT -- run python ui/prepare_demo.py'}")
     print(f"  test page : ready (uploads -> {JOBS_DIR})")
     print(f"  models    : {'warm' if a.warm else 'COLD -- first upload pays the load'}")

@@ -13,7 +13,7 @@ there is no assignment step and no chance of pairing a skeleton to the wrong stu
 new, and the head-movement history -- which is keyed on track id -- would be empty on every frame.
 
     export PYTHONUTF8=1 PYTHONIOENCODING=utf-8
-    export YOLO_CONFIG_DIR="C:/Users/kaush/Downloads/Dristi/.cache/ultralytics"
+    export YOLO_CONFIG_DIR="<heimdall-checkout>/.cache/ultralytics"
     "C:/Program Files/Python314/python.exe" tools/pose_demo.py samples/examcheat_probe/DSC_0151.MOV
 """
 from __future__ import annotations

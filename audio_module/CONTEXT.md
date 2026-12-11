@@ -49,7 +49,7 @@ not write it assuming a clean wire — that assumption was measured false.
 ## 1. How to run things
 
 ```bash
-cd "C:/Users/Jayyraj Mehta/OneDrive/Desktop/CV_hackathon"
+cd "<heimdall-checkout>/audio_module"
 
 .venv/Scripts/python.exe -m pytest -q              # 334 passed, ~19s
 .venv/Scripts/python.exe tools/detect_device.py    # find the ESP32 on a COM port

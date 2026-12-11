@@ -1,8 +1,14 @@
-# BUILD.md — building and sideloading the Dristi ExamWatch APK
+# BUILD.md — building and sideloading the Heimdall ExamWatch APK
 
-Everything below uses the toolchain **as actually installed and verified on this
-machine**. A minimal probe project built `app-debug.apk` successfully with these exact
-paths.
+Everything below uses the toolchain **as actually installed and verified on the
+original build machine**. A minimal probe project built `app-debug.apk` successfully
+with this toolchain layout. SDK, Gradle, and checkout locations are written under
+`<tools-root>` —
+the local parent folder that held the SDK/Gradle installs and the checkout side by
+side (e.g. `<tools-root>/android-sdk`, `<tools-root>/cvsample2-main/android`).
+Substitute your real paths for every `<tools-root>` before running a command;
+never paste it literally. `cvsample2-main` below is the original checkout folder
+name — substitute your own checkout folder (e.g. `heimdall`).
 
 ---
 
@@ -25,12 +31,12 @@ cause of a broken first build.
 
 ---
 
-## 1. Installed toolchain paths (verified)
+## 1. Installed toolchain paths (versions verified; locations under `<tools-root>`)
 
 ```
 JDK 17 (aarch64)   C:/Program Files/Microsoft/jdk-17.0.20.101-hotspot
-Android SDK        C:/Users/kaush/Downloads/Dristi/android-sdk
-Gradle 8.7         C:/Users/kaush/Downloads/Dristi/tools-gradle/gradle-8.7/bin/gradle.bat
+Android SDK        <tools-root>/android-sdk
+Gradle 8.7         <tools-root>/tools-gradle/gradle-8.7/bin/gradle.bat
 ```
 
 SDK packages already installed, licences already accepted:
@@ -44,22 +50,23 @@ build-tools;34.0.0
 If you ever need to reinstall them:
 
 ```bash
-"C:/Users/kaush/Downloads/Dristi/android-sdk/cmdline-tools/latest/bin/sdkmanager.bat" \
-  --sdk_root="C:/Users/kaush/Downloads/Dristi/android-sdk" \
+"<tools-root>/android-sdk/cmdline-tools/latest/bin/sdkmanager.bat" \
+  --sdk_root="<tools-root>/android-sdk" \
   "platform-tools" "platforms;android-34" "build-tools;34.0.0"
 
-"C:/Users/kaush/Downloads/Dristi/android-sdk/cmdline-tools/latest/bin/sdkmanager.bat" \
-  --sdk_root="C:/Users/kaush/Downloads/Dristi/android-sdk" --licenses
+"<tools-root>/android-sdk/cmdline-tools/latest/bin/sdkmanager.bat" \
+  --sdk_root="<tools-root>/android-sdk" --licenses
 ```
 
 ---
 
 ## 2. `local.properties`
 
-Already written at `android/local.properties`:
+Create `android/local.properties` (gitignored, so a fresh clone will not contain it)
+with your real, substituted SDK path:
 
 ```properties
-sdk.dir=C:/Users/kaush/Downloads/Dristi/android-sdk
+sdk.dir=<tools-root>/android-sdk
 ```
 
 > **Use FORWARD slashes.** This was a real failure on this machine. Java's `.properties`
@@ -81,24 +88,24 @@ is present and pins 8.7, so generating the wrapper later will match.
 
 ```bash
 export JAVA_HOME="C:/Program Files/Microsoft/jdk-17.0.20.101-hotspot"
-cd "C:/Users/kaush/Downloads/Dristi/cvsample2-main/android"
-"C:/Users/kaush/Downloads/Dristi/tools-gradle/gradle-8.7/bin/gradle.bat" assembleDebug
+cd "<tools-root>/cvsample2-main/android"
+"<tools-root>/tools-gradle/gradle-8.7/bin/gradle.bat" assembleDebug
 ```
 
 ### cmd.exe
 
 ```bat
 set JAVA_HOME=C:\Program Files\Microsoft\jdk-17.0.20.101-hotspot
-cd /d C:\Users\kaush\Downloads\Dristi\cvsample2-main\android
-C:\Users\kaush\Downloads\Dristi\tools-gradle\gradle-8.7\bin\gradle.bat assembleDebug
+cd /d "<tools-root>\cvsample2-main\android"
+"<tools-root>\tools-gradle\gradle-8.7\bin\gradle.bat" assembleDebug
 ```
 
 ### PowerShell
 
 ```powershell
 $env:JAVA_HOME = "C:\Program Files\Microsoft\jdk-17.0.20.101-hotspot"
-cd C:\Users\kaush\Downloads\Dristi\cvsample2-main\android
-& "C:\Users\kaush\Downloads\Dristi\tools-gradle\gradle-8.7\bin\gradle.bat" assembleDebug
+cd "<tools-root>\cvsample2-main\android"
+& "<tools-root>\tools-gradle\gradle-8.7\bin\gradle.bat" assembleDebug
 ```
 
 Useful variants:
@@ -133,10 +140,10 @@ by default (see `MODELS.md`).
 ### With `adb`
 
 ```bash
-ADB="C:/Users/kaush/Downloads/Dristi/android-sdk/platform-tools/adb.exe"
+ADB="<tools-root>/android-sdk/platform-tools/adb.exe"
 
 "$ADB" devices                      # confirm the phone shows as `device`, not `unauthorized`
-"$ADB" install -r "C:/Users/kaush/Downloads/Dristi/cvsample2-main/android/app/build/outputs/apk/debug/app-debug.apk"
+"$ADB" install -r "<tools-root>/cvsample2-main/android/app/build/outputs/apk/debug/app-debug.apk"
 ```
 
 On the phone first: **Settings → About phone → tap Build number 7×** to unlock Developer
@@ -198,8 +205,8 @@ dropped frames — not `1000 / inference_ms`. That is the honest number for a re
 Once a Gradle install is on `PATH`, this project can get standard `gradlew` scripts:
 
 ```bash
-cd "C:/Users/kaush/Downloads/Dristi/cvsample2-main/android"
-"C:/Users/kaush/Downloads/Dristi/tools-gradle/gradle-8.7/bin/gradle.bat" wrapper --gradle-version 8.7
+cd "<tools-root>/cvsample2-main/android"
+"<tools-root>/tools-gradle/gradle-8.7/bin/gradle.bat" wrapper --gradle-version 8.7
 ```
 
 That writes `gradlew`, `gradlew.bat` and `gradle/wrapper/gradle-wrapper.jar`, after which

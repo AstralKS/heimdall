@@ -1,4 +1,4 @@
-/* Dristi proctoring review — front end.
+/* Heimdall proctoring review — front end.
  *
  * Design constraints that shaped this file:
  *  - Videos are never preloaded. Seven clips are ~46 MB total; a phone that

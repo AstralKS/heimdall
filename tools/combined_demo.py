@@ -31,7 +31,7 @@ opposite by convention -- see pose_overlay.py). Nothing here silently presents a
 measurement.
 
     export PYTHONUTF8=1 PYTHONIOENCODING=utf-8
-    export YOLO_CONFIG_DIR="C:/Users/kaush/Downloads/Dristi/.cache/ultralytics"
+    export YOLO_CONFIG_DIR="<heimdall-checkout>/.cache/ultralytics"
     "C:/Program Files/Python314/python.exe" tools/combined_demo.py samples/speedtest/DSC_0098.MOV \
         --start-frac 0.5 --max-frames 14
 """

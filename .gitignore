@@ -25,6 +25,13 @@ __pycache__/
 # (.cache/kaggle/kaggle.json). Must never be committed.
 .cache/
 
+# --- Local env files & credential material — never commit -------------------
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
 # --- Source footage: 328 MB of raw .MOV exam clips -------------------------
 # This is input data, not project output. The demo commands in RUNNING.md name
 # the clips; the corpus is the public Kaggle "examcheating-multiv-video-based"

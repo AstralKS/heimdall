@@ -1,8 +1,8 @@
 <resources>
-    <string name="app_name">Dristi ExamWatch</string>
+    <string name="app_name">Heimdall ExamWatch</string>
     <string name="switch_camera">Flip</string>
     <string name="grant_permission">Grant camera access</string>
-    <string name="perm_rationale">Dristi ExamWatch needs the camera to run on-device person and pose detection. Nothing leaves the device — there is no network permission in this app.</string>
-    <string name="perm_denied">Camera permission denied. Enable it in Settings → Apps → Dristi ExamWatch → Permissions, then reopen the app.</string>
+    <string name="perm_rationale">Heimdall ExamWatch needs the camera to run on-device person and pose detection. Nothing leaves the device — there is no network permission in this app.</string>
+    <string name="perm_denied">Camera permission denied. Enable it in Settings → Apps → Heimdall ExamWatch → Permissions, then reopen the app.</string>
     <string name="status_loading">Loading models…</string>
 </resources>
